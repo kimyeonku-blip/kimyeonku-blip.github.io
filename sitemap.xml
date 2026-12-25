@@ -3,19 +3,36 @@
   <url>
     <loc>https://kimyeonku-blip.github.io/</loc>
     <lastmod>2026-12-25</lastmod>
-    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://kimyeonku-blip.github.io/posts/01-ai-resume-mistakes.html</loc>
     <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://kimyeonku-blip.github.io/posts/02-retirement-first-year.html</loc>
     <lastmod>2026-12-25</lastmod>
-    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kimyeonku-blip.github.io/posts/03-50s-retirement-checklist.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kimyeonku-blip.github.io/posts/04-ai-interview-questions.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kimyeonku-blip.github.io/posts/05-second-career-after-retirement.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kimyeonku-blip.github.io/posts/06-career-resume-template.html</loc>
+    <lastmod>2026-12-25</lastmod>
     <priority>0.8</priority>
   </url>
 </urlset>
