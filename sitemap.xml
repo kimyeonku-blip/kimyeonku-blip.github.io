@@ -2,8 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://kimyeonku-blip.github.io/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://kimyeonku-blip.github.io/assets/ai-resume-checklist.pdf</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://kimyeonku-blip.github.io/assets/retirement-first-year-checklist.pdf</loc>
+    <lastmod>2026-12-26</lastmod>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://kimyeonku-blip.github.io/posts/01-ai-resume-mistakes.html</loc>
