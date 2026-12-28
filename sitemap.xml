@@ -21,6 +21,36 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://kimyeonku-blip.github.io/ja/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kimyeonku-blip.github.io/zh/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kimyeonku-blip.github.io/es/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kimyeonku-blip.github.io/vi/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kimyeonku-blip.github.io/fr/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kimyeonku-blip.github.io/de/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://kimyeonku-blip.github.io/assets/en-ai-resume-checklist.pdf</loc>
     <lastmod>2026-12-28</lastmod>
     <priority>0.6</priority>
