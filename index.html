@@ -8,29 +8,213 @@
   <title>김연구 작가 공식 홈페이지 | 취업! 그까이꺼 · 은퇴! 그까이꺼</title>
   <meta name="description" content="20년+ 인사·채용·노무 전문가 김연구 저자의 공식 홈페이지 및 커리어·은퇴 실전 블로그. 『취업! 그까이꺼』, 『은퇴! 그까이꺼』 종이책·전자책 안내." />
   <meta name="keywords" content="김연구, 김연구교수, 김연구 작가, 취업그까이꺼, 은퇴그까이꺼, 그까이꺼 시리즈, AI시대 취업, 은퇴전략, 50대 퇴직 준비, 경력직 이직" />
+  <meta name="theme-color" content="#FAF9F6" />
   <meta property="og:title" content="김연구 작가 공식 홈페이지 | 그까이꺼 시리즈" />
-  <meta property="og:description" content="인생 전환기를 위한 실전 가이드 『취업! 그까이꺼』, 『은퇴! 그까이꺼』 저자 김연구의 공식 블로그" />
+  <meta property="og:description" content="인생 전환기를 위한 실전 가이드 『취업! 그까이꺼』, 『은퇴! 그까이꺼』 저자 김연구의 공식 홈페이지" />
   <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://kimyeonku-blip.github.io/" />
+  <meta property="og:image" content="https://kimyeonku-blip.github.io/assets/author-profile.png" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet" />
   <style>
-    :root { --bg:#f8f9fb; --card:#fff; --text:#1a1f2c; --muted:#5a6578; --accent:#1d4ed8; --line:#e6eaf0; }
-    * { box-sizing:border-box; }
-    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR",sans-serif; background:var(--bg); color:var(--text); line-height:1.68; }
-    .wrap { max-width:880px; margin:0 auto; padding:32px 20px 64px; }
-    header { background:var(--card); border:1px solid var(--line); border-radius:16px; padding:28px; margin-bottom:20px; }
-    h1 { margin:0 0 8px; font-size:28px; }
-    .sub { margin:0; color:var(--muted); font-size:15px; }
-    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:16px; margin-bottom:24px; }
-    .card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:22px; }
-    .card h2 { margin:0 0 6px; font-size:20px; }
-    .meta { color:var(--muted); font-size:13px; margin-bottom:12px; }
-    .btns { display:flex; flex-wrap:wrap; gap:8px; margin-top:14px; }
-    .btn { display:inline-block; padding:8px 12px; border-radius:8px; text-decoration:none; font-size:13px; font-weight:600; border:1px solid var(--line); color:var(--text); background:#f5f7fa; }
-    .btn.primary { background:var(--accent); color:#fff; border-color:var(--accent); }
-    .post { display:block; text-decoration:none; color:inherit; padding:16px 0; border-bottom:1px solid var(--line); }
-    .post:last-child { border-bottom:none; }
-    .post h3 { margin:0 0 4px; font-size:18px; color:var(--accent); }
-    .tag { display:inline-block; font-size:12px; padding:2px 8px; border-radius:99px; background:#eff4ff; color:#1d4ed8; margin-right:6px; }
-    footer { text-align:center; color:var(--muted); font-size:13px; margin-top:28px; }
+    :root {
+      --bg: #FAF9F6;
+      --card: #FFFFFF;
+      --ink: #18181B;
+      --navy: #1E293B;
+      --gold: #B45309;
+      --muted: #57534E;
+      --line: #E7E4DC;
+      --soft: #F1EEE6;
+      --soft-line: #E3DED2;
+      --radius: 18px;
+      --max: 1080px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      letter-spacing: -0.005em;
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+    }
+    img { display: block; max-width: 100%; height: auto; }
+    a { color: inherit; }
+    a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
+    .wrap { max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+    .skip { position: absolute; left: -9999px; top: 0; }
+    .skip:focus { left: 12px; top: 12px; z-index: 100; background: var(--navy); color: #fff; padding: 8px 14px; border-radius: 8px; text-decoration: none; font-size: 14px; }
+
+    /* ── 상단 내비게이션 ── */
+    .site-nav {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(250, 249, 246, 0.92);
+      -webkit-backdrop-filter: saturate(1.4) blur(10px);
+      backdrop-filter: saturate(1.4) blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-inner { max-width: var(--max); margin: 0 auto; padding: 0 24px; height: 58px; display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+    .brand { display: flex; flex-direction: column; line-height: 1.15; text-decoration: none; flex: 0 0 auto; }
+    .brand strong { font-size: 16px; font-weight: 800; color: var(--navy); letter-spacing: -0.02em; }
+    .brand span { font-size: 11px; font-weight: 700; color: var(--gold); letter-spacing: 0.02em; }
+    .nav-links { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; -ms-overflow-style: none; margin: 0; padding: 0; list-style: none; }
+    .nav-links::-webkit-scrollbar { display: none; }
+    .nav-links a { flex: 0 0 auto; display: inline-block; text-decoration: none; font-size: 14px; font-weight: 600; color: var(--muted); padding: 7px 12px; border-radius: 999px; white-space: nowrap; transition: background 0.15s, color 0.15s; }
+    .nav-links a:hover { color: var(--navy); background: var(--soft); }
+    .nav-links a.is-current { color: var(--navy); background: var(--soft); }
+
+    /* ── 히어로 ── */
+    .hero { display: grid; grid-template-columns: 216px 1fr; gap: 48px; align-items: center; padding: 68px 0 60px; }
+    .hero-photo { width: 216px; height: 216px; border-radius: 50%; overflow: hidden; border: 5px solid #fff; box-shadow: 0 0 0 1px var(--line), 0 22px 44px -22px rgba(24, 24, 27, 0.45); background: #D6D3CE; }
+    .hero-photo img { width: 100%; height: 100%; object-fit: cover; }
+    .eyebrow { display: flex; align-items: center; gap: 10px; margin: 0 0 14px; color: var(--gold); font-size: 14px; font-weight: 700; letter-spacing: 0.01em; }
+    .eyebrow::before { content: ""; width: 3px; height: 15px; background: var(--gold); border-radius: 2px; }
+    .hero h1 { margin: 0; font-size: clamp(42px, 6vw, 64px); line-height: 1.05; font-weight: 800; letter-spacing: -0.05em; color: var(--navy); }
+    .hero h1 .series { display: block; margin-top: 10px; font-size: clamp(20px, 2.6vw, 28px); font-weight: 700; letter-spacing: -0.025em; color: var(--ink); }
+    .hero .bio { margin: 22px 0 0; color: var(--muted); font-size: 15.5px; line-height: 1.75; }
+    .hero .bio br { content: ""; }
+    .cta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 12px 24px; border-radius: 999px; font-size: 15px; font-weight: 700; text-decoration: none; border: 1px solid transparent; transition: background 0.15s, color 0.15s, border-color 0.15s, transform 0.15s; white-space: nowrap; }
+    .btn:active { transform: translateY(1px); }
+    .btn-navy { background: var(--navy); color: #fff; border-color: var(--navy); }
+    .btn-navy:hover { background: #0F172A; border-color: #0F172A; }
+    .btn-outline { background: #fff; color: var(--navy); border-color: var(--navy); }
+    .btn-outline:hover { background: var(--navy); color: #fff; }
+
+    /* ── 섹션 공통 ── */
+    section[id] { scroll-margin-top: 74px; }
+    .sec { padding: 56px 0; border-top: 1px solid var(--line); }
+    .sec-head { margin-bottom: 26px; }
+    .kicker { margin: 0 0 8px; font-size: 13px; font-weight: 700; color: var(--gold); letter-spacing: 0.06em; }
+    .sec-head h2 { margin: 0; font-size: clamp(26px, 3.4vw, 34px); font-weight: 800; color: var(--navy); letter-spacing: -0.035em; line-height: 1.25; }
+    .sec-head .lead { margin: 10px 0 0; color: var(--muted); font-size: 15.5px; }
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 28px; box-shadow: 0 1px 2px rgba(24, 24, 27, 0.03); }
+
+    /* ── 도서 ── */
+    .book-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .book-card { display: grid; grid-template-columns: 172px 1fr; gap: 24px; align-items: start; }
+    .book-cover { width: 100%; aspect-ratio: 500 / 711; object-fit: cover; border-radius: 6px; box-shadow: 0 18px 34px -16px rgba(24, 24, 27, 0.5), 0 2px 6px rgba(24, 24, 27, 0.12); }
+    .book-tag { display: inline-block; margin: 0 0 6px; font-size: 12px; font-weight: 700; color: var(--gold); letter-spacing: 0.05em; }
+    .book-card h3 { margin: 0; font-size: 21px; font-weight: 800; color: var(--navy); letter-spacing: -0.025em; line-height: 1.3; }
+    .book-sub { margin: 5px 0 0; font-size: 14px; font-weight: 600; color: var(--ink); line-height: 1.5; }
+    .book-meta { margin: 8px 0 0; font-size: 13px; color: var(--muted); }
+    .book-desc { margin: 12px 0 0; font-size: 14.5px; color: var(--muted); line-height: 1.7; }
+    .stores { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 18px; }
+    .store { flex: 1 1 84px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; padding: 8px 4px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); text-decoration: none; font-size: 12.5px; font-weight: 700; color: var(--navy); line-height: 1.3; text-align: center; transition: background 0.15s, border-color 0.15s; }
+    .store small { font-size: 11px; font-weight: 500; color: var(--muted); }
+    .store:hover { background: #fff; border-color: var(--navy); }
+
+    /* ── 언론 보도 · 기고 ── */
+    .press-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .press-card { display: flex; flex-direction: column; gap: 10px; text-decoration: none; transition: transform 0.18s, box-shadow 0.18s, border-color 0.18s; }
+    .press-card:hover { transform: translateY(-2px); border-color: #CBD5E1; box-shadow: 0 16px 32px -22px rgba(24, 24, 27, 0.35); }
+    .press-top { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .badge { display: inline-flex; align-items: center; padding: 4px 11px; border-radius: 999px; background: #E9EEF5; color: var(--navy); font-size: 12px; font-weight: 700; letter-spacing: 0.01em; }
+    .badge-gold { background: #FBF1E4; color: var(--gold); }
+    .press-date { font-size: 12.5px; color: var(--muted); }
+    .press-card h3 { margin: 0; font-size: 19px; font-weight: 700; color: var(--ink); letter-spacing: -0.02em; line-height: 1.45; }
+    .press-desc { margin: 0; font-size: 14px; color: var(--muted); line-height: 1.65; }
+    .press-more { margin: 4px 0 0; font-size: 13.5px; font-weight: 700; color: var(--gold); }
+
+    /* ── 영상 ── */
+    .video-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .video-embed { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 14px; background: #0F172A; border: 1px solid var(--line); }
+    .video-embed iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+    .video-cap { margin: 12px 0 0; font-size: 14.5px; font-weight: 600; color: var(--ink); line-height: 1.55; }
+    .video-cap a { color: var(--navy); text-decoration: none; border-bottom: 1px solid var(--soft-line); }
+    .video-cap a:hover { color: var(--gold); border-color: var(--gold); }
+    .shorts-line { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 22px; margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+    .shorts-line a { color: var(--navy); font-weight: 600; text-decoration: none; border-bottom: 1px solid #CBD5E1; }
+    .shorts-line a:hover { color: var(--gold); border-color: var(--gold); }
+    .shorts-line .sub-link { margin-left: auto; color: var(--gold); border-bottom-color: var(--gold); }
+
+    /* ── 무료 PDF ── */
+    .pdf-panel { background: var(--soft); border: 1px solid var(--soft-line); border-radius: 24px; padding: 40px; }
+    .pdf-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .pdf-card { display: flex; flex-direction: column; gap: 6px; padding: 26px; border-radius: 16px; background: #fff; border: 1px solid var(--soft-line); }
+    .pdf-num { font-size: 13px; font-weight: 800; color: var(--gold); letter-spacing: 0.08em; }
+    .pdf-card h3 { margin: 0; font-size: 19px; font-weight: 800; color: var(--navy); letter-spacing: -0.02em; line-height: 1.35; }
+    .pdf-card p { margin: 2px 0 14px; font-size: 14px; color: var(--muted); line-height: 1.65; }
+    .pdf-card .btn { align-self: flex-start; padding: 10px 20px; font-size: 14px; margin-top: auto; }
+
+    /* ── 칼럼 ── */
+    .posts-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 6px 28px 10px; box-shadow: 0 1px 2px rgba(24, 24, 27, 0.03); }
+    .tabs { display: flex; gap: 8px; flex-wrap: wrap; padding: 20px 0 14px; border-bottom: 1px solid var(--line); }
+    .tab { appearance: none; -webkit-appearance: none; border: 1px solid var(--line); background: #fff; color: var(--muted); font-family: inherit; font-size: 14px; font-weight: 700; padding: 7px 16px; border-radius: 999px; cursor: pointer; transition: background 0.15s, color 0.15s, border-color 0.15s; }
+    .tab:hover { border-color: var(--navy); color: var(--navy); }
+    .tab.is-active { background: var(--navy); border-color: var(--navy); color: #fff; }
+    .tab .n { margin-left: 3px; font-size: 12px; font-weight: 500; opacity: 0.72; }
+    .post-list { list-style: none; margin: 0; padding: 0; }
+    .post-item { border-bottom: 1px solid var(--line); }
+    .post-item:last-child { border-bottom: none; }
+    .post-item[hidden] { display: none; }
+    .post-item a { display: block; padding: 20px 0; text-decoration: none; }
+    .post-meta { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 6px; font-size: 12.5px; color: var(--muted); }
+    .tag { display: inline-flex; align-items: center; padding: 3px 9px; border-radius: 6px; background: #E9EEF5; color: var(--navy); font-size: 12px; font-weight: 700; line-height: 1.5; }
+    .tag-retire { background: #FBF1E4; color: var(--gold); }
+    .tag-mix { background: var(--soft); color: var(--ink); }
+    .post-item h3 { margin: 0; font-size: 17.5px; font-weight: 700; color: var(--ink); letter-spacing: -0.015em; line-height: 1.45; transition: color 0.15s; }
+    .post-item a:hover h3 { color: var(--gold); }
+    .post-item p { margin: 6px 0 0; font-size: 14px; color: var(--muted); line-height: 1.65; }
+
+    /* ── 도서관 아코디언 ── */
+    .library { margin-top: 24px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 0 24px; }
+    .library summary { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 20px 0; cursor: pointer; list-style: none; }
+    .library summary::-webkit-details-marker { display: none; }
+    .library-title { font-size: 15.5px; font-weight: 700; color: var(--navy); letter-spacing: -0.01em; }
+    .library-title::before { content: "도서관"; display: inline-block; margin-right: 10px; padding: 2px 8px; border-radius: 6px; background: var(--soft); color: var(--gold); font-size: 11.5px; font-weight: 700; vertical-align: 1px; }
+    .chev { flex: 0 0 auto; width: 26px; height: 26px; border-radius: 50%; border: 1px solid var(--line); display: inline-flex; align-items: center; justify-content: center; font-size: 11px; color: var(--muted); transition: transform 0.2s; }
+    .library[open] .chev { transform: rotate(180deg); }
+    .library-body { padding: 0 0 22px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+    .library-body p { margin: 16px 0 10px; }
+    .library-body ul { margin: 0; padding-left: 18px; }
+    .library-body li { margin: 4px 0; }
+    .library-body code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; background: var(--soft); padding: 1px 6px; border-radius: 5px; color: var(--navy); }
+
+    /* ── 푸터 ── */
+    .site-footer { border-top: 1px solid var(--line); margin-top: 24px; padding: 40px 0 48px; }
+    .footer-inner { display: flex; flex-direction: column; gap: 8px; align-items: center; text-align: center; }
+    .footer-brand { margin: 0; font-size: 15px; font-weight: 800; color: var(--navy); letter-spacing: -0.01em; }
+    .footer-links { margin: 0; font-size: 13.5px; color: var(--muted); }
+    .footer-links a { color: var(--navy); font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--soft-line); }
+    .footer-links a:hover { color: var(--gold); border-color: var(--gold); }
+    .footer-copy { margin: 4px 0 0; font-size: 12.5px; color: var(--muted); }
+
+    /* ── 반응형 ── */
+    @media (max-width: 900px) {
+      .book-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 760px) {
+      .hero { grid-template-columns: 1fr; gap: 26px; padding: 44px 0 40px; justify-items: start; }
+      .hero-photo { width: 148px; height: 148px; }
+      .press-grid, .video-grid, .pdf-grid { grid-template-columns: 1fr; }
+      .pdf-panel { padding: 26px 20px; border-radius: 20px; }
+      .sec { padding: 44px 0; }
+    }
+    @media (max-width: 620px) {
+      .wrap, .nav-inner { padding-left: 18px; padding-right: 18px; }
+      .nav-inner { height: 52px; }
+      .brand span { display: none; }
+      .nav-links a { font-size: 13px; padding: 6px 10px; }
+      .book-card { grid-template-columns: 1fr; gap: 18px; padding: 20px; }
+      .book-cover { width: 168px; margin: 0 auto; }
+      .book-body { text-align: left; }
+      .book-tag { display: block; }
+      .card { padding: 22px 20px; }
+      .pdf-card { padding: 22px 20px; }
+      .posts-card { padding: 4px 18px 8px; }
+      .library { padding: 0 18px; }
+      .shorts-line { gap: 8px 16px; }
+      .shorts-line .sub-link { margin-left: 0; }
+      .hero .bio br { display: none; }
+    }
   </style>
   <script type="application/ld+json">
   {
@@ -75,154 +259,310 @@
   </script>
   <script data-goatcounter="https://kimyeonku.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
-<body>
-  <div class="wrap">
-    <header>
-      <h1>김연구 작가 · 그까이꺼 시리즈</h1>
-      <p class="sub">한국기술교육대학교 인력경영 박사과정 · 인하대학교 경영대학원(MBA) 석사 · 20년+ 인사·채용·노무 실무 경험 · 대학 겸임교수 · 중장년 고용협의체 자문위원</p>
-      <div class="btns" style="margin-top:16px;">
-        <a class="btn primary" href="./assets/ai-resume-checklist.pdf" target="_blank" rel="noopener" style="background:#0f766e; border-color:#0f766e; padding:11px 16px; font-size:14px;">📄 무료 취업 체크리스트 PDF</a>
-        <a class="btn primary" href="./assets/retirement-first-year-checklist.pdf" target="_blank" rel="noopener" style="background:#1e3a8a; border-color:#1e3a8a; padding:11px 16px; font-size:14px;">📄 무료 은퇴 체크리스트 PDF</a>
-        <a class="btn" href="#popular-posts" style="padding:11px 16px; font-size:14px; font-weight:700; border-color:#1d4ed8; color:#1d4ed8; background:#eff6ff;">인기 글 바로 보기 ↓</a>
-      </div>
-      <div class="btns" style="margin-top:10px;">
-        <a class="btn primary" href="https://www.youtube.com/@kimyeonku" target="_blank" rel="noopener" style="background:#dc2626; border-color:#dc2626;">유튜브 공식 채널</a>
-        <a class="btn" href="https://blog.naver.com/rick0907" target="_blank" rel="noopener">네이버 공식 블로그</a>
-      </div>
-    </header>
+<body id="top">
+  <a class="skip" href="#main">본문 바로가기</a>
 
-    <section class="grid">
-      <article class="card">
-        <h2>『취업! 그까이꺼』</h2>
-        <div class="meta">AI시대 취업 완전정복 가이드 · 454쪽 · 전자책 13,000원</div>
-        <p>스펙 나열이 아닌 나만의 강점과 직무 가치를 연결하는 서류·면접·이직 실전 전략서입니다.</p>
-        <div class="btns">
-          <a class="btn primary" href="https://product.kyobobook.co.kr/detail/S000216066241" target="_blank" rel="noopener">종이책 (교보문고)</a>
-          <a class="btn" href="https://m.yes24.com/goods/detail/142958641" target="_blank" rel="noopener">전자책 (YES24)</a>
-          <a class="btn" href="https://ridibooks.com/books/4381000490" target="_blank" rel="noopener">전자책 (리디)</a>
-        </div>
-      </article>
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a class="brand" href="#top" aria-label="김연구 · 그까이꺼 시리즈 홈으로">
+        <strong>김연구</strong>
+        <span>그까이꺼 시리즈</span>
+      </a>
+      <nav aria-label="주요 섹션">
+        <ul class="nav-links">
+          <li><a href="#books">도서</a></li>
+          <li><a href="#press">언론보도</a></li>
+          <li><a href="#youtube">영상</a></li>
+          <li><a href="#free-pdf">무료PDF</a></li>
+          <li><a href="#popular-posts">칼럼</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-      <article class="card">
-        <h2>『은퇴! 그까이꺼』</h2>
-        <div class="meta">실패하지 않는 은퇴전략 · 336쪽 · 심플릿 · 전자책 12,000원</div>
-        <p>50대 예비 은퇴자와 3040 파이어족을 위한 ‘은퇴 후 첫 1년 설계’와 관계·루틴·2막 소득 로드맵입니다.</p>
-        <div class="btns">
-          <a class="btn primary" href="https://product.kyobobook.co.kr/detail/S000216186377" target="_blank" rel="noopener">종이책 (교보문고)</a>
-          <a class="btn" href="https://m.yes24.com/goods/detail/144220812" target="_blank" rel="noopener">전자책 (YES24)</a>
-          <a class="btn" href="https://ridibooks.com/books/4381000516" target="_blank" rel="noopener">전자책 (리디)</a>
+  <main id="main" class="wrap">
+
+    <!-- 히어로 -->
+    <section class="hero" aria-label="저자 소개">
+      <div class="hero-photo">
+        <img src="./assets/author-profile.png" alt="김연구 작가 프로필 사진" width="400" height="400" />
+      </div>
+      <div class="hero-copy">
+        <p class="eyebrow">그까이꺼 시리즈 · 저자 공식 홈페이지</p>
+        <h1>김연구<span class="series">그까이꺼 시리즈</span></h1>
+        <p class="bio">
+          한국기술교육대학교 인력경영 박사과정 · 인하대학교 경영대학원(MBA) 석사<br />
+          20년+ 인사·채용·노무 실무 · 대학 겸임교수 · 중장년 고용협의체 자문위원
+        </p>
+        <div class="cta">
+          <a class="btn btn-navy" href="#free-pdf">무료 체크리스트 받기</a>
+          <a class="btn btn-outline" href="https://www.youtube.com/@kimyeonku" target="_blank" rel="noopener">유튜브 채널</a>
         </div>
-      </article>
+      </div>
     </section>
 
-    <section class="card" style="margin-bottom:24px; background:#f8faff; border-color:#dbe7ff;">
-      <h2 style="margin:0 0 8px; font-size:19px;">가까운 도서관에서 무료로 신청하는 방법 (1분 가이드)</h2>
-      <p style="margin:0 0 8px; font-size:14px; color:#334155;">가까운 공공도서관·대학도서관 홈페이지의 <strong>「희망도서 신청」</strong> 메뉴에서 아래 정보로 신청하시면 비치 후 무료로 대출하실 수 있습니다.</p>
-      <ul style="margin:0; padding-left:18px; font-size:14px; color:#334155;">
-        <li><strong>『은퇴! 그까이꺼』</strong> · 김연구 저 · 심플릿 · ISBN <code>9791169297622</code></li>
-        <li><strong>『취업! 그까이꺼』</strong> · 김연구 저 · 심플릿 (교보문고/YES24/리디 서지 기준)</li>
-      </ul>
-    </section>
+    <!-- 01 도서 -->
+    <section class="sec" id="books" aria-labelledby="books-title">
+      <div class="sec-head">
+        <p class="kicker">01 — BOOKS</p>
+        <h2 id="books-title">핵심 도서 2권</h2>
+        <p class="lead">20년 채용·은퇴 현장에서 나온 실전 가이드, 두 권의 책입니다.</p>
+      </div>
+      <div class="book-grid">
 
-    <section class="card" id="free-pdf" style="margin-bottom:24px; background:#f8faff; border-color:#dbe7ff;">
-      <h2 style="margin:0 0 8px; font-size:19px;">무료 1장 PDF 체크리스트 다운로드</h2>
-      <p style="margin:0 0 12px; font-size:14px; color:#334155;">인쇄해서 책상에 붙여 두고 바로 점검하는 <strong>A4 1장 체크리스트 2종</strong>입니다. 회원가입 없이 무료로 받아 가세요.</p>
-      <div class="grid" style="margin-bottom:0;">
-        <div class="card">
-          <h2 style="font-size:17px;">『취업! 그까이꺼』 무료 체크리스트</h2>
-          <div class="meta">AI 자소서 탈락 신호 10가지 &amp; 면접 꼬리질문 방어표</div>
-          <div class="btns">
-            <a class="btn primary" href="./assets/ai-resume-checklist.pdf" target="_blank" rel="noopener">PDF 다운로드</a>
+        <article class="card book-card">
+          <img class="book-cover" src="./assets/book-cover-job.jpg" alt="『취업! 그까이꺼』 책 표지" width="500" height="711" loading="lazy" />
+          <div class="book-body">
+            <p class="book-tag">취업 편 · CAREER</p>
+            <h3>『취업! 그까이꺼』</h3>
+            <p class="book-sub">AI시대 취업 완전정복 가이드</p>
+            <p class="book-meta">454쪽 · 전자책 13,000원</p>
+            <p class="book-desc">스펙 나열이 아닌 나만의 강점과 직무 가치를 연결하는 서류·면접·이직 실전 전략서입니다.</p>
+            <div class="stores">
+              <a class="store" href="https://product.kyobobook.co.kr/detail/S000216066241" target="_blank" rel="noopener">교보문고<small>종이책</small></a>
+              <a class="store" href="https://m.yes24.com/goods/detail/142958641" target="_blank" rel="noopener">YES24<small>전자책</small></a>
+              <a class="store" href="https://ridibooks.com/books/4381000490" target="_blank" rel="noopener">리디<small>전자책</small></a>
+            </div>
           </div>
-        </div>
-        <div class="card">
-          <h2 style="font-size:17px;">『은퇴! 그까이꺼』 무료 체크리스트</h2>
-          <div class="meta">퇴직 후 첫 1년, 돈·일·일상 점검표</div>
-          <div class="btns">
-            <a class="btn primary" href="./assets/retirement-first-year-checklist.pdf" target="_blank" rel="noopener">PDF 다운로드</a>
+        </article>
+
+        <article class="card book-card">
+          <img class="book-cover" src="./assets/book-cover-retire.jpg" alt="『은퇴! 그까이꺼』 책 표지" width="640" height="909" loading="lazy" />
+          <div class="book-body">
+            <p class="book-tag">은퇴 편 · RETIREMENT</p>
+            <h3>『은퇴! 그까이꺼』</h3>
+            <p class="book-sub">실패하지 않는 은퇴전략</p>
+            <p class="book-meta">336쪽 · 심플릿 · 전자책 12,000원</p>
+            <p class="book-desc">50대 예비 은퇴자와 3040 파이어족을 위한 ‘은퇴 후 첫 1년 설계’와 관계·루틴·2막 소득 로드맵입니다.</p>
+            <div class="stores">
+              <a class="store" href="https://product.kyobobook.co.kr/detail/S000216186377" target="_blank" rel="noopener">교보문고<small>종이책</small></a>
+              <a class="store" href="https://m.yes24.com/goods/detail/144220812" target="_blank" rel="noopener">YES24<small>전자책</small></a>
+              <a class="store" href="https://ridibooks.com/books/4381000516" target="_blank" rel="noopener">리디<small>전자책</small></a>
+            </div>
           </div>
-        </div>
+        </article>
+
       </div>
     </section>
 
-    <section class="card" id="youtube" style="margin-bottom:24px;">
-      <h2 style="margin:0 0 8px; font-size:19px;">공식 유튜브 영상 (김연구 · 그까이꺼 시리즈)</h2>
-      <p style="margin:0 0 12px; font-size:14px; color:#334155;">20년 인사·채용담당자·교수·작가 김연구의 취업·이직·은퇴 핵심 영상을 바로 보실 수 있습니다.</p>
-      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(260px, 1fr)); gap:12px; margin-bottom:12px;">
+    <!-- 02 언론 보도 · 기고 -->
+    <section class="sec" id="press" aria-labelledby="press-title">
+      <div class="sec-head">
+        <p class="kicker">02 — PRESS</p>
+        <h2 id="press-title">언론 보도 · 기고</h2>
+        <p class="lead">지면과 온라인 매체에 소개된 기고와 추천도서 소식입니다.</p>
+      </div>
+      <div class="press-grid">
+        <a class="card press-card" href="https://senioredupro.com/%ED%87%B4%EC%A7%81-%ED%9B%84-%EC%B2%AB-1%EB%85%84-3%EA%B0%80%EC%A7%80-%EC%9D%80%ED%87%B4%EC%A0%84%EB%9E%B5/" target="_blank" rel="noopener">
+          <span class="press-top">
+            <span class="badge badge-gold">슬기로운 시니어뉴스</span>
+            <span class="press-date">2026-12-28 · 오피니언 기고</span>
+          </span>
+          <h3>[오피니언 기고] 퇴직 후 첫 1년, 통장보다 먼저 챙겨야 할 3가지</h3>
+          <p class="press-desc">하루 구조·관계·2막 소득 설계 — 퇴직 후 첫 1년을 지키는 세 가지 기준을 짚었습니다.</p>
+          <p class="press-more">기사 보기 →</p>
+        </a>
+        <a class="card press-card" href="https://cheonanseniortimes.kr/news/view.php?no=941" target="_blank" rel="noopener">
+          <span class="press-top">
+            <span class="badge">천안시니어타임즈</span>
+            <span class="press-date">2026-12-27 · 추천도서 기사</span>
+          </span>
+          <h3>김연구 작가 · 그까이꺼 시리즈 (추천도서)</h3>
+          <p class="press-desc">『취업! 그까이꺼』, 『은퇴! 그까이꺼』 두 권이 추천도서로 소개되었습니다.</p>
+          <p class="press-more">기사 보기 →</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- 03 영상 -->
+    <section class="sec" id="youtube" aria-labelledby="youtube-title">
+      <div class="sec-head">
+        <p class="kicker">03 — YOUTUBE</p>
+        <h2 id="youtube-title">공식 유튜브 영상</h2>
+        <p class="lead">20년 인사·채용담당자·교수·작가 김연구의 취업·이직·은퇴 핵심 영상입니다.</p>
+      </div>
+      <div class="video-grid">
         <div>
-          <div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden; border-radius:12px; background:#0f172a;">
-            <iframe src="https://www.youtube-nocookie.com/embed/QIH56aPZkLg" title="20년 채용담당자가 AI 자소서 3초 만에 거르는 법" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position:absolute; top:0; left:0; width:100%; height:100%; border:0;"></iframe>
+          <div class="video-embed">
+            <iframe src="https://www.youtube-nocookie.com/embed/QIH56aPZkLg" title="20년 채용담당자가 AI 자소서 3초 만에 거르는 법" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
           </div>
-          <div class="meta" style="margin-top:6px;">[취업] 20년 채용담당자가 AI 자소서 3초 만에 거르는 법</div>
+          <p class="video-cap"><a href="https://www.youtube.com/watch?v=QIH56aPZkLg" target="_blank" rel="noopener">[취업] 20년 채용담당자가 AI 자소서 3초 만에 거르는 법</a></p>
         </div>
         <div>
-          <div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden; border-radius:12px; background:#0f172a;">
-            <iframe src="https://www.youtube-nocookie.com/embed/JdJaGWdSDeA" title="50대 퇴직 후 1년, 돈보다 먼저 무너지는 3가지 (은퇴 체크리스트)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen style="position:absolute; top:0; left:0; width:100%; height:100%; border:0;"></iframe>
+          <div class="video-embed">
+            <iframe src="https://www.youtube-nocookie.com/embed/JdJaGWdSDeA" title="50대 퇴직 후 1년, 돈보다 먼저 무너지는 3가지 (은퇴 체크리스트)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
           </div>
-          <div class="meta" style="margin-top:6px;">[은퇴] 50대 퇴직 후 1년, 돈보다 먼저 무너지는 3가지</div>
+          <p class="video-cap"><a href="https://www.youtube.com/watch?v=JdJaGWdSDeA" target="_blank" rel="noopener">[은퇴] 50대 퇴직 후 1년, 돈보다 먼저 무너지는 3가지</a></p>
         </div>
       </div>
-      <div class="btns" style="margin-top:0;">
-        <a class="btn primary" href="https://www.youtube.com/watch?v=QIH56aPZkLg" target="_blank" rel="noopener">취업 롱폼 시청</a>
-        <a class="btn" href="https://www.youtube.com/watch?v=JdJaGWdSDeA" target="_blank" rel="noopener">은퇴 롱폼 시청</a>
-        <a class="btn" href="https://www.youtube.com/shorts/OMNIBiK-y5Q" target="_blank" rel="noopener">쇼츠: AI 자소서 3줄</a>
-        <a class="btn" href="https://www.youtube.com/shorts/dXPK2G3UDw4" target="_blank" rel="noopener">쇼츠: 퇴직 후 무너지는 3가지</a>
-        <a class="btn" href="https://www.youtube.com/@kimyeonku?sub_confirmation=1" target="_blank" rel="noopener">채널 구독하기</a>
+      <p class="shorts-line">
+        <span>쇼츠</span>
+        <a href="https://www.youtube.com/shorts/OMNIBiK-y5Q" target="_blank" rel="noopener">AI 자소서 3줄 요약 →</a>
+        <a href="https://www.youtube.com/shorts/dXPK2G3UDw4" target="_blank" rel="noopener">퇴직 후 무너지는 3가지 →</a>
+        <a class="sub-link" href="https://www.youtube.com/@kimyeonku?sub_confirmation=1" target="_blank" rel="noopener">채널 구독하기 →</a>
+      </p>
+    </section>
+
+    <!-- 04 무료 PDF -->
+    <section class="sec" id="free-pdf" aria-labelledby="free-pdf-title">
+      <div class="pdf-panel">
+        <div class="sec-head">
+          <p class="kicker">04 — FREE PDF</p>
+          <h2 id="free-pdf-title">무료 1장 PDF 체크리스트</h2>
+          <p class="lead">인쇄해서 책상에 붙여 두고 바로 점검하는 <strong>A4 1장 체크리스트 2종</strong>입니다. 회원가입 없이 무료로 받아 가세요.</p>
+        </div>
+        <div class="pdf-grid">
+          <div class="pdf-card">
+            <span class="pdf-num">01 · 취업</span>
+            <h3>『취업! 그까이꺼』 무료 체크리스트</h3>
+            <p>AI 자소서 탈락 신호 10가지 &amp; 면접 꼬리질문 방어표</p>
+            <a class="btn btn-navy" href="./assets/ai-resume-checklist.pdf" target="_blank" rel="noopener">PDF 다운로드</a>
+          </div>
+          <div class="pdf-card">
+            <span class="pdf-num">02 · 은퇴</span>
+            <h3>『은퇴! 그까이꺼』 무료 체크리스트</h3>
+            <p>퇴직 후 첫 1년, 돈·일·일상 점검표</p>
+            <a class="btn btn-navy" href="./assets/retirement-first-year-checklist.pdf" target="_blank" rel="noopener">PDF 다운로드</a>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="card" id="press" style="margin-bottom:24px;">
-      <h2>언론 보도 · 기고</h2>
-      <a class="post" href="https://senioredupro.com/%ED%87%B4%EC%A7%81-%ED%9B%84-%EC%B2%AB-1%EB%85%84-3%EA%B0%80%EC%A7%80-%EC%9D%80%ED%87%B4%EC%A0%84%EB%9E%B5/" target="_blank" rel="noopener">
-        <span class="tag">슬기로운 시니어뉴스</span><span class="meta">2026-12-28 · 오피니언 기고</span>
-        <h3>[오피니언 기고] 퇴직 후 첫 1년, 통장보다 먼저 챙겨야 할 3가지 — 하루 구조·관계·2막 소득 설계</h3>
-      </a>
-      <a class="post" href="https://cheonanseniortimes.kr/news/view.php?no=941" target="_blank" rel="noopener">
-        <span class="tag">천안시니어타임즈</span><span class="meta">2026-12-27 · 추천도서 기사</span>
-        <h3>김연구 작가 · 그까이꺼 시리즈 (추천도서)</h3>
-      </a>
+    <!-- 05 칼럼 -->
+    <section class="sec" id="popular-posts" aria-labelledby="posts-title">
+      <div class="sec-head">
+        <p class="kicker">05 — COLUMNS</p>
+        <h2 id="posts-title">최신 칼럼 &amp; 실전 가이드</h2>
+        <p class="lead">직접 쓴 실전 가이드 7편을 취업·은퇴 트랙으로 골라 읽어 보세요.</p>
+      </div>
+      <div class="posts-card">
+        <div class="tabs" role="group" aria-label="트랙 필터">
+          <button class="tab is-active" type="button" data-filter="all" aria-pressed="true">전체<span class="n">7</span></button>
+          <button class="tab" type="button" data-filter="job" aria-pressed="false">취업<span class="n">4</span></button>
+          <button class="tab" type="button" data-filter="retire" aria-pressed="false">은퇴<span class="n">4</span></button>
+        </div>
+        <ul class="post-list" id="post-list">
+          <li class="post-item" data-track="retire">
+            <a href="./posts/07-50s-vs-fire-retirement.html">
+              <span class="post-meta"><span class="tag tag-retire">은퇴! 그까이꺼</span><time datetime="2026-12-26">2026-12-26</time></span>
+              <h3>50대 정년 vs 3040 파이어족, 은퇴 설계가 달라지는 핵심 지점 4가지</h3>
+              <p>소득 공백기·건강보험·정체성·제2의 일 4가지 기준을 한눈에 비교합니다.</p>
+            </a>
+          </li>
+          <li class="post-item" data-track="job">
+            <a href="./posts/01-ai-resume-mistakes.html">
+              <span class="post-meta"><span class="tag">취업! 그까이꺼</span><time datetime="2026-12-25">2026-12-25</time></span>
+              <h3>20년 채용담당자가 본 AI 시대 자소서 탈락 공통점 3가지</h3>
+              <p>매끈하지만 기억에 남지 않는 자소서를 피하고, 합격으로 이어지는 경험 정리 기준을 소개합니다.</p>
+            </a>
+          </li>
+          <li class="post-item" data-track="retire">
+            <a href="./posts/02-retirement-first-year.html">
+              <span class="post-meta"><span class="tag tag-retire">은퇴! 그까이꺼</span><time datetime="2026-12-25">2026-12-25</time></span>
+              <h3>퇴직 후 첫 1년에 무너지는 이유와 현실 체크리스트</h3>
+              <p>돈보다 먼저 무너지는 ‘하루의 구조’와 인간관계를 지키는 현실 점검표입니다.</p>
+            </a>
+          </li>
+          <li class="post-item" data-track="retire">
+            <a href="./posts/03-50s-retirement-checklist.html">
+              <span class="post-meta"><span class="tag tag-retire">은퇴! 그까이꺼</span><time datetime="2026-12-25">2026-12-25</time></span>
+              <h3>50대 퇴직 준비 체크리스트 (6개월 전부터 첫 1년까지)</h3>
+              <p>고정비·건강·하루 루틴·인간관계·제2의 일 4영역 점검표입니다.</p>
+            </a>
+          </li>
+          <li class="post-item" data-track="job">
+            <a href="./posts/04-ai-interview-questions.html">
+              <span class="post-meta"><span class="tag">취업! 그까이꺼</span><time datetime="2026-12-25">2026-12-25</time></span>
+              <h3>AI 시대 면접 질문과 합격하는 답변 공식 3가지</h3>
+              <p>꼬리 질문에 강해지는 결론→판단 근거→재현 가능성 3단 구조입니다.</p>
+            </a>
+          </li>
+          <li class="post-item" data-track="retire job">
+            <a href="./posts/05-second-career-after-retirement.html">
+              <span class="post-meta"><span class="tag tag-mix">은퇴 · 취업</span><time datetime="2026-12-25">2026-12-25</time></span>
+              <h3>은퇴 후 재취업·제2의 직업 현실 로드맵 (3단계)</h3>
+              <p>직함을 빼고 문제 해결 능력으로 경력을 번역하는 현실 전략입니다.</p>
+            </a>
+          </li>
+          <li class="post-item" data-track="job">
+            <a href="./posts/06-career-resume-template.html">
+              <span class="post-meta"><span class="tag">취업! 그까이꺼</span><time datetime="2026-12-25">2026-12-25</time></span>
+              <h3>경력기술서 작성법과 성과 수치화 예시</h3>
+              <p>업무 나열을 합격하는 성과 문장으로 바꾸는 공식과 전/후 예시입니다.</p>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <details class="library">
+        <summary>
+          <span class="library-title">가까운 도서관에서 무료로 신청하는 방법 (1분 가이드)</span>
+          <span class="chev" aria-hidden="true">▼</span>
+        </summary>
+        <div class="library-body">
+          <p>가까운 공공도서관·대학도서관 홈페이지의 <strong>「희망도서 신청」</strong> 메뉴에서 아래 정보로 신청하시면 비치 후 무료로 대출하실 수 있습니다.</p>
+          <ul>
+            <li><strong>『은퇴! 그까이꺼』</strong> · 김연구 저 · 심플릿 · ISBN <code>9791169297622</code></li>
+            <li><strong>『취업! 그까이꺼』</strong> · 김연구 저 · 심플릿 (교보문고/YES24/리디 서지 기준)</li>
+          </ul>
+        </div>
+      </details>
     </section>
 
-    <section class="card" id="popular-posts">
-      <h2 style="margin-bottom:8px;">최신 칼럼 & 실전 가이드</h2>
-      <a class="post" href="./posts/07-50s-vs-fire-retirement.html">
-        <span class="tag">은퇴! 그까이꺼</span><span class="meta">2026-12-26</span>
-        <h3>50대 정년 vs 3040 파이어족, 은퇴 설계가 달라지는 핵심 지점 4가지</h3>
-        <p class="sub">소득 공백기·건강보험·정체성·제2의 일 4가지 기준을 한눈에 비교합니다.</p>
-      </a>
-      <a class="post" href="./posts/01-ai-resume-mistakes.html">
-        <span class="tag">취업! 그까이꺼</span><span class="meta">2026-12-25</span>
-        <h3>20년 채용담당자가 본 AI 시대 자소서 탈락 공통점 3가지</h3>
-        <p class="sub">매끈하지만 기억에 남지 않는 자소서를 피하고, 합격으로 이어지는 경험 정리 기준을 소개합니다.</p>
-      </a>
-      <a class="post" href="./posts/02-retirement-first-year.html">
-        <span class="tag">은퇴! 그까이꺼</span><span class="meta">2026-12-25</span>
-        <h3>퇴직 후 첫 1년에 무너지는 이유와 현실 체크리스트</h3>
-        <p class="sub">돈보다 먼저 무너지는 ‘하루의 구조’와 인간관계를 지키는 현실 점검표입니다.</p>
-      </a>
-      <a class="post" href="./posts/03-50s-retirement-checklist.html">
-        <span class="tag">은퇴! 그까이꺼</span><span class="meta">2026-12-25</span>
-        <h3>50대 퇴직 준비 체크리스트 (6개월 전부터 첫 1년까지)</h3>
-        <p class="sub">고정비·건강·하루 루틴·인간관계·제2의 일 4영역 점검표입니다.</p>
-      </a>
-      <a class="post" href="./posts/04-ai-interview-questions.html">
-        <span class="tag">취업! 그까이꺼</span><span class="meta">2026-12-25</span>
-        <h3>AI 시대 면접 질문과 합격하는 답변 공식 3가지</h3>
-        <p class="sub">꼬리 질문에 강해지는 결론→판단 근거→재현 가능성 3단 구조입니다.</p>
-      </a>
-      <a class="post" href="./posts/05-second-career-after-retirement.html">
-        <span class="tag">은퇴 · 취업</span><span class="meta">2026-12-25</span>
-        <h3>은퇴 후 재취업·제2의 직업 현실 로드맵 (3단계)</h3>
-        <p class="sub">직함을 빼고 문제 해결 능력으로 경력을 번역하는 현실 전략입니다.</p>
-      </a>
-      <a class="post" href="./posts/06-career-resume-template.html">
-        <span class="tag">취업! 그까이꺼</span><span class="meta">2026-12-25</span>
-        <h3>경력기술서 작성법과 성과 수치화 예시</h3>
-        <p class="sub">업무 나열을 합격하는 성과 문장으로 바꾸는 공식과 전/후 예시입니다.</p>
-      </a>
-    </section>
+  </main>
 
-    <footer>© 김연구 · 그까이꺼 시리즈 공식 아카이브</footer>
-  </div>
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-brand">김연구 · 그까이꺼 시리즈</p>
+      <p class="footer-links">
+        <a href="https://blog.naver.com/rick0907" target="_blank" rel="noopener">네이버 블로그</a>
+        · <a href="https://www.youtube.com/@kimyeonku" target="_blank" rel="noopener">유튜브 @kimyeonku</a>
+        · <a href="#top">맨 위로 ↑</a>
+      </p>
+      <p class="footer-copy">© 김연구 · 그까이꺼 시리즈 공식 아카이브</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var tabs = document.querySelectorAll('.tab');
+      var items = document.querySelectorAll('.post-item');
+      for (var i = 0; i < tabs.length; i++) {
+        tabs[i].addEventListener('click', function () {
+          var f = this.getAttribute('data-filter');
+          for (var t = 0; t < tabs.length; t++) {
+            var on = tabs[t] === this;
+            tabs[t].classList.toggle('is-active', on);
+            tabs[t].setAttribute('aria-pressed', on ? 'true' : 'false');
+          }
+          for (var p = 0; p < items.length; p++) {
+            var tr = (items[p].getAttribute('data-track') || '').split(' ');
+            items[p].hidden = !(f === 'all' || tr.indexOf(f) > -1);
+          }
+        });
+      }
+    })();
+
+    (function () {
+      if (!('IntersectionObserver' in window)) return;
+      var links = Array.prototype.slice.call(document.querySelectorAll('.nav-links a'));
+      var map = {};
+      links.forEach(function (a) {
+        var id = a.getAttribute('href').slice(1);
+        var el = document.getElementById(id);
+        if (el) map[id] = a;
+      });
+      if (!Object.keys(map).length) return;
+      var obs = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) {
+            links.forEach(function (a) { a.classList.remove('is-current'); });
+            if (map[e.target.id]) map[e.target.id].classList.add('is-current');
+          }
+        });
+      }, { rootMargin: '-45% 0px -50% 0px' });
+      Object.keys(map).forEach(function (id) { obs.observe(document.getElementById(id)); });
+    })();
+  </script>
 </body>
 </html>
