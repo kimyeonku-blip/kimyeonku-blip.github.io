@@ -181,6 +181,17 @@
     .pdf-en-label { margin-right: 4px; font-weight: 700; color: var(--navy); }
     .pdf-en .btn { padding: 8px 16px; font-size: 13px; }
 
+    /* ── 1분 자가진단 CTA ── */
+    .diag-cta { display: grid; grid-template-columns: 1fr 1.05fr; gap: 16px 26px; align-items: center; margin-top: 22px; padding: 24px 26px; border-radius: 16px; background: var(--navy); color: #fff; }
+    .diag-cta .diag-kicker { margin: 0 0 6px; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; color: #F5C98A; }
+    .diag-cta h3 { margin: 0; font-size: 19px; font-weight: 800; letter-spacing: -0.02em; color: #fff; line-height: 1.4; }
+    .diag-cta .diag-desc { margin: 6px 0 0; font-size: 13.5px; line-height: 1.65; color: #D6DCE6; }
+    .diag-links { display: grid; gap: 8px; min-width: 0; }
+    .diag-link { display: flex; flex-direction: column; gap: 1px; min-width: 0; padding: 11px 16px; border-radius: 12px; background: #fff; color: var(--navy); text-decoration: none; font-size: 14.5px; font-weight: 800; line-height: 1.4; transition: background 0.15s, color 0.15s; }
+    .diag-link small { font-size: 12px; font-weight: 600; color: var(--muted); }
+    .diag-link:hover { background: #F5C98A; }
+    .diag-link:hover small { color: var(--navy); }
+
     /* ── 칼럼 ── */
     .posts-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 6px 28px 10px; box-shadow: 0 1px 2px rgba(24, 24, 27, 0.03); }
     .tabs { display: flex; gap: 8px; flex-wrap: wrap; padding: 20px 0 14px; border-bottom: 1px solid var(--line); }
@@ -241,6 +252,7 @@
       .hero-photo { width: 148px; height: 148px; }
       .press-grid, .video-grid, .pdf-grid { grid-template-columns: 1fr; }
       .pdf-panel { padding: 26px 20px; border-radius: 20px; }
+      .diag-cta { grid-template-columns: 1fr; padding: 20px; }
       .sec { padding: 44px 0; }
     }
     @media (max-width: 620px) {
@@ -337,6 +349,7 @@
             <li><a href="#press">언론보도</a></li>
             <li><a href="#youtube">영상</a></li>
             <li><a href="#free-pdf">무료PDF</a></li>
+            <li><a href="./check/">자가진단</a></li>
             <li><a href="#popular-posts">칼럼</a></li>
           </ul>
         </nav>
@@ -508,6 +521,17 @@
           <a class="btn btn-outline" href="./assets/en-ai-resume-checklist.pdf" target="_blank" rel="noopener">Job! That's Easy — English PDF →</a>
           <a class="btn btn-outline" href="./assets/en-retirement-first-year-checklist.pdf" target="_blank" rel="noopener">Retirement! That's Easy — English PDF →</a>
         </p>
+        <div class="diag-cta">
+          <div>
+            <p class="diag-kicker">1분 자가진단 · NEW</p>
+            <h3>10문항으로 바로 점검하는<br />1분 자가진단기 2종</h3>
+            <p class="diag-desc">점수·등급과 즉시 실행 조언 3가지가 바로 나오고, 결과를 복사해 공유할 수 있습니다.</p>
+          </div>
+          <div class="diag-links">
+            <a class="diag-link" href="./check/#retire">은퇴 첫 1년 준비도 진단 →<small>『은퇴! 그까이꺼』 · 10문항 · 100점</small></a>
+            <a class="diag-link" href="./check/#job">AI 자소서 탈락 위험도 진단 →<small>『취업! 그까이꺼』 · 10문항 · 100점</small></a>
+          </div>
+        </div>
       </div>
     </section>
 
