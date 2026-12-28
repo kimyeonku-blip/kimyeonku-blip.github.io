@@ -16,6 +16,21 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://kimyeonku-blip.github.io/en/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://kimyeonku-blip.github.io/assets/en-ai-resume-checklist.pdf</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://kimyeonku-blip.github.io/assets/en-retirement-first-year-checklist.pdf</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://kimyeonku-blip.github.io/posts/01-ai-resume-mistakes.html</loc>
     <lastmod>2026-12-28</lastmod>
     <priority>0.8</priority>
