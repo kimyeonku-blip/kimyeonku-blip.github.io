@@ -185,6 +185,14 @@
     .library-body li { margin: 4px 0; }
     .library-body code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; background: var(--soft); padding: 1px 6px; border-radius: 5px; color: var(--navy); }
 
+    /* ── 문의 ── */
+    .contact-card { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 24px; background: var(--navy); color: #fff; border-radius: var(--radius); padding: 26px 30px; }
+    .contact-card .kicker { color: #F5C98A; margin: 0 0 6px; }
+    .contact-card h2 { margin: 0; font-size: clamp(20px, 2.4vw, 24px); font-weight: 800; letter-spacing: -0.03em; color: #fff; line-height: 1.3; }
+    .contact-desc { margin: 0; font-size: 14.5px; color: #D6DCE6; }
+    .contact-desc a { display: inline-block; margin-left: 4px; padding: 7px 15px; border-radius: 999px; background: #fff; color: var(--navy); font-weight: 700; text-decoration: none; border: 1px solid #fff; transition: background 0.15s, color 0.15s; }
+    .contact-desc a:hover { background: transparent; color: #fff; }
+
     /* ── 푸터 ── */
     .site-footer { border-top: 1px solid var(--line); margin-top: 24px; padding: 40px 0 48px; }
     .footer-inner { display: flex; flex-direction: column; gap: 8px; align-items: center; text-align: center; }
@@ -218,6 +226,7 @@
       .pdf-card { padding: 22px 20px; }
       .posts-card { padding: 4px 18px 8px; }
       .library { padding: 0 18px; }
+      .contact-card { padding: 22px 20px; }
       .shorts-line { gap: 8px 16px; }
       .shorts-line .sub-link { margin-left: 0; }
       .hero .bio br { display: none; }
@@ -522,6 +531,17 @@
       </details>
     </section>
 
+    <!-- 06 문의 -->
+    <section class="sec" id="contact" aria-labelledby="contact-title">
+      <div class="contact-card">
+        <div>
+          <p class="kicker">06 — CONTACT</p>
+          <h2 id="contact-title">독자 · 언론 · 기고 문의</h2>
+        </div>
+        <p class="contact-desc">언론 기고·서평·도서 문의: <a href="mailto:ejlove09@naver.com">ejlove09@naver.com</a></p>
+      </div>
+    </section>
+
   </main>
 
   <footer class="site-footer">
@@ -530,6 +550,7 @@
       <p class="footer-links">
         <a href="https://blog.naver.com/rick0907" target="_blank" rel="noopener">네이버 블로그</a>
         · <a href="https://www.youtube.com/@kimyeonku" target="_blank" rel="noopener">유튜브 @kimyeonku</a>
+        · <a href="mailto:ejlove09@naver.com">이메일 문의</a>
         · <a href="#top">맨 위로 ↑</a>
       </p>
       <p class="footer-copy">© 김연구 · 그까이꺼 시리즈 공식 아카이브</p>
