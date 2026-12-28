@@ -229,6 +229,12 @@
     @media (max-width: 620px) {
       .wrap, .nav-inner { padding-left: 18px; padding-right: 18px; }
       .nav-inner { height: 52px; }
+      .nav-inner { height: auto; flex-wrap: wrap; padding-top: 8px; padding-bottom: 6px; row-gap: 2px; }
+      .nav-right { display: contents; }
+      .brand { order: 1; }
+      .lang-switch { order: 2; margin-left: auto; }
+      .site-nav nav { order: 3; flex: 1 1 100%; min-width: 0; }
+      section[id] { scroll-margin-top: 86px; }
       .brand span { display: none; }
       .nav-links a { font-size: 13px; padding: 6px 10px; }
       .lang-switch summary { font-size: 11.5px; padding: 4px 9px; gap: 4px; }
