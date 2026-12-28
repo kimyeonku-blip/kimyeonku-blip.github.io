@@ -8,6 +8,11 @@
   <meta name="keywords" content="은퇴 준비도 자가진단, 은퇴 첫 1년, AI 자소서 탈락, 자소서 자가진단, 자소서 완성도, 김연구, 김연구 작가, 그까이꺼" />
   <meta name="theme-color" content="#FAF9F6" />
   <link rel="canonical" href="https://kimyeonku-blip.github.io/check/" />
+  <link rel="alternate" hreflang="ko" href="https://kimyeonku-blip.github.io/check/" />
+  <link rel="alternate" hreflang="en" href="https://kimyeonku-blip.github.io/en/check/" />
+  <link rel="alternate" hreflang="ja" href="https://kimyeonku-blip.github.io/ja/check/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://kimyeonku-blip.github.io/zh/check/" />
+  <link rel="alternate" hreflang="x-default" href="https://kimyeonku-blip.github.io/en/check/" />
   <meta property="og:title" content="1분 자가진단기 2종 | 은퇴 첫 1년 준비도 · AI 자소서 탈락 위험도" />
   <meta property="og:description" content="10문항·1분 자가진단으로 점수·등급·즉시 실행 조언 3가지를 바로 확인하세요. 김연구 작가 『은퇴! 그까이꺼』 · 『취업! 그까이꺼』." />
   <meta property="og:type" content="website" />
@@ -75,6 +80,13 @@
     .nav-links a { flex: 0 0 auto; display: inline-block; text-decoration: none; font-size: 14px; font-weight: 600; color: var(--muted); padding: 7px 12px; border-radius: 999px; white-space: nowrap; transition: background 0.15s, color 0.15s; }
     .nav-links a:hover { color: var(--navy); background: var(--soft); }
     .nav-links a.is-current { color: var(--navy); background: var(--soft); }
+    /* ── nav-right & language switch ── */
+    .nav-right { display: flex; align-items: center; gap: 8px; min-width: 0; flex: 1 1 auto; justify-content: flex-end; }
+    .nav-right > nav.nav-main { min-width: 0; flex: 0 1 auto; }
+    .lang-switch { display: flex; align-items: center; gap: 1px; flex: 0 0 auto; padding: 3px; border: 1px solid var(--line); border-radius: 999px; background: #fff; }
+    .lang-switch a { display: inline-block; padding: 3px 8px; border-radius: 999px; font-size: 11.5px; font-weight: 800; letter-spacing: 0.03em; color: var(--muted); text-decoration: none; line-height: 1.5; white-space: nowrap; transition: background 0.15s, color 0.15s; }
+    .lang-switch a:hover { color: var(--navy); background: var(--soft); }
+    .lang-switch a[aria-current="page"] { background: var(--navy); color: #fff; }
 
     /* ── 인트로 ── */
     .intro { padding: 46px 0 22px; }
@@ -205,7 +217,9 @@
       .nav-inner { height: auto; flex-wrap: wrap; padding-top: 8px; padding-bottom: 6px; row-gap: 2px; }
       .brand { order: 1; }
       .brand span { display: none; }
-      .site-nav nav { order: 3; flex: 1 1 100%; min-width: 0; }
+      .site-nav nav.nav-main { order: 3; flex: 1 1 100%; min-width: 0; }
+      .nav-right { display: contents; }
+      .lang-switch { order: 2; margin-left: auto; }
       .nav-links { gap: 0; }
       .nav-links a { font-size: 12.5px; padding: 6px 8px; }
       .panel { padding-top: 24px; }
@@ -245,15 +259,23 @@
         <strong>김연구</strong>
         <span>그까이꺼 시리즈</span>
       </a>
-      <nav aria-label="주요 페이지">
-        <ul class="nav-links">
-          <li><a href="/">홈</a></li>
-          <li><a href="/#free-pdf">무료PDF</a></li>
-          <li><a href="/check/" class="is-current" aria-current="page">자가진단</a></li>
-          <li><a href="/#popular-posts">칼럼</a></li>
-          <li><a href="https://www.youtube.com/@kimyeonku" target="_blank" rel="noopener">유튜브</a></li>
-        </ul>
-      </nav>
+      <div class="nav-right">
+        <nav class="nav-main" aria-label="주요 페이지">
+          <ul class="nav-links">
+            <li><a href="/">홈</a></li>
+            <li><a href="/#free-pdf">무료PDF</a></li>
+            <li><a href="/check/" class="is-current" aria-current="page">자가진단</a></li>
+            <li><a href="/#popular-posts">칼럼</a></li>
+            <li><a href="https://www.youtube.com/@kimyeonku" target="_blank" rel="noopener">유튜브</a></li>
+          </ul>
+        </nav>
+        <nav class="lang-switch" aria-label="Language">
+          <a href="/check/" hreflang="ko" lang="ko" title="한국어" aria-current="page">KO</a>
+          <a href="/en/check/" hreflang="en" lang="en" title="English">EN</a>
+          <a href="/ja/check/" hreflang="ja" lang="ja" title="日本語">JA</a>
+          <a href="/zh/check/" hreflang="zh-Hant" lang="zh-Hant" title="繁體中文">ZH</a>
+        </nav>
+      </div>
     </div>
   </header>
 

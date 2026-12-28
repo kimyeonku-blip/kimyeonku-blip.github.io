@@ -171,6 +171,15 @@
     .pdf-card p { margin: 2px 0 14px; font-size: 14px; color: var(--muted); line-height: 1.65; }
     .pdf-card .btn { align-self: flex-start; padding: 10px 20px; font-size: 14px; margin-top: auto; }
     .pdf-meta { display: block; margin-top: 3px; font-size: 12px; color: var(--muted); letter-spacing: 0.04em; text-transform: uppercase; }
+    .diag-cta { display: grid; grid-template-columns: 1fr 1.05fr; gap: 16px 26px; align-items: center; margin-top: 22px; padding: 24px 26px; border-radius: 16px; background: var(--navy); color: #fff; }
+    .diag-cta .diag-kicker { margin: 0 0 6px; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; color: #F5C98A; }
+    .diag-cta h3 { margin: 0; font-size: 19px; font-weight: 800; letter-spacing: -0.02em; color: #fff; line-height: 1.4; }
+    .diag-cta .diag-desc { margin: 6px 0 0; font-size: 13.5px; line-height: 1.65; color: #D6DCE6; }
+    .diag-links { display: grid; gap: 8px; min-width: 0; }
+    .diag-link { display: flex; flex-direction: column; gap: 1px; min-width: 0; padding: 11px 16px; border-radius: 12px; background: #fff; color: var(--navy); text-decoration: none; font-size: 14.5px; font-weight: 800; line-height: 1.4; transition: background 0.15s, color 0.15s; }
+    .diag-link small { font-size: 12px; font-weight: 600; color: var(--muted); }
+    .diag-link:hover { background: #F5C98A; }
+    .diag-link:hover small { color: var(--navy); }
 
     /* ── videos ── */
     .video-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
@@ -229,6 +238,7 @@
       .hero-photo { width: 148px; height: 148px; }
       .press-grid, .video-grid, .pdf-grid { grid-template-columns: 1fr; }
       .pdf-panel { padding: 26px 20px; border-radius: 20px; }
+      .diag-cta { grid-template-columns: 1fr; padding: 20px; }
       .sec { padding: 44px 0; }
       .intl { padding: 16px; }
     }
@@ -518,6 +528,17 @@
             <p>退休後第一年：金錢、工作與日常生活檢查表。</p>
             <a class="btn btn-navy" href="../assets/en-retirement-first-year-checklist.pdf" target="_blank" rel="noopener">下載 PDF →</a>
             <span class="pdf-meta">1頁 · A4 · PDF（英文）</span>
+          </div>
+        </div>
+        <div class="diag-cta">
+          <div>
+            <p class="diag-kicker">1 分鐘自我檢測 · NEW</p>
+            <h3>10 題就能完成<br />1 分鐘自我檢測 2 種</h3>
+            <p class="diag-desc">立刻看到分數、等級與三個馬上能做的建議，結果還能一鍵複製分享。</p>
+          </div>
+          <div class="diag-links">
+            <a class="diag-link" href="./check/#retire">退休後第一年準備度檢測 →<small>《退休！沒什麼大不了》・ 10 題 · 100 分</small></a>
+            <a class="diag-link" href="./check/#job">AI 履歷淘汰風險檢測 →<small>《就業！沒什麼大不了》・ 10 題 · 100 分</small></a>
           </div>
         </div>
       </div>
