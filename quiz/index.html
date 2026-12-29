@@ -1,0 +1,1596 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>0~100점·4유형 바이럴 테스트 — AI 시대 채용 생존 지수 · 퇴직 후 첫 1년 준비 지수 | 김연구 작가</title>
+  <meta name="description" content="10문항·1분, 0~100점과 4가지 유형으로 나를 진단하는 무료 바이럴 테스트. AI 시대 채용 생존 지수(AI 맹신형·프롬프트 의존형·검증 실무가·구조 설계자)와 퇴직 후 첫 1년 준비 지수(백지 출발형·통장 올인형·리듬 준비형·2막 설계자). 결과를 1080×1080 카드 이미지(PNG)로 저장해 인스타·X·카톡에 공유하세요. 김연구 작가 『취업! 그까이꺼』 『은퇴! 그까이꺼』." />
+  <meta name="keywords" content="AI 시대 채용 생존 지수, 퇴직 후 첫 1년 준비 지수, 4유형 테스트, 0~100점 테스트, 바이럴 테스트, AI 자소서, 은퇴 준비 테스트, 결과 카드, 김연구, 김연구 작가, 김연구교수, 그까이꺼" />
+  <meta name="theme-color" content="#FAF9F6" />
+  <link rel="canonical" href="https://kimyeonku-blip.github.io/quiz/" />
+  <meta property="og:title" content="0~100점·4유형 바이럴 테스트 | AI 시대 채용 생존 지수 · 퇴직 후 첫 1년 준비 지수" />
+  <meta property="og:description" content="10문항·1분이면 0~100점 점수와 4가지 유형이 나옵니다. 결과를 1080×1080 카드 PNG로 저장해 공유해 보세요. 김연구 작가 『취업! 그까이꺼』 『은퇴! 그까이꺼』." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://kimyeonku-blip.github.io/quiz/" />
+  <meta property="og:image" content="https://kimyeonku-blip.github.io/assets/og-card-1200x630.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:alt" content="김연구 · 그까이꺼 시리즈 0~100점 4유형 바이럴 테스트" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="0~100점·4유형 바이럴 테스트 | AI 시대 채용 생존 지수 · 퇴직 후 첫 1년 준비 지수" />
+  <meta name="twitter:description" content="10문항·1분이면 점수와 4유형이 나옵니다. 결과 카드 PNG 저장·공유까지." />
+  <meta name="twitter:image" content="https://kimyeonku-blip.github.io/assets/og-card-1200x630.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FAF9F6;
+      --card: #FFFFFF;
+      --ink: #18181B;
+      --navy: #1E293B;
+      --gold: #B45309;
+      --muted: #57534E;
+      --line: #E7E4DC;
+      --soft: #F1EEE6;
+      --soft-line: #E3DED2;
+      --radius: 18px;
+      --max: 1080px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      letter-spacing: -0.005em;
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+    }
+    img { display: block; max-width: 100%; height: auto; }
+    a { color: inherit; }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
+    [hidden] { display: none !important; }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 0 24px; }
+    .skip { position: absolute; left: -9999px; top: 0; }
+    .skip:focus { left: 12px; top: 12px; z-index: 100; background: var(--navy); color: #fff; padding: 8px 14px; border-radius: 8px; text-decoration: none; font-size: 14px; }
+
+    /* ── 상단 내비게이션 ── */
+    .site-nav {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(250, 249, 246, 0.92);
+      -webkit-backdrop-filter: saturate(1.4) blur(10px);
+      backdrop-filter: saturate(1.4) blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-inner { max-width: var(--max); margin: 0 auto; padding: 0 24px; height: 58px; display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+    .brand { display: flex; flex-direction: column; line-height: 1.15; text-decoration: none; flex: 0 0 auto; }
+    .brand strong { font-size: 16px; font-weight: 800; color: var(--navy); letter-spacing: -0.02em; }
+    .brand span { font-size: 11px; font-weight: 700; color: var(--gold); letter-spacing: 0.02em; }
+    .site-nav nav.nav-main { min-width: 0; }
+    .nav-links { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; -ms-overflow-style: none; margin: 0; padding: 0; list-style: none; }
+    .nav-links::-webkit-scrollbar { display: none; }
+    .nav-links a { flex: 0 0 auto; display: inline-block; text-decoration: none; font-size: 14px; font-weight: 600; color: var(--muted); padding: 7px 12px; border-radius: 999px; white-space: nowrap; transition: background 0.15s, color 0.15s; }
+    .nav-links a:hover { color: var(--navy); background: var(--soft); }
+    .nav-links a.is-current { color: var(--navy); background: var(--soft); }
+
+    /* ── 인트로 ── */
+    .intro { padding: 46px 0 18px; }
+    .eyebrow { display: flex; align-items: center; gap: 10px; margin: 0 0 12px; color: var(--gold); font-size: 14px; font-weight: 700; letter-spacing: 0.01em; }
+    .eyebrow::before { content: ""; width: 3px; height: 15px; background: var(--gold); border-radius: 2px; }
+    .intro h1 { margin: 0; font-size: clamp(32px, 4.8vw, 46px); line-height: 1.15; font-weight: 800; letter-spacing: -0.045em; color: var(--navy); }
+    .intro h1 .h1-sub { display: block; margin-top: 10px; font-size: clamp(15px, 1.9vw, 19px); font-weight: 700; letter-spacing: -0.02em; color: var(--ink); line-height: 1.5; }
+    .intro .lead { margin: 16px 0 0; color: var(--muted); font-size: 15.5px; line-height: 1.75; }
+    .intro .lead strong { color: var(--navy); font-weight: 700; }
+    .intro-points { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 0; padding: 0; }
+    .intro-points li { font-size: 12.5px; font-weight: 700; color: var(--navy); background: #fff; border: 1px solid var(--line); padding: 5px 12px; border-radius: 999px; }
+    .noscript-note { margin: 14px 0 0; padding: 12px 16px; border-radius: 12px; background: #FBF1E4; color: var(--gold); font-size: 13.5px; font-weight: 700; }
+
+    /* ── 탭 ── */
+    .tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 8px 0 0; }
+    .tab {
+      appearance: none; -webkit-appearance: none;
+      display: flex; flex-direction: column; align-items: flex-start; gap: 3px;
+      min-width: 0; padding: 16px 18px; text-align: left; font-family: inherit;
+      background: #fff; border: 1px solid var(--line); border-radius: 16px; cursor: pointer;
+      transition: background 0.15s, border-color 0.15s, box-shadow 0.15s;
+    }
+    .tab:hover { border-color: var(--navy); }
+    .tab .tab-kicker { font-size: 12px; font-weight: 800; color: var(--gold); letter-spacing: 0.03em; }
+    .tab strong { font-size: 16.5px; font-weight: 800; color: var(--navy); letter-spacing: -0.02em; line-height: 1.35; }
+    .tab .tab-meta { font-size: 12px; font-weight: 500; color: var(--muted); }
+    .tab[aria-selected="true"] { background: var(--navy); border-color: var(--navy); box-shadow: 0 14px 28px -18px rgba(15, 23, 42, 0.55); }
+    .tab[aria-selected="true"] .tab-kicker { color: #F5C98A; }
+    .tab[aria-selected="true"] strong { color: #fff; }
+    .tab[aria-selected="true"] .tab-meta { color: #CBD5E1; }
+
+    /* ── 패널 · 스테이지 ── */
+    .panel { padding: 0 0 8px; scroll-margin-top: 70px; }
+    .stage { padding: 20px 0 0; scroll-margin-top: 70px; }
+
+    /* ── 시작 카드 ── */
+    .start-card { padding: 30px 32px 28px; background: #fff; border: 1px solid var(--line); border-radius: 20px; box-shadow: 0 20px 40px -34px rgba(24, 24, 27, 0.45); }
+    .start-kicker { margin: 0 0 8px; font-size: 13px; font-weight: 800; color: var(--gold); letter-spacing: 0.04em; }
+    .start-card h2 { margin: 0; font-size: clamp(24px, 3.4vw, 34px); font-weight: 800; color: var(--navy); letter-spacing: -0.035em; line-height: 1.3; }
+    .start-lead { margin: 10px 0 0; color: var(--muted); font-size: 15.5px; line-height: 1.75; }
+    .start-lead strong { color: var(--navy); font-weight: 700; }
+    .ladder { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; margin: 22px 0 0; padding: 0; list-style: none; }
+    .ladder li { display: flex; flex-direction: column; gap: 2px; min-width: 0; padding: 12px 12px 13px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); }
+    .ladder .ladder-idx { font-size: 10.5px; font-weight: 800; color: var(--gold); letter-spacing: 0.04em; }
+    .ladder strong { font-size: 14.5px; font-weight: 800; color: var(--navy); letter-spacing: -0.02em; line-height: 1.35; }
+    .ladder small { font-size: 12px; font-weight: 500; color: var(--muted); line-height: 1.5; }
+    .start-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-top: 24px; }
+    .start-meta { font-size: 12.5px; font-weight: 600; color: var(--muted); }
+
+    /* ── 버튼 ── */
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 12px 24px; border-radius: 999px; font-family: inherit; font-size: 15px; font-weight: 700; line-height: 1.4; text-decoration: none; border: 1px solid transparent; cursor: pointer; transition: background 0.15s, color 0.15s, border-color 0.15s, transform 0.15s; white-space: nowrap; }
+    .btn:active { transform: translateY(1px); }
+    .btn:disabled { opacity: 0.35; cursor: default; transform: none; }
+    .btn-navy { background: var(--navy); color: #fff; border-color: var(--navy); }
+    .btn-navy:hover { background: #0F172A; border-color: #0F172A; }
+    .btn-outline { background: #fff; color: var(--navy); border-color: var(--navy); }
+    .btn-outline:hover { background: var(--navy); color: #fff; }
+    .btn-gold { background: var(--gold); color: #fff; border-color: var(--gold); }
+    .btn-gold:hover { background: #92400E; border-color: #92400E; }
+    .btn-ghost { background: transparent; color: var(--gold); border-color: transparent; padding-left: 8px; padding-right: 8px; }
+    .btn-ghost:hover { text-decoration: underline; }
+    .btn-lg { padding: 14px 30px; font-size: 16px; }
+
+    /* ── 문항 스테이지 ── */
+    .quiz-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; font-size: 13.5px; font-weight: 800; color: var(--navy); }
+    .quiz-head .quiz-step { font-variant-numeric: tabular-nums; }
+    .quiz-head .quiz-area { color: var(--gold); font-weight: 700; text-align: right; }
+    .bar { height: 8px; margin-top: 8px; border-radius: 999px; background: var(--soft); border: 1px solid var(--soft-line); overflow: hidden; }
+    .bar i { display: block; height: 100%; width: 0%; background: var(--gold); border-radius: 999px; transition: width 0.25s ease; }
+    .qcard { margin-top: 18px; padding: 30px 32px 28px; background: #fff; border: 1px solid var(--line); border-radius: 22px; box-shadow: 0 24px 48px -38px rgba(24, 24, 27, 0.45); }
+    .q-num { display: inline-block; margin: 0 0 12px; padding: 3px 12px; border-radius: 999px; background: var(--soft); color: var(--gold); font-size: 12.5px; font-weight: 800; letter-spacing: 0.04em; }
+    .q-text { margin: 0; font-size: clamp(21px, 2.8vw, 27px); font-weight: 800; color: var(--navy); letter-spacing: -0.03em; line-height: 1.45; }
+    .opts { display: flex; flex-direction: column; gap: 10px; margin-top: 24px; }
+    .opt-btn { appearance: none; -webkit-appearance: none; display: flex; align-items: center; gap: 12px; width: 100%; padding: 15px 16px; background: var(--bg); border: 1.5px solid var(--line); border-radius: 14px; text-align: left; font-family: inherit; font-size: 15.5px; font-weight: 600; color: var(--ink); line-height: 1.5; cursor: pointer; transition: border-color 0.15s, background 0.15s, box-shadow 0.15s; }
+    .opt-btn:hover { border-color: var(--navy); background: #fff; }
+    .opt-btn:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+    .opt-letter { flex: 0 0 auto; width: 28px; height: 28px; border-radius: 50%; border: 1.5px solid #C9C2B4; background: #fff; display: inline-flex; align-items: center; justify-content: center; font-size: 12.5px; font-weight: 800; color: var(--muted); }
+    .opt-text { min-width: 0; }
+    .opt-btn.is-selected { border-color: var(--navy); background: #EEF2F7; box-shadow: 0 0 0 3px rgba(30, 41, 59, 0.08); }
+    .opt-btn.is-selected .opt-letter { background: var(--navy); border-color: var(--navy); color: #fff; }
+    .quiz-nav { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 16px; }
+    .quiz-tip { font-size: 12.5px; color: var(--muted); text-align: right; }
+    @keyframes qInNext { from { opacity: 0; transform: translateX(22px); } to { opacity: 1; transform: none; } }
+    @keyframes qInPrev { from { opacity: 0; transform: translateX(-22px); } to { opacity: 1; transform: none; } }
+    .qcard.anim-next { animation: qInNext 0.24s ease; }
+    .qcard.anim-prev { animation: qInPrev 0.24s ease; }
+
+    /* ── 결과 카드 ── */
+    .result-card { margin-top: 20px; padding: 30px 32px 28px; background: #fff; border: 1px solid var(--line); border-radius: 22px; box-shadow: 0 24px 48px -38px rgba(24, 24, 27, 0.45); }
+    .shared-banner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px; margin-bottom: 18px; padding: 12px 16px; border-radius: 12px; background: var(--soft); border: 1px solid var(--soft-line); font-size: 13.5px; font-weight: 700; color: var(--navy); }
+    .shared-banner .btn { padding: 9px 18px; font-size: 13.5px; }
+    .result-kicker { margin: 0; font-size: 12.5px; font-weight: 800; color: var(--gold); letter-spacing: 0.05em; }
+    .type-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 18px; margin-top: 8px; }
+    .type-main { min-width: 0; flex: 1 1 220px; }
+    .type-idx { font-size: 12.5px; font-weight: 800; color: var(--gold); letter-spacing: 0.08em; }
+    .type-name { margin: 6px 0 0; font-size: clamp(30px, 5vw, 46px); font-weight: 800; color: var(--navy); letter-spacing: -0.045em; line-height: 1.15; }
+    .type-tagline { margin: 8px 0 0; font-size: 15.5px; font-weight: 600; color: var(--muted); line-height: 1.55; }
+    .score-ring { position: relative; flex: 0 0 auto; width: 142px; height: 142px; }
+    .score-ring svg { display: block; width: 100%; height: 100%; transform: rotate(-90deg); }
+    .ring-track { fill: none; stroke: var(--soft); stroke-width: 9; }
+    .ring-fill { fill: none; stroke: var(--gold); stroke-width: 9; stroke-linecap: round; transition: stroke-dashoffset 0.8s ease; }
+    .score-val { position: absolute; top: 0; right: 0; bottom: 0; left: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1; }
+    .score-val strong { font-size: 42px; font-weight: 800; color: var(--navy); letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
+    .score-val span { margin-top: 4px; font-size: 11.5px; font-weight: 700; color: var(--muted); }
+    .type-desc { margin: 18px 0 0; font-size: 15px; color: var(--ink); line-height: 1.75; }
+    .traits { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 18px; }
+    .trait { padding: 16px 18px; background: var(--bg); border: 1px solid var(--line); border-radius: 14px; }
+    .trait h4 { margin: 0 0 8px; font-size: 13px; font-weight: 800; color: var(--gold); letter-spacing: 0.02em; }
+    .trait ul { margin: 0; padding-left: 16px; font-size: 14px; color: var(--ink); line-height: 1.65; }
+    .trait li::marker { color: var(--gold); }
+    .trait-trap p { margin: 0; font-size: 14px; line-height: 1.65; color: var(--ink); }
+    .block-title { display: flex; align-items: center; gap: 8px; margin: 26px 0 10px; font-size: 15px; font-weight: 800; color: var(--navy); letter-spacing: -0.01em; }
+    .block-title::before { content: ""; width: 3px; height: 14px; background: var(--gold); border-radius: 2px; }
+    .areas { display: flex; flex-direction: column; gap: 11px; margin: 0; padding: 0; list-style: none; }
+    .area-top { display: flex; justify-content: space-between; gap: 10px; font-size: 13.5px; font-weight: 700; color: var(--navy); }
+    .area-top .area-score { color: var(--muted); white-space: nowrap; }
+    .area-bar { height: 9px; margin-top: 5px; border-radius: 999px; background: var(--soft); border: 1px solid var(--soft-line); overflow: hidden; }
+    .area-bar i { display: block; height: 100%; border-radius: 999px; background: var(--navy); }
+    .area-row.is-low .area-bar i { background: var(--gold); }
+    .advice { display: flex; flex-direction: column; gap: 8px; margin: 0; padding: 0; list-style: none; counter-reset: adv; }
+    .advice li { position: relative; padding: 12px 14px 12px 46px; background: var(--soft); border-radius: 12px; font-size: 14.5px; line-height: 1.65; color: var(--ink); counter-increment: adv; }
+    .advice li::before { content: counter(adv); position: absolute; left: 12px; top: 12px; width: 22px; height: 22px; border-radius: 50%; background: var(--navy); color: #fff; font-size: 12px; font-weight: 800; display: flex; align-items: center; justify-content: center; }
+    .card-box { margin-top: 26px; padding: 22px 24px 20px; border-radius: 18px; background: var(--bg); border: 1px dashed var(--soft-line); }
+    .card-box-head h4 { margin: 0; font-size: 15px; font-weight: 800; color: var(--navy); }
+    .card-box-head p { margin: 4px 0 0; font-size: 13px; color: var(--muted); }
+    .share-canvas { display: block; width: 100%; max-width: 420px; height: auto; margin: 18px auto 0; border-radius: 16px; border: 1px solid var(--line); box-shadow: 0 18px 36px -24px rgba(24, 24, 27, 0.45); background: #fff; }
+    .share-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+    .share-actions .btn { padding: 11px 18px; font-size: 14px; }
+    .share-msg { margin: 10px 0 0; min-height: 1.3em; font-size: 13px; font-weight: 700; color: #1B5E3A; line-height: 1.5; }
+    .share-tip { margin: 4px 0 0; font-size: 12px; color: var(--muted); }
+    .result-cta { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+    .result-cta .btn { padding: 10px 18px; font-size: 14px; white-space: normal; text-align: center; line-height: 1.35; }
+    .book-box { margin-top: 22px; padding: 20px 22px; background: var(--soft); border: 1px solid var(--soft-line); border-radius: 16px; }
+    .book-box .book-box-title { margin: 0; font-size: 14px; font-weight: 700; color: var(--navy); }
+    .stores { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin-top: 12px; }
+    .store { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1px; min-width: 0; padding: 8px 2px; border: 1px solid var(--line); border-radius: 10px; background: #fff; text-decoration: none; font-size: 12.5px; font-weight: 700; color: var(--navy); line-height: 1.3; text-align: center; white-space: nowrap; transition: background 0.15s, border-color 0.15s; }
+    .store small { font-size: 11px; font-weight: 500; color: var(--muted); }
+    .store:hover { border-color: var(--navy); }
+    .result-foot { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 6px; margin-top: 20px; }
+    .result-foot .btn { padding: 10px 18px; font-size: 14px; }
+    .note { margin: 18px 0 0; font-size: 12.5px; color: var(--muted); line-height: 1.65; }
+    .note a { color: var(--navy); font-weight: 700; }
+
+    /* ── 계산 방식 안내 ── */
+    .method { margin-top: 44px; padding: 34px 0 8px; border-top: 1px solid var(--line); }
+    .method .kicker { margin: 0 0 8px; font-size: 13px; font-weight: 700; color: var(--gold); letter-spacing: 0.06em; }
+    .method h2 { margin: 0; font-size: clamp(24px, 3.2vw, 30px); font-weight: 800; color: var(--navy); letter-spacing: -0.035em; line-height: 1.3; }
+    .method-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-top: 18px; }
+    .method-card { padding: 22px 24px; background: #fff; border: 1px solid var(--line); border-radius: 16px; }
+    .method-tag { font-size: 12px; font-weight: 800; color: var(--gold); letter-spacing: 0.04em; }
+    .method-card h3 { margin: 4px 0 8px; font-size: 18px; font-weight: 800; color: var(--navy); letter-spacing: -0.02em; }
+    .method-card p { margin: 0 0 8px; font-size: 14px; color: var(--muted); line-height: 1.65; }
+    .method-card p strong { color: var(--navy); }
+    .method-card ul { margin: 0; padding-left: 18px; font-size: 14px; color: var(--ink); line-height: 1.7; }
+    .method-card li::marker { color: var(--gold); }
+    .method-bands { margin-top: 10px; padding: 10px 12px; border-radius: 10px; background: var(--soft); font-weight: 700; color: var(--navy); font-size: 13px; line-height: 1.6; }
+
+    /* ── 푸터 ── */
+    .site-footer { border-top: 1px solid var(--line); margin-top: 40px; padding: 38px 0 48px; }
+    .footer-inner { display: flex; flex-direction: column; gap: 8px; align-items: center; text-align: center; }
+    .footer-brand { margin: 0; font-size: 15px; font-weight: 800; color: var(--navy); letter-spacing: -0.01em; }
+    .footer-links { margin: 0; font-size: 13.5px; color: var(--muted); }
+    .footer-links a { color: var(--navy); font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--soft-line); }
+    .footer-links a:hover { color: var(--gold); border-color: var(--gold); }
+    .footer-copy { margin: 4px 0 0; font-size: 12.5px; color: var(--muted); }
+
+    /* ── 반응형 ── */
+    @media (max-width: 860px) {
+      .ladder { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 760px) {
+      .tabs { grid-template-columns: 1fr; }
+      .intro { padding: 36px 0 16px; }
+      .start-card { padding: 24px 20px 22px; }
+      .result-card { padding: 24px 20px 22px; }
+      .traits { grid-template-columns: 1fr; }
+      .method-grid { grid-template-columns: 1fr; }
+      .qcard { padding: 24px 20px 22px; }
+    }
+    @media (max-width: 620px) {
+      .wrap, .nav-inner { padding-left: 18px; padding-right: 18px; }
+      .nav-inner { height: auto; flex-wrap: wrap; padding-top: 8px; padding-bottom: 6px; row-gap: 2px; }
+      .brand span { display: none; }
+      .site-nav nav.nav-main { order: 3; flex: 1 1 100%; min-width: 0; }
+      .nav-links { gap: 0; }
+      .nav-links a { font-size: 12.5px; padding: 6px 8px; }
+      .ladder { grid-template-columns: 1fr; gap: 6px; }
+      .ladder li { padding: 10px 12px; }
+      .start-actions .btn-lg { flex: 1 1 100%; }
+      .q-text { font-size: 20px; }
+      .opt-btn { padding: 13px 12px; font-size: 14.5px; }
+      .quiz-tip { display: none; }
+      .score-ring { width: 116px; height: 116px; }
+      .score-val strong { font-size: 34px; }
+      .share-actions .btn { flex: 1 1 100%; }
+      .result-cta .btn { flex: 1 1 100%; }
+      .result-foot .btn { flex: 1 1 100%; text-align: center; }
+      .book-box { padding: 18px 16px; }
+      .card-box { padding: 18px 16px; }
+      .method-card { padding: 18px 16px; }
+      .note { font-size: 12px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .qcard.anim-next, .qcard.anim-prev { animation: none; }
+      .bar i, .ring-fill { transition: none; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebPage",
+        "name": "0~100점·4유형 바이럴 테스트 — AI 시대 채용 생존 지수 · 퇴직 후 첫 1년 준비 지수",
+        "description": "10문항·1분, 0~100점과 4가지 유형으로 나를 진단하는 무료 바이럴 테스트. 결과를 1080×1080 카드 PNG로 저장해 공유하세요. 김연구 작가 『취업! 그까이꺼』 『은퇴! 그까이꺼』.",
+        "url": "https://kimyeonku-blip.github.io/quiz/",
+        "inLanguage": "ko",
+        "isPartOf": { "@type": "WebSite", "name": "김연구 작가 공식 홈페이지", "url": "https://kimyeonku-blip.github.io/" },
+        "author": { "@type": "Person", "name": "김연구", "url": "https://kimyeonku-blip.github.io/" },
+        "about": [
+          { "@type": "Book", "name": "취업! 그까이꺼", "url": "https://product.kyobobook.co.kr/detail/S000216066241" },
+          { "@type": "Book", "name": "은퇴! 그까이꺼", "url": "https://product.kyobobook.co.kr/detail/S000216186377" }
+        ]
+      },
+      {
+        "@type": "Quiz",
+        "name": "AI 시대 채용 생존 지수",
+        "url": "https://kimyeonku-blip.github.io/quiz/#job",
+        "inLanguage": "ko",
+        "about": { "@type": "Book", "name": "취업! 그까이꺼" },
+        "author": { "@type": "Person", "name": "김연구" }
+      },
+      {
+        "@type": "Quiz",
+        "name": "퇴직 후 첫 1년 준비 지수",
+        "url": "https://kimyeonku-blip.github.io/quiz/#retire",
+        "inLanguage": "ko",
+        "about": { "@type": "Book", "name": "은퇴! 그까이꺼" },
+        "author": { "@type": "Person", "name": "김연구" }
+      }
+    ]
+  }
+  </script>
+  <script data-goatcounter="https://kimyeonku.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">본문 바로가기</a>
+
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a class="brand" href="/" aria-label="김연구 · 그까이꺼 시리즈 홈으로">
+        <strong>김연구</strong>
+        <span>그까이꺼 시리즈</span>
+      </a>
+      <nav class="nav-main" aria-label="주요 페이지">
+        <ul class="nav-links">
+          <li><a href="/">홈</a></li>
+          <li><a href="/#free-pdf">무료PDF</a></li>
+          <li><a href="/check/">자가진단</a></li>
+          <li><a href="/quiz/" class="is-current" aria-current="page">바이럴 테스트</a></li>
+          <li><a href="/#popular-posts">칼럼</a></li>
+          <li><a href="https://www.youtube.com/@kimyeonku" target="_blank" rel="noopener">유튜브</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+
+    <!-- 인트로 -->
+    <section class="intro" aria-label="0~100점 4유형 바이럴 테스트 소개">
+      <p class="eyebrow">0~100점 · 4유형 · 무료 바이럴 테스트</p>
+      <h1>당신은 몇 점일까요?<span class="h1-sub">AI 시대 채용 생존 지수 · 퇴직 후 첫 1년 준비 지수</span></h1>
+      <p class="lead">
+        두 가지 테스트 중 골라 10문항에 답하면 <strong>0~100점 점수와 4가지 유형</strong>이 바로 나옵니다.<br />
+        결과를 <strong>1080×1080 카드 이미지(PNG)</strong>로 저장해 인스타·X·카톡에 공유해 보세요. 회원가입도, 개인정보 입력도 없습니다.
+      </p>
+      <ul class="intro-points">
+        <li>10문항 · 약 1분</li>
+        <li>0~100점 · 4가지 유형</li>
+        <li>결과 카드 PNG 저장</li>
+        <li>결과 링크 공유</li>
+        <li>회원가입 없음</li>
+      </ul>
+      <noscript><p class="noscript-note">이 테스트는 JavaScript를 켜야 동작합니다. 브라우저 설정에서 JavaScript를 허용한 뒤 다시 열어 주세요.</p></noscript>
+    </section>
+
+    <!-- 탭 -->
+    <div class="tabs" role="tablist" aria-label="바이럴 테스트 선택">
+      <button class="tab" type="button" role="tab" id="tab-job" aria-controls="panel-job" aria-selected="true" data-tab="job">
+        <span class="tab-kicker">01 · 『취업! 그까이꺼』</span>
+        <strong>AI 시대 채용 생존 지수</strong>
+        <span class="tab-meta">10문항 · 0~100점 · AI 맹신형 → 구조 설계자</span>
+      </button>
+      <button class="tab" type="button" role="tab" id="tab-retire" aria-controls="panel-retire" aria-selected="false" data-tab="retire" tabindex="-1">
+        <span class="tab-kicker">02 · 『은퇴! 그까이꺼』</span>
+        <strong>퇴직 후 첫 1년 준비 지수</strong>
+        <span class="tab-meta">10문항 · 0~100점 · 백지 출발형 → 2막 설계자</span>
+      </button>
+    </div>
+
+    <!-- ══════════ 패널 1: AI 시대 채용 생존 지수 ══════════ -->
+    <section class="panel" id="panel-job" role="tabpanel" aria-labelledby="tab-job" data-panel="job" data-quiz="job">
+
+      <div class="stage" data-stage="start">
+        <div class="start-card">
+          <p class="start-kicker">『취업! 그까이꺼』 · 10문항 · 약 1분</p>
+          <h2>AI 시대 채용 생존 지수</h2>
+          <p class="start-lead">AI가 자소서를 써 주는 시대, 채용담당자가 멈추는 곳은 ‘매끈한 문장’이 아니라 <strong>검증 가능한 판단</strong>입니다. 10문항으로 내 채용 생존 지수와 4가지 유형을 확인하세요.</p>
+          <ol class="ladder">
+            <li><span class="ladder-idx">TYPE 01 · 0~29점</span><strong>AI 맹신형</strong><small>AI가 쓴 문장을 그대로 내는 단계</small></li>
+            <li><span class="ladder-idx">TYPE 02 · 30~54점</span><strong>프롬프트 의존형</strong><small>질문은 잘 넣지만, 답의 검증은 AI에게 맡긴 단계</small></li>
+            <li><span class="ladder-idx">TYPE 03 · 55~79점</span><strong>검증 실무가</strong><small>AI 초안을 내 경험과 숫자로 검증하는 단계</small></li>
+            <li><span class="ladder-idx">TYPE 04 · 80~100점</span><strong>구조 설계자</strong><small>직무 문제부터 면접 방어까지 한 장으로 설계하는 단계</small></li>
+          </ol>
+          <div class="start-actions">
+            <button class="btn btn-navy btn-lg" type="button" data-role="start-btn">테스트 시작하기 →</button>
+            <span class="start-meta">10문항 · 0~100점 · 결과 카드 PNG 저장 · 회원가입 없음</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="stage" data-stage="quiz" hidden>
+        <div class="quiz-head">
+          <span class="quiz-step" data-role="step">Q1 / 10</span>
+          <span class="quiz-area" data-role="area"></span>
+        </div>
+        <div class="bar" role="progressbar" aria-label="진행률" aria-valuemin="0" aria-valuemax="10" aria-valuenow="1"><i data-role="bar"></i></div>
+        <div class="qcard" data-role="qcard">
+          <p class="q-num" data-role="qnum">Q1</p>
+          <h2 class="q-text" data-role="qtext" aria-live="polite"></h2>
+          <div class="opts" data-role="opts" role="group" aria-label="답변 선택"></div>
+        </div>
+        <div class="quiz-nav">
+          <button class="btn btn-outline" type="button" data-role="prev">← 이전 문항</button>
+          <span class="quiz-tip">답을 고르면 다음 문항으로 넘어갑니다 · 숫자 키 1~4</span>
+        </div>
+      </div>
+
+      <div class="stage" data-stage="result" hidden></div>
+    </section>
+
+    <!-- ══════════ 패널 2: 퇴직 후 첫 1년 준비 지수 ══════════ -->
+    <section class="panel" id="panel-retire" role="tabpanel" aria-labelledby="tab-retire" data-panel="retire" data-quiz="retire" hidden>
+
+      <div class="stage" data-stage="start">
+        <div class="start-card">
+          <p class="start-kicker">『은퇴! 그까이꺼』 · 10문항 · 약 1분</p>
+          <h2>퇴직 후 첫 1년 준비 지수</h2>
+          <p class="start-lead">퇴직 후 첫 1년은 통장보다 <strong>하루의 구조</strong>에서 먼저 흔들립니다. 10문항으로 내 준비 지수와 4가지 유형을 확인하세요.</p>
+          <ol class="ladder">
+            <li><span class="ladder-idx">TYPE 01 · 0~29점</span><strong>백지 출발형</strong><small>퇴직하고 나서 생각하자는 단계</small></li>
+            <li><span class="ladder-idx">TYPE 02 · 30~54점</span><strong>통장 올인형</strong><small>돈 계산은 했지만 하루와 관계는 백지인 단계</small></li>
+            <li><span class="ladder-idx">TYPE 03 · 55~79점</span><strong>리듬 준비형</strong><small>하루 리듬과 관계는 잡혔고, 남은 건 2막 소득</small></li>
+            <li><span class="ladder-idx">TYPE 04 · 80~100점</span><strong>2막 설계자</strong><small>통장·리듬·관계·2막 소득까지 설계를 마친 단계</small></li>
+          </ol>
+          <div class="start-actions">
+            <button class="btn btn-navy btn-lg" type="button" data-role="start-btn">테스트 시작하기 →</button>
+            <span class="start-meta">10문항 · 0~100점 · 결과 카드 PNG 저장 · 회원가입 없음</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="stage" data-stage="quiz" hidden>
+        <div class="quiz-head">
+          <span class="quiz-step" data-role="step">Q1 / 10</span>
+          <span class="quiz-area" data-role="area"></span>
+        </div>
+        <div class="bar" role="progressbar" aria-label="진행률" aria-valuemin="0" aria-valuemax="10" aria-valuenow="1"><i data-role="bar"></i></div>
+        <div class="qcard" data-role="qcard">
+          <p class="q-num" data-role="qnum">Q1</p>
+          <h2 class="q-text" data-role="qtext" aria-live="polite"></h2>
+          <div class="opts" data-role="opts" role="group" aria-label="답변 선택"></div>
+        </div>
+        <div class="quiz-nav">
+          <button class="btn btn-outline" type="button" data-role="prev">← 이전 문항</button>
+          <span class="quiz-tip">답을 고르면 다음 문항으로 넘어갑니다 · 숫자 키 1~4</span>
+        </div>
+      </div>
+
+      <div class="stage" data-stage="result" hidden></div>
+    </section>
+
+    <!-- 계산 방식 -->
+    <section class="method" aria-labelledby="method-title">
+      <p class="kicker">HOW IT WORKS</p>
+      <h2 id="method-title">점수와 4가지 유형은 이렇게 계산합니다</h2>
+      <div class="method-grid">
+        <article class="method-card">
+          <span class="method-tag">TEST 01 · 『취업! 그까이꺼』</span>
+          <h3>AI 시대 채용 생존 지수</h3>
+          <p>10문항, 문항마다 10·6·3·0점 → <strong>0~100점</strong>. 네 영역의 합으로 계산합니다.</p>
+          <ul>
+            <li>AI 활용·검증 습관 (3문항 · 30점)</li>
+            <li>직무·문제 정의 (2문항 · 20점)</li>
+            <li>경험·성과 증명 (2문항 · 20점)</li>
+            <li>면접 방어·구조 설계 (3문항 · 30점)</li>
+          </ul>
+          <p class="method-bands">0~29 AI 맹신형 · 30~54 프롬프트 의존형 · 55~79 검증 실무가 · 80~100 구조 설계자</p>
+        </article>
+        <article class="method-card">
+          <span class="method-tag">TEST 02 · 『은퇴! 그까이꺼』</span>
+          <h3>퇴직 후 첫 1년 준비 지수</h3>
+          <p>10문항, 문항마다 10·6·3·0점 → <strong>0~100점</strong>. 네 영역의 합으로 계산합니다.</p>
+          <ul>
+            <li>통장·현금흐름 (3문항 · 30점)</li>
+            <li>하루 리듬·루틴 (3문항 · 30점)</li>
+            <li>관계·역할 (2문항 · 20점)</li>
+            <li>건강·2막 소득 (2문항 · 20점)</li>
+          </ul>
+          <p class="method-bands">0~29 백지 출발형 · 30~54 통장 올인형 · 55~79 리듬 준비형 · 80~100 2막 설계자</p>
+        </article>
+      </div>
+      <p class="note">※ 이 테스트는 참고용 자기점검입니다. 응답 내용은 서버로 전송·저장되지 않으며, 결과는 이 브라우저 안에서만 계산됩니다. 더 간단한 1분 자가진단 2종은 <a href="/check/">자가진단 페이지</a>에서, 무료 체크리스트는 <a href="/#free-pdf">홈페이지 무료 PDF</a>에서 받을 수 있습니다.</p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-brand">김연구 · 그까이꺼 시리즈</p>
+      <p class="footer-links">
+        <a href="/">홈</a>
+        · <a href="/check/">1분 자가진단</a>
+        · <a href="/#free-pdf">무료 PDF 체크리스트</a>
+        · <a href="https://blog.naver.com/rick0907" target="_blank" rel="noopener">네이버 블로그</a>
+        · <a href="https://www.youtube.com/@kimyeonku" target="_blank" rel="noopener">유튜브 @kimyeonku</a>
+      </p>
+      <p class="footer-copy">© 김연구 · 그까이꺼 시리즈 공식 아카이브</p>
+    </div>
+  </footer>
+
+  <!-- 테스트 데이터 (엄격한 JSON — 문항 · 유형 · 조언) -->
+  <script type="application/json" id="quiz-data">
+  {
+    "job": {
+      "key": "job",
+      "label": "AI 시대 채용 생존 지수",
+      "short": "채용 생존 지수",
+      "shortKey": "채용생존지수",
+      "bookTitle": "취업! 그까이꺼",
+      "areas": [
+        { "id": "a1", "name": "AI 활용·검증 습관", "max": 30 },
+        { "id": "a2", "name": "직무·문제 정의", "max": 20 },
+        { "id": "a3", "name": "경험·성과 증명", "max": 20 },
+        { "id": "a4", "name": "면접 방어·구조 설계", "max": 30 }
+      ],
+      "questions": [
+        { "a": "a1", "q": "AI로 자소서·이력서 초안을 만들었을 때, 제출 전 나는?",
+          "o": [
+            "모든 문장을 내 경험·수치·사실과 대조하고, 틀린 곳을 고쳐 쓴다",
+            "매끈한 문장은 다듬되, 핵심 경험만 직접 확인한다",
+            "어색한 부분만 다듬고 대체로 그대로 낸다",
+            "AI가 쓴 문장을 거의 그대로 낸다"
+          ] },
+        { "a": "a1", "q": "AI가 만든 문장에 내가 실제로 하지 않은 일이나 과장된 수치가 들어 있으면?",
+          "o": [
+            "바로 삭제하고, 내가 실제로 한 일과 실제 수치로 바꾼다",
+            "표현을 줄여서 그럴듯하게 고친다",
+            "면접에서 말로 보완하면 된다고 생각한다",
+            "그럴듯하니 그대로 둔다"
+          ] },
+        { "a": "a1", "q": "AI에게 일을 맡기기 전에 내가 먼저 정하는 것은?",
+          "o": [
+            "무엇을 판단 기준으로 삼고, 무엇을 검증할지까지 정한다",
+            "원하는 결과물의 모양(분량·형식)을 정한다",
+            "“잘 써 줘”라고 요청하고 결과를 본다",
+            "AI가 써 주는 대로 받아들인다"
+          ] },
+        { "a": "a3", "q": "경력의 성과를 설명할 때 가장 가까운 것은?",
+          "o": [
+            "전→후 숫자와 내가 직접 한 행동으로 말한다 (예: 오류 12건→2건)",
+            "규모나 기간으로 표현한다 (예: 3년간 담당)",
+            "맡은 일을 나열한다",
+            "“열심히 했다”, “성실했다”로 말한다"
+          ] },
+        { "a": "a4", "q": "자소서에 쓴 경험을 면접에서 되물으면?",
+          "o": [
+            "상황–내 행동–결과–다르게 했다면을 30초 안에 말할 수 있다",
+            "큰 흐름은 말할 수 있지만 수치는 다시 봐야 한다",
+            "쓴 것만 기억나고 배경은 가물가물하다",
+            "AI가 쓴 문장이라 내 말로 설명하기 어렵다"
+          ] },
+        { "a": "a2", "q": "지원하는 회사·직무의 실제 업무를 파악하는 방법은?",
+          "o": [
+            "공고·사업보고서·현직자 인터뷰로 실제 문제 3가지를 적어 본다",
+            "공고의 주요 업무를 꼼꼼히 읽는다",
+            "회사 이름과 직무 이름을 대략 안다",
+            "채용 공고 제목만 본다"
+          ] },
+        { "a": "a2", "q": "내 경력과 그 직무를 어떻게 연결하나?",
+          "o": [
+            "“내 경험이 이 직무의 ○○ 문제를 줄인다”를 한 문장으로 쓴다",
+            "비슷한 업무 경험을 찾아 나열한다",
+            "관련 자격증과 학력을 강조한다",
+            "경력이 많다는 점을 강조한다"
+          ] },
+        { "a": "a3", "q": "채용담당자가 확인할 수 있는 근거 자료로 준비한 것은?",
+          "o": [
+            "자격증·포트폴리오·성과 수치·추천인까지 증거 묶음을 만든다",
+            "자격증과 경력증명서 정도를 준비한다",
+            "이력서에 적은 내용이 전부다",
+            "따로 준비한 것이 없다"
+          ] },
+        { "a": "a4", "q": "같은 경험으로 “왜 그렇게 했나요?”, “다르게 했다면요?”를 물으면?",
+          "o": [
+            "판단 기준과 대안을 미리 적어 두고 답한다",
+            "생각나는 대로 답하지만 크게 흔들리지 않는다",
+            "질문을 받으면 당황한다",
+            "그런 질문은 예상하지 못했다"
+          ] },
+        { "a": "a4", "q": "내 취업 준비는 지금 어떤 구조로 되어 있나?",
+          "o": [
+            "목표 직무 → 부족한 점 → 준비 순서 → 검증 방법을 한 장으로 적어 두었다",
+            "할 일 목록은 있지만 순서와 기준이 없다",
+            "이력서·자소서만 계속 고치고 있다",
+            "그때그때 공고가 보이면 지원한다"
+          ] }
+      ],
+      "areaAdvice": {
+        "a1": [
+          "자소서의 모든 문장을 한 줄씩 읽으며 ‘내가 직접 한 일인가, AI가 지어낸 것인가’를 표시하고, 지어낸 문장은 실제 경험으로 바꾸세요.",
+          "AI에게 맡기기 전에 ‘무엇을 검증할지’를 먼저 적으세요. AI는 초안을, 기준과 검증은 내가 맡습니다."
+        ],
+        "a2": [
+          "지원 공고의 주요 업무 세 줄을 그대로 옮겨 적고, 그 회사·직무의 ‘지금 문제’를 하나 적어 보세요.",
+          "첫 문단 끝에 ‘내 경험 ○○이 이 직무의 ○○을 줄인다’는 연결 문장을 한 줄 더하세요."
+        ],
+        "a3": [
+          "성과를 ‘전 → 후’ 숫자로 바꾸세요. 예: 오류 12건 → 2건, 처리 시간 2시간 → 40분.",
+          "경력마다 회사·기간·역할을 한 줄로 적고, 확인 가능한 근거(자격증·포트폴리오·수치)를 괄호로 붙이세요."
+        ],
+        "a4": [
+          "자소서에 쓴 경험마다 상황–내 행동–결과를 세 줄로 적고, ‘왜 그렇게 했나요?’의 답을 한 문장씩 미리 쓰세요.",
+          "목표 직무 → 부족한 점 → 준비 순서 → 검증 방법을 한 장에 적어, 지원 전략을 구조로 만드세요."
+        ]
+      },
+      "types": [
+        { "min": 0, "no": "01", "name": "AI 맹신형", "tagline": "AI가 쓴 문장을 그대로 내는 단계",
+          "desc": "AI가 써 준 문장을 검증 없이 그대로 내고 있습니다. 매끈한 문장은 채용담당자에게 ‘이 사람이 무엇을 판단하고 검증했는가’를 보여 주지 못합니다. 지금 필요한 것은 더 좋은 프롬프트가 아니라, 내가 직접 확인한 경험과 숫자입니다.",
+          "strength": ["빠르게 초안을 만들 수 있다", "새 도구를 겁내지 않는다"],
+          "trap": "AI가 만든 문장과 내 경험의 차이를 구분하지 못한 채 제출하게 됩니다." },
+        { "min": 30, "no": "02", "name": "프롬프트 의존형", "tagline": "질문은 잘 넣지만, 답의 검증은 AI에게 맡긴 단계",
+          "desc": "AI 활용은 능숙하지만, 면접에서 되물으면 내 말로 설명하기 어렵습니다. 합격을 가르는 것은 ‘AI를 쓴 흔적’이 아니라 ‘내가 판단하고 검증한 흔적’입니다. 오늘부터 AI 답변 옆에 ‘내가 확인한 사실’을 한 줄씩 적어 보세요.",
+          "strength": ["AI로 빠르게 구조를 잡는다", "형식을 맞추는 감각이 있다"],
+          "trap": "AI가 쓴 경험과 수치를 내 것처럼 말하다 꼬리질문에서 무너집니다." },
+        { "min": 55, "no": "03", "name": "검증 실무가", "tagline": "AI 초안을 내 경험과 숫자로 검증하는 단계",
+          "desc": "경험을 숫자와 근거로 증명하는 습관이 잡혀 있습니다. 이제 한 단계만 더 올리면 됩니다. 직무의 문제를 먼저 정의하고, 지원 전략 전체를 ‘검증 가능한 구조’로 설계하세요.",
+          "strength": ["성과를 숫자로 말한다", "근거 자료를 준비한다"],
+          "trap": "직무 문제 정의와 준비 순서가 없으면 ‘좋은 지원자’에서 멈춥니다." },
+        { "min": 80, "no": "04", "name": "구조 설계자", "tagline": "직무 문제부터 면접 방어까지 한 장으로 설계하는 단계",
+          "desc": "AI는 도구로 쓰고, 판단과 검증은 내가 합니다. 채용담당자가 가장 찾는 지원자입니다. 이제는 이력을 더 쌓기보다, 이 구조를 다른 사람에게 설명하고 다듬는 데 시간을 쓰세요.",
+          "strength": ["문제 → 행동 → 증거를 구조로 말한다", "꼬리질문을 예상해 미리 준비한다"],
+          "trap": "준비가 완벽해도 지원 빈도와 피드백 루프가 끊기면 기회가 줄어듭니다." }
+      ],
+      "cta": {
+        "pdfHref": "../assets/ai-resume-checklist.pdf",
+        "pdfLabel": "무료 체크리스트 PDF 받기",
+        "youtubeHref": "https://www.youtube.com/watch?v=QIH56aPZkLg",
+        "youtubeLabel": "유튜브 롱폼 보기",
+        "checkHref": "../check/#job",
+        "checkLabel": "1분 자가진단도 해보기",
+        "stores": [
+          { "name": "교보문고", "kind": "종이책", "url": "https://product.kyobobook.co.kr/detail/S000216066241" },
+          { "name": "YES24", "kind": "전자책", "url": "https://m.yes24.com/goods/detail/142958641" },
+          { "name": "리디", "kind": "전자책", "url": "https://ridibooks.com/books/4381000490" }
+        ]
+      }
+    },
+    "retire": {
+      "key": "retire",
+      "label": "퇴직 후 첫 1년 준비 지수",
+      "short": "은퇴 첫 1년 준비 지수",
+      "shortKey": "은퇴첫1년",
+      "bookTitle": "은퇴! 그까이꺼",
+      "areas": [
+        { "id": "a1", "name": "통장·현금흐름", "max": 30 },
+        { "id": "a2", "name": "하루 리듬·루틴", "max": 30 },
+        { "id": "a3", "name": "관계·역할", "max": 20 },
+        { "id": "a4", "name": "건강·2막 소득", "max": 20 }
+      ],
+      "questions": [
+        { "a": "a1", "q": "퇴직 후 매달 나가는 고정비(생활비·보험·대출·통신비) 총액을?",
+          "o": [
+            "항목별로 적어 두었고, 줄일 수 있는 것도 표시해 두었다",
+            "대략 얼마인지는 안다",
+            "통장에서 빠져나가는 대로 산다",
+            "생각해 본 적 없다"
+          ] },
+        { "a": "a1", "q": "소득이 끊겨도 버틸 수 있는 기간은?",
+          "o": [
+            "12개월 이상 버틸 수 있는 비상금이 따로 있다",
+            "6개월 정도는 버틸 수 있다",
+            "3개월 정도 버틴다",
+            "다음 달이 걱정이다"
+          ] },
+        { "a": "a1", "q": "퇴직 후 달라지는 돈의 규칙(국민연금 수령 시점·건강보험 지역가입 전환·세금)을?",
+          "o": [
+            "세 가지 모두 조회해서 숫자로 적어 두었다",
+            "국민연금 예상 수령액은 확인했다",
+            "들어서 대략 안다",
+            "처음 듣는다"
+          ] },
+        { "a": "a2", "q": "퇴직 후 평일 하루 시간표를?",
+          "o": [
+            "기상·운동·배움·일까지 시간 단위로 짜서 2주째 지키고 있다",
+            "시간 단위로 한 번 적어 본 적이 있다",
+            "머릿속에 대략 그려져 있다",
+            "퇴직하면 그때 생각하려고 한다"
+          ] },
+        { "a": "a2", "q": "퇴직 후 ‘하루의 기준’이 될 루틴은?",
+          "o": [
+            "기상 시간·운동·식사 시간이 정해져 있고 이미 지키고 있다",
+            "계획은 있지만 아직 시작 전이다",
+            "하나 정도는 해 볼 생각이다",
+            "자유롭게 지내고 싶다"
+          ] },
+        { "a": "a2", "q": "‘할 일 없음’이 불안해지지 않도록 정해 둔 정기 활동(배움·봉사·모임)은?",
+          "o": [
+            "요일과 시간이 정해진 활동이 2개 이상 있고 참여 중이다",
+            "하나쯤 정하는 중이다",
+            "관심 있는 것만 적어 두었다",
+            "없다"
+          ] },
+        { "a": "a3", "q": "퇴직 후에도 자주 연락할 사람(가족 제외)을?",
+          "o": [
+            "세 명 이상 이름을 댈 수 있고, 이번 달에 만날 약속도 있다",
+            "두세 명 정도는 있다",
+            "한 명은 있다",
+            "회사 사람들뿐이었다"
+          ] },
+        { "a": "a3", "q": "‘직함 없이 나는 무엇을 하는 사람인가’를?",
+          "o": [
+            "한 문장으로 말할 수 있고, 실제로 그 문장으로 소개해 봤다",
+            "한 문장으로 말할 수는 있다",
+            "망설여진다",
+            "직함을 빼면 나를 어떻게 소개할지 모르겠다"
+          ] },
+        { "a": "a4", "q": "최근 1년 안에 건강검진을 받고 관리 수치를?",
+          "o": [
+            "검진을 받았고, 관리할 수치와 운동·식단 계획까지 정해 두었다",
+            "검진은 받았고 결과도 알고 있다",
+            "검진은 받았지만 결과를 자세히 보지 않았다",
+            "1년 넘게 받지 않았다"
+          ] },
+        { "a": "a4", "q": "은퇴 후 이어 갈 ‘2막 소득’의 씨앗은?",
+          "o": [
+            "후보를 하나 정해 이번 달에 작게 시험해 봤다 (수입·반응 기록)",
+            "구체적인 후보를 하나 정했다",
+            "고민 중인 후보가 몇 개 있다",
+            "아직 없다"
+          ] }
+      ],
+      "areaAdvice": {
+        "a1": [
+          "이번 주에 통장·카드 내역에서 고정비 항목만 뽑아 월 총액을 한 장에 적어 보세요. 숫자로 보이면 소득 공백의 크기가 바로 보입니다.",
+          "국민연금 예상 수령액(‘내 연금 알아보기’)과 지역가입자 건강보험료를 조회해, 첫 1년 월 예산표를 완성해 두세요."
+        ],
+        "a2": [
+          "평일 기상 시간을 출근 때와 같은 시각으로 고정하고, 오전에 할 일 하나를 전날 밤 미리 정해 두세요.",
+          "주 2회 이상 집 밖에서 사람을 만나는 정기 활동을 캘린더에 먼저 박아 두세요."
+        ],
+        "a3": [
+          "가족을 뺀 연락할 사람 세 명을 이름으로 적고, 이번 주에 한 명에게 먼저 안부를 전해 보세요.",
+          "직함 대신 ‘내가 잘하는 것 + 남에게 주는 가치’를 한 문장으로 다듬어, 소개할 자리에서 바로 꺼내 쓰세요."
+        ],
+        "a4": [
+          "3개월 안에 건강검진을 예약하고, 2막 소득 씨앗 하나를 골라 이번 달에 작게 시험해 보세요.",
+          "관리할 건강 수치를 정하고, 2막 소득 씨앗은 ‘작게 시험 → 기록 → 조정’을 반복해 보세요."
+        ]
+      },
+      "types": [
+        { "min": 0, "no": "01", "name": "백지 출발형", "tagline": "퇴직하고 나서 생각하자는 단계",
+          "desc": "돈·하루·관계·일 중에서 미리 정해 둔 것이 아직 없습니다. 퇴직 후 첫 1년은 의지가 아니라 미리 정한 구조가 지켜 줍니다. 오늘 숫자 하나(고정비 총액)부터 적어 보세요.",
+          "strength": ["구속 없이 자유롭게 시작할 수 있다", "지금부터 준비할 시간이 있다"],
+          "trap": "준비 없이 맞는 첫 1년은 ‘자유’가 아니라 ‘공백’이 됩니다." },
+        { "min": 30, "no": "02", "name": "통장 올인형", "tagline": "돈 계산은 했지만 하루와 관계는 백지인 단계",
+          "desc": "고정비와 생활비는 어느 정도 계산해 두었습니다. 하지만 퇴직 후 무너지는 것은 통장보다 ‘하루의 구조’와 ‘사람’입니다. 돈 점검은 유지하고, 시간표·연락할 사람·2막 소득 씨앗을 하나씩 채우세요.",
+          "strength": ["돈의 흐름을 숫자로 본다", "현실 감각이 있다"],
+          "trap": "돈만 준비하면 ‘할 일 없음’과 ‘역할 상실’에서 흔들립니다." },
+        { "min": 55, "no": "03", "name": "리듬 준비형", "tagline": "하루 리듬과 관계는 잡혔고, 남은 건 2막 소득",
+          "desc": "기상·운동·정기 활동과 연락할 사람이 이미 정해져 있습니다. 이제 첫 1년을 ‘안정’에서 ‘2막’으로 넘길 씨앗 하나만 정하면 됩니다. 수입이 나지 않아도 좋습니다. 이번 달에 작게 시험해 보세요.",
+          "strength": ["하루의 리듬이 잡혀 있다", "직함 없이 나를 소개할 수 있다"],
+          "trap": "2막 소득 씨앗을 미루면 ‘잘 지내는 은퇴’에서 멈춥니다." },
+        { "min": 80, "no": "04", "name": "2막 설계자", "tagline": "통장·리듬·관계·2막 소득까지 설계를 마친 단계",
+          "desc": "퇴직 후 첫 1년의 네 기둥이 모두 서 있습니다. 인생 2막을 설계로 맞이하는 사람입니다. 이제는 씨앗을 조금 더 키우고, 주변의 예비 은퇴자에게 이 테스트를 건네 보세요.",
+          "strength": ["네 영역을 균형 있게 준비했다", "2막 소득을 실제로 시험한다"],
+          "trap": "계획이 완벽해도 건강 수치와 사람의 변수는 매년 다시 점검해야 합니다." }
+      ],
+      "cta": {
+        "pdfHref": "../assets/retirement-first-year-checklist.pdf",
+        "pdfLabel": "무료 체크리스트 PDF 받기",
+        "youtubeHref": "https://www.youtube.com/watch?v=JdJaGWdSDeA",
+        "youtubeLabel": "유튜브 롱폼 보기",
+        "checkHref": "../check/#retire",
+        "checkLabel": "1분 자가진단도 해보기",
+        "stores": [
+          { "name": "교보문고", "kind": "종이책", "url": "https://product.kyobobook.co.kr/detail/S000216186377" },
+          { "name": "YES24", "kind": "전자책", "url": "https://m.yes24.com/goods/detail/144220812" },
+          { "name": "리디", "kind": "전자책", "url": "https://ridibooks.com/books/4381000516" }
+        ]
+      }
+    }
+  }
+  </script>
+
+  <script>
+    (function () {
+      'use strict';
+
+      var QUIZZES = JSON.parse(document.getElementById('quiz-data').textContent);
+      var SITE_URL = 'https://kimyeonku-blip.github.io/quiz/';
+      var TAGS = '#김연구 #김연구작가 #김연구교수';
+      var PTS = [10, 6, 3, 0];
+      var ORDER = {
+        job: [1, 3, 0, 2, 2, 0, 3, 1, 0, 2],
+        retire: [2, 0, 3, 1, 1, 3, 0, 2, 3, 0]
+      };
+      var FONT_STACK = '"Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif';
+      var NAVY = '#1E293B', GOLD = '#B45309', MUTED = '#57534E', LINE = '#E7E4DC', SOFT = '#F1EEE6', SOFT_LINE = '#E3DED2', BG = '#FAF9F6';
+      var RING_C = 2 * Math.PI * 52;
+      var REDUCED = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+
+      function sendEvent(path, title) {
+        try {
+          if (window.goatcounter && typeof window.goatcounter.count === 'function') {
+            window.goatcounter.count({ path: path, title: title, event: true });
+          }
+        } catch (e) {}
+      }
+
+      function fallbackCopy(text) {
+        var ta = document.createElement('textarea');
+        ta.value = text;
+        ta.setAttribute('readonly', '');
+        ta.style.position = 'fixed';
+        ta.style.top = '0';
+        ta.style.left = '-9999px';
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); } catch (e) {}
+        document.body.removeChild(ta);
+      }
+
+      function copyText(text, done) {
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text); done(); });
+        } else {
+          fallbackCopy(text);
+          done();
+        }
+      }
+
+      function stripSpaces(text) {
+        var out = '';
+        var s = String(text);
+        for (var i = 0; i < s.length; i++) {
+          var ch = s.charAt(i);
+          if (ch !== ' ' && ch !== '\n' && ch !== '\t') out += ch;
+        }
+        return out;
+      }
+
+      function areaById(quiz, id) {
+        for (var i = 0; i < quiz.areas.length; i++) {
+          if (quiz.areas[i].id === id) return quiz.areas[i];
+        }
+        return quiz.areas[0];
+      }
+
+      function typeFor(quiz, score) {
+        var t = quiz.types[0];
+        for (var i = 0; i < quiz.types.length; i++) {
+          if (score >= quiz.types[i].min) t = quiz.types[i];
+        }
+        return t;
+      }
+
+      function encodeResult(quiz, res) {
+        var arr = [quiz.key, res.score];
+        for (var i = 0; i < quiz.areas.length; i++) {
+          arr.push(res.areaScores[quiz.areas[i].id] || 0);
+        }
+        return '#' + arr.join('-');
+      }
+
+      function decodeResult(hash) {
+        var raw = String(hash || '');
+        var h = raw.charAt(0) === '#' ? raw.slice(1) : raw;
+        if (!h) return null;
+        var seg = h.split('-');
+        var key = seg[0];
+        if (!QUIZZES[key]) return null;
+        if (seg.length !== 6) return { key: key, result: null };
+        var quiz = QUIZZES[key];
+        var score = parseInt(seg[1], 10);
+        if (isNaN(score) || score < 0 || score > 100) return { key: key, result: null };
+        var areaScores = {};
+        var sum = 0;
+        for (var i = 0; i < quiz.areas.length; i++) {
+          var v = parseInt(seg[2 + i], 10);
+          var a = quiz.areas[i];
+          if (isNaN(v) || v < 0 || v > a.max) return { key: key, result: null };
+          areaScores[a.id] = v;
+          sum += v;
+        }
+        if (sum !== score) return { key: key, result: null };
+        return { key: key, result: { score: score, areaScores: areaScores, type: typeFor(quiz, score) } };
+      }
+
+      /* ── Canvas 결과 카드 (1080×1080) ── */
+      function rrect(ctx, x, y, w, h, r) {
+        var rr = Math.min(r, w / 2, h / 2);
+        ctx.beginPath();
+        ctx.moveTo(x + rr, y);
+        ctx.lineTo(x + w - rr, y);
+        ctx.arcTo(x + w, y, x + w, y + rr, rr);
+        ctx.lineTo(x + w, y + h - rr);
+        ctx.arcTo(x + w, y + h, x + w - rr, y + h, rr);
+        ctx.lineTo(x + rr, y + h);
+        ctx.arcTo(x, y + h, x, y + h - rr, rr);
+        ctx.lineTo(x, y + rr);
+        ctx.arcTo(x, y, x + rr, y, rr);
+        ctx.closePath();
+      }
+
+      function wrapLines(ctx, text, maxWidth) {
+        var words = String(text).split(' ');
+        var lines = [];
+        var cur = '';
+        for (var i = 0; i < words.length; i++) {
+          var w = words[i];
+          if (!w) continue;
+          var test = cur ? (cur + ' ' + w) : w;
+          if (ctx.measureText(test).width <= maxWidth) {
+            cur = test;
+          } else {
+            if (cur) lines.push(cur);
+            if (ctx.measureText(w).width > maxWidth) {
+              var chunk = '';
+              for (var c = 0; c < w.length; c++) {
+                if (chunk && ctx.measureText(chunk + w.charAt(c)).width > maxWidth) {
+                  lines.push(chunk);
+                  chunk = '';
+                }
+                chunk += w.charAt(c);
+              }
+              cur = chunk;
+            } else {
+              cur = w;
+            }
+          }
+        }
+        if (cur) lines.push(cur);
+        return lines;
+      }
+
+      function drawCard(canvas, quiz, res) {
+        if (!canvas || !canvas.getContext) return;
+        var W = 1080, H = 1080;
+        var ctx = canvas.getContext('2d');
+        if (!ctx) return;
+
+        ctx.save();
+        ctx.fillStyle = BG;
+        ctx.fillRect(0, 0, W, H);
+
+        rrect(ctx, 44, 44, 992, 992, 44);
+        ctx.fillStyle = '#FFFFFF';
+        ctx.fill();
+        ctx.strokeStyle = SOFT_LINE;
+        ctx.lineWidth = 2;
+        ctx.stroke();
+
+        ctx.fillStyle = GOLD;
+        rrect(ctx, 100, 98, 8, 36, 4);
+        ctx.fill();
+
+        ctx.textBaseline = 'alphabetic';
+
+        ctx.textAlign = 'left';
+        ctx.font = '700 26px ' + FONT_STACK;
+        ctx.fillStyle = GOLD;
+        ctx.fillText('김연구 작가 · 그까이꺼 시리즈', 122, 128);
+        ctx.textAlign = 'right';
+        ctx.font = '500 26px ' + FONT_STACK;
+        ctx.fillStyle = MUTED;
+        ctx.fillText(quiz.label, 980, 128);
+
+        ctx.strokeStyle = LINE;
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.moveTo(100, 164);
+        ctx.lineTo(980, 164);
+        ctx.stroke();
+
+        /* 점수 링 */
+        var cx = 840, cy = 336, r = 116;
+        ctx.lineWidth = 22;
+        ctx.strokeStyle = SOFT;
+        ctx.beginPath();
+        ctx.arc(cx, cy, r, 0, Math.PI * 2);
+        ctx.stroke();
+        if (res.score > 0) {
+          ctx.strokeStyle = GOLD;
+          ctx.lineCap = 'round';
+          ctx.beginPath();
+          ctx.arc(cx, cy, r, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * (res.score / 100));
+          ctx.stroke();
+          ctx.lineCap = 'butt';
+        }
+        var ns = 100;
+        while (ns > 40) {
+          ctx.font = '800 ' + ns + 'px ' + FONT_STACK;
+          if (ctx.measureText(String(res.score)).width <= 186) break;
+          ns -= 4;
+        }
+        ctx.fillStyle = NAVY;
+        ctx.textAlign = 'center';
+        ctx.fillText(String(res.score), cx, cy + 22);
+        ctx.font = '500 28px ' + FONT_STACK;
+        ctx.fillStyle = MUTED;
+        ctx.fillText('/ 100점', cx, cy + 64);
+
+        /* 유형 */
+        ctx.textAlign = 'left';
+        ctx.font = '800 28px ' + FONT_STACK;
+        ctx.fillStyle = GOLD;
+        ctx.fillText('TYPE ' + res.type.no + ' / 04', 100, 232);
+
+        var fs = 90;
+        while (fs > 46) {
+          ctx.font = '800 ' + fs + 'px ' + FONT_STACK;
+          if (ctx.measureText(res.type.name).width <= 596) break;
+          fs -= 4;
+        }
+        ctx.fillStyle = NAVY;
+        ctx.fillText(res.type.name, 100, 342);
+
+        ctx.font = '500 36px ' + FONT_STACK;
+        ctx.fillStyle = MUTED;
+        var lines = wrapLines(ctx, res.type.tagline, 596);
+        if (lines.length > 2) lines = lines.slice(0, 2);
+        for (var li = 0; li < lines.length; li++) {
+          ctx.fillText(lines[li], 100, 416 + li * 50);
+        }
+
+        /* 영역별 점수 */
+        ctx.font = '800 24px ' + FONT_STACK;
+        ctx.fillStyle = GOLD;
+        ctx.textAlign = 'left';
+        ctx.fillText('영역별 점수', 100, 528);
+
+        var y = 568;
+        for (var a = 0; a < quiz.areas.length; a++) {
+          var area = quiz.areas[a];
+          var s = res.areaScores[area.id] || 0;
+          var ratio = area.max ? s / area.max : 0;
+          ctx.textAlign = 'left';
+          ctx.font = '700 28px ' + FONT_STACK;
+          ctx.fillStyle = NAVY;
+          ctx.fillText(area.name, 100, y + 26);
+          ctx.textAlign = 'right';
+          ctx.font = '500 26px ' + FONT_STACK;
+          ctx.fillStyle = MUTED;
+          ctx.fillText(s + ' / ' + area.max, 980, y + 26);
+          rrect(ctx, 100, y + 40, 880, 14, 7);
+          ctx.fillStyle = SOFT;
+          ctx.fill();
+          if (ratio > 0) {
+            rrect(ctx, 100, y + 40, Math.max(14, 880 * ratio), 14, 7);
+            ctx.fillStyle = ratio < 0.5 ? GOLD : NAVY;
+            ctx.fill();
+          }
+          y += 68;
+        }
+
+        ctx.strokeStyle = LINE;
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.moveTo(100, 856);
+        ctx.lineTo(980, 856);
+        ctx.stroke();
+
+        ctx.textAlign = 'left';
+        ctx.font = '700 30px ' + FONT_STACK;
+        ctx.fillStyle = NAVY;
+        ctx.fillText('나도 해보기 — kimyeonku-blip.github.io/quiz', 100, 912);
+        ctx.font = '500 24px ' + FONT_STACK;
+        ctx.fillStyle = MUTED;
+        ctx.fillText('『' + quiz.bookTitle + '』 김연구 지음 · 심플릿', 100, 958);
+
+        ctx.textAlign = 'right';
+        ctx.font = '700 22px ' + FONT_STACK;
+        ctx.fillStyle = GOLD;
+        ctx.fillText('0~100점 · 4유형 테스트', 980, 958);
+
+        ctx.restore();
+      }
+
+      function animateCount(el, target) {
+        if (!el) return;
+        if (!window.requestAnimationFrame) { el.textContent = String(target); return; }
+        var start = null, dur = 700;
+        function step(ts) {
+          if (start === null) start = ts;
+          var p = Math.min(1, (ts - start) / dur);
+          var eased = 1 - Math.pow(1 - p, 3);
+          el.textContent = String(Math.round(target * eased));
+          if (p < 1) requestAnimationFrame(step);
+          else el.textContent = String(target);
+        }
+        requestAnimationFrame(step);
+      }
+
+      function downloadCard(canvas, nameCore) {
+        if (!canvas) return;
+        var filename = '김연구_그까이꺼_' + nameCore + '.png';
+        function openDataUrl() {
+          var data = canvas.toDataURL('image/png');
+          var w = window.open(data, '_blank');
+          if (!w) {
+            var a = document.createElement('a');
+            a.href = data;
+            a.download = filename;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+          }
+        }
+        function saveBlob(blob) {
+          if (navigator.msSaveOrOpenBlob) { navigator.msSaveOrOpenBlob(blob, filename); return; }
+          if (!window.URL || !URL.createObjectURL) { openDataUrl(); return; }
+          var url = URL.createObjectURL(blob);
+          var a = document.createElement('a');
+          a.href = url;
+          a.download = filename;
+          a.style.display = 'none';
+          document.body.appendChild(a);
+          a.click();
+          setTimeout(function () {
+            if (a.parentNode) a.parentNode.removeChild(a);
+            URL.revokeObjectURL(url);
+          }, 1200);
+        }
+        if (canvas.toBlob) {
+          canvas.toBlob(function (blob) {
+            if (blob) saveBlob(blob); else openDataUrl();
+          }, 'image/png');
+        } else {
+          openDataUrl();
+        }
+      }
+
+      /* ── 해시 · 탭 ── */
+      var tabButtons = Array.prototype.slice.call(document.querySelectorAll('.tab[role="tab"]'));
+      var panels = Array.prototype.slice.call(document.querySelectorAll('.panel[role="tabpanel"]'));
+      var controllers = {};
+
+      function replaceHash(h) {
+        if (window.history && history.replaceState) {
+          try { history.replaceState(null, '', h); } catch (e) {}
+        }
+      }
+
+      function scrollToEl(el) {
+        if (el && el.scrollIntoView) {
+          el.scrollIntoView({ behavior: REDUCED ? 'auto' : 'smooth', block: 'start' });
+        }
+      }
+
+      function activateTab(key, silent) {
+        tabButtons.forEach(function (t) {
+          var on = t.getAttribute('data-tab') === key;
+          t.setAttribute('aria-selected', on ? 'true' : 'false');
+          t.tabIndex = on ? 0 : -1;
+        });
+        panels.forEach(function (p) {
+          p.hidden = p.getAttribute('data-panel') !== key;
+        });
+        if (!silent) replaceHash('#' + key);
+      }
+
+      /* ── 테스트 컨트롤러 ── */
+      function createController(key) {
+        var quiz = QUIZZES[key];
+        var panel = document.getElementById('panel-' + key);
+        var elStart = panel.querySelector('[data-stage="start"]');
+        var elQuiz = panel.querySelector('[data-stage="quiz"]');
+        var elResult = panel.querySelector('[data-stage="result"]');
+        var startBtn = elStart.querySelector('[data-role="start-btn"]');
+        var stepEl = elQuiz.querySelector('[data-role="step"]');
+        var areaEl = elQuiz.querySelector('[data-role="area"]');
+        var barEl = elQuiz.querySelector('[data-role="bar"]');
+        var barWrap = elQuiz.querySelector('.bar');
+        var qcard = elQuiz.querySelector('[data-role="qcard"]');
+        var qnumEl = elQuiz.querySelector('[data-role="qnum"]');
+        var qtextEl = elQuiz.querySelector('[data-role="qtext"]');
+        var optsEl = elQuiz.querySelector('[data-role="opts"]');
+        var prevBtn = elQuiz.querySelector('[data-role="prev"]');
+        var total = quiz.questions.length;
+
+        var st = { step: 'start', idx: 0, answers: [], result: null, lock: false, timer: null };
+
+        function resetAnswers() {
+          st.answers = [];
+          for (var i = 0; i < total; i++) st.answers.push(-1);
+        }
+        resetAnswers();
+
+        function showStage(name) {
+          st.step = name;
+          elStart.hidden = name !== 'start';
+          elQuiz.hidden = name !== 'quiz';
+          elResult.hidden = name !== 'result';
+        }
+
+        function updateProgress() {
+          if (st.step === 'result') {
+            barEl.style.width = '100%';
+            if (barWrap) barWrap.setAttribute('aria-valuenow', String(total));
+            return;
+          }
+          var cur = Math.min(total, st.idx + 1);
+          stepEl.textContent = 'Q' + cur + ' / ' + total;
+          areaEl.textContent = areaById(quiz, quiz.questions[st.idx].a).name;
+          barEl.style.width = Math.round((cur / total) * 100) + '%';
+          if (barWrap) barWrap.setAttribute('aria-valuenow', String(cur));
+        }
+
+        function choose(oi, btn) {
+          if (st.lock) return;
+          st.answers[st.idx] = oi;
+          var all = optsEl.querySelectorAll('.opt-btn');
+          for (var i = 0; i < all.length; i++) all[i].classList.remove('is-selected');
+          btn.classList.add('is-selected');
+          st.lock = true;
+          st.timer = setTimeout(function () {
+            st.lock = false;
+            if (st.idx < total - 1) {
+              st.idx += 1;
+              renderQuestion('next');
+              updateProgress();
+            } else {
+              finish();
+            }
+          }, REDUCED ? 60 : 260);
+        }
+
+        function renderQuestion(dir) {
+          var i = st.idx;
+          var q = quiz.questions[i];
+          qnumEl.textContent = 'Q' + (i + 1);
+          qtextEl.textContent = q.q;
+          optsEl.innerHTML = '';
+          var shift = ORDER[key][i] % 4;
+          for (var k = 0; k < 4; k++) {
+            (function (di) {
+              var oi = (di + shift) % 4;
+              var b = document.createElement('button');
+              b.type = 'button';
+              b.className = 'opt-btn' + (st.answers[i] === oi ? ' is-selected' : '');
+              b.setAttribute('data-o', String(oi));
+              var letter = document.createElement('span');
+              letter.className = 'opt-letter';
+              letter.textContent = 'ABCD'.charAt(di);
+              var txt = document.createElement('span');
+              txt.className = 'opt-text';
+              txt.textContent = q.o[oi];
+              b.appendChild(letter);
+              b.appendChild(txt);
+              b.addEventListener('click', function () { choose(oi, b); });
+              optsEl.appendChild(b);
+            })(k);
+          }
+          prevBtn.disabled = (i === 0);
+          qcard.classList.remove('anim-next', 'anim-prev');
+          if (dir && !REDUCED) {
+            void qcard.offsetWidth;
+            qcard.classList.add(dir === 'prev' ? 'anim-prev' : 'anim-next');
+          }
+        }
+
+        function goPrev() {
+          if (st.lock || st.idx <= 0) return;
+          st.idx -= 1;
+          renderQuestion('prev');
+          updateProgress();
+        }
+
+        function compute() {
+          var areaScores = {};
+          var totalScore = 0;
+          for (var i = 0; i < quiz.areas.length; i++) areaScores[quiz.areas[i].id] = 0;
+          for (var q = 0; q < total; q++) {
+            var oi = st.answers[q];
+            if (oi < 0) oi = 3;
+            var pts = PTS[oi] || 0;
+            areaScores[quiz.questions[q].a] += pts;
+            totalScore += pts;
+          }
+          return { score: totalScore, areaScores: areaScores, type: typeFor(quiz, totalScore) };
+        }
+
+        function resultText(res, withUrl) {
+          var lines = [];
+          lines.push('[' + quiz.label + '] 나는 “' + res.type.name + '” · ' + res.score + '점 / 100점');
+          var parts = [];
+          for (var i = 0; i < quiz.areas.length; i++) {
+            var a = quiz.areas[i];
+            parts.push(a.name + ' ' + (res.areaScores[a.id] || 0) + '/' + a.max);
+          }
+          lines.push(parts.join(' · '));
+          lines.push('“' + res.type.tagline + '”');
+          if (withUrl) lines.push('나도 해보기 → ' + SITE_URL + encodeResult(quiz, res));
+          lines.push(TAGS);
+          return lines.join('\n');
+        }
+
+        function renderResult(res, fromShare) {
+          var type = res.type;
+          var i, a, s, ratio;
+
+          var areaHtml = '';
+          for (i = 0; i < quiz.areas.length; i++) {
+            a = quiz.areas[i];
+            s = res.areaScores[a.id] || 0;
+            ratio = a.max ? s / a.max : 0;
+            areaHtml += '<li class="area-row' + (ratio < 0.5 ? ' is-low' : '') + '">'
+              + '<div class="area-top"><span>' + a.name + '</span><span class="area-score">' + s + ' / ' + a.max + '</span></div>'
+              + '<div class="area-bar"><i style="width:' + Math.round(ratio * 100) + '%"></i></div>'
+              + '</li>';
+          }
+
+          var ranked = [];
+          for (i = 0; i < quiz.areas.length; i++) {
+            a = quiz.areas[i];
+            s = res.areaScores[a.id] || 0;
+            ranked.push({ id: a.id, ratio: a.max ? s / a.max : 0, order: i });
+          }
+          ranked.sort(function (x, y) { return (x.ratio - y.ratio) || (x.order - y.order); });
+          var adviceHtml = '';
+          for (i = 0; i < 3 && i < ranked.length; i++) {
+            var tips = quiz.areaAdvice[ranked[i].id];
+            adviceHtml += '<li>' + (ranked[i].ratio < 0.5 ? tips[0] : tips[1]) + '</li>';
+          }
+
+          var strengthHtml = '';
+          for (i = 0; i < type.strength.length; i++) strengthHtml += '<li>' + type.strength[i] + '</li>';
+
+          var storesHtml = '';
+          for (i = 0; i < quiz.cta.stores.length; i++) {
+            var stv = quiz.cta.stores[i];
+            storesHtml += '<a class="store" href="' + stv.url + '" target="_blank" rel="noopener">' + stv.name + '<small>' + stv.kind + '</small></a>';
+          }
+
+          var hp = fromShare
+            ? '<div class="shared-banner"><span>친구가 공유한 결과입니다. 같은 10문항에 답해 보세요.</span><button type="button" class="btn btn-navy" data-role="retake">나도 테스트 하기 →</button></div>'
+            : '';
+
+          var dashLen = RING_C.toFixed(1);
+          var offset = (RING_C * (1 - res.score / 100)).toFixed(1);
+
+          var html = '<div class="result-card">'
+            + hp
+            + '<p class="result-kicker">' + quiz.label + ' · 진단 결과</p>'
+            + '<div class="type-row">'
+            +   '<div class="type-main">'
+            +     '<span class="type-idx">TYPE ' + type.no + ' / 04</span>'
+            +     '<h2 class="type-name">' + type.name + '</h2>'
+            +     '<p class="type-tagline">' + type.tagline + '</p>'
+            +   '</div>'
+            +   '<div class="score-ring" role="img" aria-label="' + res.score + '점 / 100점">'
+            +     '<svg viewBox="0 0 120 120" aria-hidden="true">'
+            +       '<circle cx="60" cy="60" r="52" class="ring-track"></circle>'
+            +       '<circle cx="60" cy="60" r="52" class="ring-fill" data-role="ring" style="stroke-dasharray:' + dashLen + ';stroke-dashoffset:' + dashLen + '"></circle>'
+            +     '</svg>'
+            +     '<div class="score-val"><strong data-role="score-num">0</strong><span>/ 100점</span></div>'
+            +   '</div>'
+            + '</div>'
+            + '<p class="type-desc">' + type.desc + '</p>'
+            + '<div class="traits">'
+            +   '<div class="trait"><h4>이런 점이 강점이에요</h4><ul>' + strengthHtml + '</ul></div>'
+            +   '<div class="trait trait-trap"><h4>놓치기 쉬운 함정</h4><p>' + type.trap + '</p></div>'
+            + '</div>'
+            + '<h4 class="block-title">영역별 점수</h4>'
+            + '<ul class="areas">' + areaHtml + '</ul>'
+            + '<h4 class="block-title">지금 당장 할 일 3가지</h4>'
+            + '<ol class="advice">' + adviceHtml + '</ol>'
+            + '<div class="card-box">'
+            +   '<div class="card-box-head"><h4>공유용 결과 카드 · 1080×1080 PNG</h4><p>인스타·X·카톡에 바로 올릴 수 있는 고해상도 카드입니다.</p></div>'
+            +   '<canvas class="share-canvas" width="1080" height="1080" aria-label="' + type.name + ' 결과 카드 이미지"></canvas>'
+            +   '<div class="share-actions">'
+            +     '<button type="button" class="btn btn-gold" data-role="download">📥 결과 카드 PNG 저장</button>'
+            +     '<button type="button" class="btn btn-navy" data-role="copy">결과 문구 복사</button>'
+            +     '<button type="button" class="btn btn-outline" data-role="copy-link">결과 링크 복사</button>'
+            +     '<a class="btn btn-outline" data-role="xshare" target="_blank" rel="noopener">X(트위터)에 공유</a>'
+            +     '<button type="button" class="btn btn-outline" data-role="native" hidden>기기로 공유 (카톡·인스타)</button>'
+            +   '</div>'
+            +   '<p class="share-msg" role="status" aria-live="polite" data-role="msg"></p>'
+            +   '<p class="share-tip">모바일에서 저장이 안 되면 카드를 길게 눌러 “이미지 저장”을 선택하세요.</p>'
+            + '</div>'
+            + '<div class="result-cta">'
+            +   '<a class="btn btn-navy" href="' + quiz.cta.pdfHref + '" target="_blank" rel="noopener">' + quiz.cta.pdfLabel + '</a>'
+            +   '<a class="btn btn-outline" href="' + quiz.cta.youtubeHref + '" target="_blank" rel="noopener">' + quiz.cta.youtubeLabel + '</a>'
+            +   '<a class="btn btn-outline" href="' + quiz.cta.checkHref + '">' + quiz.cta.checkLabel + '</a>'
+            + '</div>'
+            + '<div class="book-box">'
+            +   '<p class="book-box-title">더 깊이 알고 싶다면 — 『' + quiz.bookTitle + '』 (김연구 지음 · 심플릿)</p>'
+            +   '<div class="stores">' + storesHtml + '</div>'
+            + '</div>'
+            + '<div class="result-foot">'
+            +   '<button type="button" class="btn btn-outline" data-role="retake">↻ 테스트 다시 하기</button>'
+            +   '<a class="btn btn-ghost" href="/">공식 홈페이지 →</a>'
+            +   '<a class="btn btn-ghost" href="https://www.youtube.com/@kimyeonku" target="_blank" rel="noopener">유튜브 @kimyeonku →</a>'
+            + '</div>'
+            + '<p class="note">※ 참고용 자기점검입니다. 응답 내용은 서버로 전송·저장되지 않고 이 브라우저 안에서만 계산됩니다. 점수는 10문항 × 10·6·3·0점(합 100점)으로 계산합니다.</p>'
+            + '</div>';
+
+          elResult.innerHTML = html;
+
+          var root = elResult;
+          var msg = root.querySelector('[data-role="msg"]');
+          var canvas = root.querySelector('canvas');
+          var shareUrl = SITE_URL + encodeResult(quiz, res);
+
+          function setMsg(text) {
+            if (msg) msg.textContent = text;
+          }
+
+          var ring = root.querySelector('[data-role="ring"]');
+          var numEl = root.querySelector('[data-role="score-num"]');
+          if (REDUCED) {
+            if (ring) ring.style.strokeDashoffset = offset;
+            if (numEl) numEl.textContent = String(res.score);
+          } else {
+            setTimeout(function () {
+              if (ring) ring.style.strokeDashoffset = offset;
+              animateCount(numEl, res.score);
+            }, 80);
+          }
+
+          var xBtn = root.querySelector('[data-role="xshare"]');
+          if (xBtn) {
+            var xText = '[' + quiz.label + '] 나는 “' + type.name + '” · ' + res.score + '점/100\n“' + type.tagline + '”\n' + TAGS;
+            xBtn.href = 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(xText) + '&url=' + encodeURIComponent(shareUrl);
+            xBtn.addEventListener('click', function () {
+              sendEvent('quiz-' + key + '-xshare', quiz.label + ' X 공유');
+            });
+          }
+
+          var nativeBtn = root.querySelector('[data-role="native"]');
+          if (nativeBtn && navigator.share) {
+            nativeBtn.hidden = false;
+            nativeBtn.addEventListener('click', function () {
+              try {
+                navigator.share({
+                  title: quiz.label + ' 결과 — ' + type.name,
+                  text: resultText(res, false),
+                  url: shareUrl
+                }).then(function () {
+                  sendEvent('quiz-' + key + '-share', quiz.label + ' 기기 공유');
+                }, function () {});
+              } catch (e) {}
+            });
+          }
+
+          var dlBtn = root.querySelector('[data-role="download"]');
+          if (dlBtn) {
+            dlBtn.addEventListener('click', function () {
+              drawCard(canvas, quiz, res);
+              downloadCard(canvas, quiz.shortKey + '_' + stripSpaces(type.name) + '_' + res.score + '점');
+              setMsg('결과 카드 PNG를 저장했어요 ✓ 카톡·인스타·X에 올려 보세요.');
+              sendEvent('quiz-' + key + '-download', quiz.label + ' 카드 PNG 저장');
+            });
+          }
+
+          var copyBtn = root.querySelector('[data-role="copy"]');
+          if (copyBtn) {
+            copyBtn.addEventListener('click', function () {
+              copyText(resultText(res, true), function () {
+                setMsg('결과 문구를 복사했어요 ✓ 카톡·SNS에 붙여 넣어 보세요.');
+                copyBtn.textContent = '복사됨 ✓';
+                setTimeout(function () { copyBtn.textContent = '결과 문구 복사'; }, 2200);
+                sendEvent('quiz-' + key + '-copy', quiz.label + ' 결과 복사');
+              });
+            });
+          }
+
+          var linkBtn = root.querySelector('[data-role="copy-link"]');
+          if (linkBtn) {
+            linkBtn.addEventListener('click', function () {
+              copyText(shareUrl, function () {
+                setMsg('결과 링크를 복사했어요 ✓ 링크를 연 친구도 이 결과 화면을 바로 봅니다.');
+                sendEvent('quiz-' + key + '-copylink', quiz.label + ' 결과 링크 복사');
+              });
+            });
+          }
+
+          var retakeBtns = root.querySelectorAll('[data-role="retake"]');
+          for (i = 0; i < retakeBtns.length; i++) {
+            retakeBtns[i].addEventListener('click', function () { begin(); });
+          }
+
+          drawCard(canvas, quiz, res);
+          if (document.fonts && document.fonts.ready && document.fonts.ready.then) {
+            document.fonts.ready.then(function () { drawCard(canvas, quiz, res); });
+          }
+          setTimeout(function () { drawCard(canvas, quiz, res); }, 600);
+        }
+
+        function finish() {
+          st.result = compute();
+          showStage('result');
+          renderResult(st.result, false);
+          updateProgress();
+          replaceHash(encodeResult(quiz, st.result));
+          sendEvent('quiz-' + key + '-result', quiz.label + ' 결과 ' + st.result.score + '점');
+          scrollToEl(panel);
+        }
+
+        function begin() {
+          resetAnswers();
+          st.idx = 0;
+          st.lock = false;
+          st.result = null;
+          if (st.timer) { clearTimeout(st.timer); st.timer = null; }
+          showStage('quiz');
+          renderQuestion(null);
+          updateProgress();
+          replaceHash('#' + key);
+          sendEvent('quiz-' + key + '-start', quiz.label + ' 시작');
+          scrollToEl(panel);
+        }
+
+        function showShared(res) {
+          resetAnswers();
+          st.result = res;
+          if (st.timer) { clearTimeout(st.timer); st.timer = null; }
+          showStage('result');
+          renderResult(res, true);
+        }
+
+        function hashFor() {
+          if (st.step === 'result' && st.result) return encodeResult(quiz, st.result);
+          return '#' + key;
+        }
+
+        startBtn.addEventListener('click', begin);
+        prevBtn.addEventListener('click', goPrev);
+
+        return { begin: begin, showShared: showShared, hashFor: hashFor, state: st };
+      }
+
+      Object.keys(QUIZZES).forEach(function (key) {
+        controllers[key] = createController(key);
+      });
+
+      tabButtons.forEach(function (t) {
+        function switchTo(tab) {
+          var key = tab.getAttribute('data-tab');
+          activateTab(key, true);
+          replaceHash(controllers[key].hashFor());
+          tab.focus();
+        }
+        t.addEventListener('click', function () {
+          var key = t.getAttribute('data-tab');
+          activateTab(key, true);
+          replaceHash(controllers[key].hashFor());
+        });
+        t.addEventListener('keydown', function (e) {
+          if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+          e.preventDefault();
+          var idx = tabButtons.indexOf(t);
+          var n = (idx + (e.key === 'ArrowRight' ? 1 : -1) + tabButtons.length) % tabButtons.length;
+          switchTo(tabButtons[n]);
+        });
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key < '1' || e.key > '4') return;
+        if (e.metaKey || e.ctrlKey || e.altKey) return;
+        var activeKey = null;
+        Object.keys(controllers).forEach(function (k) {
+          var p = document.getElementById('panel-' + k);
+          if (p && !p.hidden) activeKey = k;
+        });
+        if (!activeKey) return;
+        var c = controllers[activeKey];
+        if (c.state.step !== 'quiz' || c.state.lock) return;
+        var btns = document.querySelectorAll('#panel-' + activeKey + ' .opt-btn');
+        var n = parseInt(e.key, 10) - 1;
+        if (btns[n]) btns[n].click();
+      });
+
+      window.addEventListener('hashchange', function () {
+        var parsed = decodeResult(location.hash);
+        if (!parsed) return;
+        activateTab(parsed.key, true);
+        if (parsed.result) controllers[parsed.key].showShared(parsed.result);
+      });
+
+      (function init() {
+        var parsed = decodeResult(location.hash);
+        var key = (parsed && parsed.key) ? parsed.key : 'job';
+        activateTab(key, true);
+        if (parsed && parsed.result) {
+          controllers[key].showShared(parsed.result);
+        } else {
+          replaceHash('#' + key);
+        }
+      })();
+    })();
+  </script>
+</body>
+</html>
