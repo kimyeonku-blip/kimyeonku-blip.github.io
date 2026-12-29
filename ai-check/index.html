@@ -1,0 +1,1929 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>30초 AI 자소서 판별기 — AI 흔적·검증 부족 점수 | 김연구 작가</title>
+  <meta name="description" content="자기소개서·이력서·면접 답변 한 문단을 붙여넣으면 30초 안에 0~100점 AI 흔적·검증 부족 점수, 문제 패턴 하이라이트, 실전 수정 팁 3줄, 1080×1080 공유 카드를 만들어 줍니다. 가입 없음 · 서버 전송 0 · 100% 브라우저 계산." />
+  <meta name="keywords" content="AI 자소서 판별기, AI 자소서, 자소서 검사, AI 흔적, 검증 부족, 자소서 첨삭, 30초 자가진단, 김연구, 김연구 작가, AI-Era Hiring, The Verification Playbook" />
+  <meta name="theme-color" content="#FAF9F6" />
+  <link rel="canonical" href="https://kimyeonku-blip.github.io/ai-check/" />
+  <meta property="og:title" content="30초 AI 자소서 판별기 — AI 흔적·검증 부족 점수 | 김연구 작가" />
+  <meta property="og:description" content="한 문단만 붙여넣으면 0~100점 점수, 문제 패턴 하이라이트, 실전 수정 팁 3줄, 1080×1080 공유 카드까지. 무료 · 서버 전송 0." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://kimyeonku-blip.github.io/ai-check/" />
+  <meta property="og:image" content="https://kimyeonku-blip.github.io/assets/og-card-1200x630.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:alt" content="김연구 · 그까이꺼 시리즈 — 30초 AI 자소서 판별기" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="30초 AI 자소서 판별기 — AI 흔적·검증 부족 점수" />
+  <meta name="twitter:description" content="한 문단만 붙여넣으면 0~100점 점수, 문제 패턴 하이라이트, 실전 수정 팁 3줄, 1080×1080 공유 카드까지. 무료 · 서버 전송 0." />
+  <meta name="twitter:image" content="https://kimyeonku-blip.github.io/assets/og-card-1200x630.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&family=Noto+Sans+JP:wght@400;500;700;800&family=Noto+Sans+TC:wght@400;500;700;800&family=Noto+Sans:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #FAF9F6;
+      --card: #FFFFFF;
+      --ink: #18181B;
+      --navy: #1E293B;
+      --gold: #B45309;
+      --muted: #57534E;
+      --line: #E7E4DC;
+      --soft: #F1EEE6;
+      --soft-line: #E3DED2;
+      --radius: 18px;
+      --max: 1080px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      letter-spacing: -0.005em;
+      word-break: keep-all;
+      overflow-wrap: anywhere;
+    }
+    html[lang="en"] body { font-family: "Noto Sans", "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif; letter-spacing: 0; word-break: normal; }
+    html[lang="ja"] body { font-family: "Noto Sans JP", "Noto Sans KR", -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Yu Gothic", sans-serif; }
+    html[lang="zh-Hant"] body { font-family: "Noto Sans TC", "Noto Sans KR", -apple-system, BlinkMacSystemFont, "PingFang TC", "Microsoft JhengHei", sans-serif; }
+    img { display: block; max-width: 100%; height: auto; }
+    a { color: inherit; }
+    a:focus-visible, button:focus-visible, summary:focus-visible, textarea:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
+    [hidden] { display: none !important; }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 0 24px; }
+    .skip { position: absolute; left: -9999px; top: 0; }
+    .skip:focus { left: 12px; top: 12px; z-index: 100; background: var(--navy); color: #fff; padding: 8px 14px; border-radius: 8px; text-decoration: none; font-size: 14px; }
+
+    /* ── 상단 내비게이션 ── */
+    .site-nav {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(250, 249, 246, 0.92);
+      -webkit-backdrop-filter: saturate(1.4) blur(10px);
+      backdrop-filter: saturate(1.4) blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .nav-inner { max-width: var(--max); margin: 0 auto; padding: 0 24px; height: 58px; display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+    .brand { display: flex; flex-direction: column; line-height: 1.15; text-decoration: none; flex: 0 0 auto; }
+    .brand strong { font-size: 16px; font-weight: 800; color: var(--navy); letter-spacing: -0.02em; }
+    .brand span { font-size: 11px; font-weight: 700; color: var(--gold); letter-spacing: 0.02em; }
+    .nav-right { display: flex; align-items: center; gap: 6px; min-width: 0; flex: 1 1 auto; justify-content: flex-end; }
+    .nav-main { min-width: 0; flex: 0 1 auto; }
+    .nav-links { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; -ms-overflow-style: none; margin: 0; padding: 0; list-style: none; }
+    .nav-links::-webkit-scrollbar { display: none; }
+    .nav-links a { flex: 0 0 auto; display: inline-block; text-decoration: none; font-size: 14px; font-weight: 600; color: var(--muted); padding: 7px 11px; border-radius: 999px; white-space: nowrap; transition: background 0.15s, color 0.15s; }
+    .nav-links a:hover { color: var(--navy); background: var(--soft); }
+    .nav-links a.is-current { color: var(--navy); background: var(--soft); }
+
+    /* ── language dropdown ── */
+    .lang-switch { position: relative; flex: 0 0 auto; }
+    .lang-switch summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 5px; font-size: 12.5px; font-weight: 800; color: var(--navy); padding: 5px 11px; border: 1px solid var(--line); border-radius: 999px; background: #fff; white-space: nowrap; -webkit-user-select: none; user-select: none; }
+    .lang-switch summary::-webkit-details-marker { display: none; }
+    .lang-switch summary::marker { content: ""; }
+    .lang-switch summary:hover, .lang-switch[open] summary { border-color: var(--navy); }
+    .lang-switch .caret { font-size: 10px; line-height: 1; transition: transform 0.15s; }
+    .lang-switch[open] .caret { transform: rotate(180deg); }
+    .lang-menu { position: absolute; right: 0; top: calc(100% + 8px); z-index: 60; min-width: 176px; margin: 0; padding: 6px; list-style: none; background: #fff; border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 18px 36px -18px rgba(24, 24, 27, 0.35), 0 2px 6px rgba(24, 24, 27, 0.08); }
+    .lang-menu li { margin: 0; }
+    .lang-btn { width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 8px 10px; border: 0; border-radius: 8px; background: #fff; font-family: inherit; font-size: 13.5px; font-weight: 600; color: var(--ink); text-align: left; cursor: pointer; white-space: nowrap; }
+    .lang-btn small { font-size: 10.5px; font-weight: 700; color: var(--muted); letter-spacing: 0.06em; }
+    .lang-btn:hover { background: var(--soft); color: var(--navy); }
+    .lang-btn.is-current { background: var(--soft); color: var(--navy); }
+    .lang-btn.is-current small { color: var(--gold); }
+
+    /* ── 인트로 ── */
+    .intro { padding: 42px 0 6px; }
+    .eyebrow { display: flex; align-items: center; gap: 10px; margin: 0 0 12px; color: var(--gold); font-size: 14px; font-weight: 700; letter-spacing: 0.01em; }
+    .eyebrow::before { content: ""; width: 3px; height: 15px; background: var(--gold); border-radius: 2px; }
+    .intro h1 { margin: 0; font-size: clamp(32px, 4.8vw, 46px); line-height: 1.12; font-weight: 800; letter-spacing: -0.045em; color: var(--navy); }
+    .intro h1 .h1-sub { display: block; margin-top: 10px; font-size: clamp(15.5px, 2vw, 19px); font-weight: 700; letter-spacing: -0.02em; color: var(--ink); }
+    .intro .lead { margin: 16px 0 0; color: var(--muted); font-size: 15.5px; line-height: 1.78; }
+    .intro .lead strong { color: var(--navy); font-weight: 700; }
+    .intro-points { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 0; padding: 0; }
+    .intro-points li { font-size: 12.5px; font-weight: 700; color: var(--navy); background: #fff; border: 1px solid var(--line); padding: 5px 12px; border-radius: 999px; }
+    .lang-pills { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 16px 0 0; }
+    .lang-pills-label { font-size: 12px; font-weight: 700; color: var(--muted); margin-right: 2px; }
+    .lang-pill { appearance: none; -webkit-appearance: none; border: 1px solid var(--line); background: #fff; color: var(--muted); font-family: inherit; font-size: 12.5px; font-weight: 700; padding: 5px 12px; border-radius: 999px; cursor: pointer; transition: background 0.15s, color 0.15s, border-color 0.15s; }
+    .lang-pill:hover { border-color: var(--navy); color: var(--navy); }
+    .lang-pill.is-current { background: var(--navy); border-color: var(--navy); color: #fff; }
+
+    /* ── 에디터 ── */
+    .tool-card { background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 26px 28px 22px; box-shadow: 0 1px 2px rgba(24, 24, 27, 0.03); margin-top: 22px; }
+    .kicker { margin: 0 0 6px; font-size: 12.5px; font-weight: 800; color: var(--gold); letter-spacing: 0.06em; }
+    .ed-label { display: block; margin: 0; font-size: 17.5px; font-weight: 800; color: var(--navy); letter-spacing: -0.02em; line-height: 1.4; }
+    #input-text {
+      display: block; width: 100%; min-height: 220px; margin-top: 12px; padding: 16px 18px;
+      border: 1px solid var(--soft-line); border-radius: 14px; background: var(--bg);
+      color: var(--ink); font: inherit; font-size: 16px; line-height: 1.8;
+      resize: vertical;
+    }
+    #input-text:focus { border-color: var(--navy); outline: none; box-shadow: 0 0 0 3px rgba(30, 41, 59, 0.08); }
+    .editor-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px; margin-top: 8px; font-size: 12.5px; color: var(--muted); }
+    .editor-meta .count { font-weight: 700; color: var(--navy); }
+    .actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; padding: 12px 22px; border-radius: 999px; font-family: inherit; font-size: 15px; font-weight: 700; line-height: 1.4; text-decoration: none; border: 1px solid transparent; cursor: pointer; transition: background 0.15s, color 0.15s, border-color 0.15s, transform 0.15s; white-space: nowrap; }
+    .btn:active { transform: translateY(1px); }
+    .btn-lg { padding: 14px 28px; font-size: 16px; }
+    .btn-navy { background: var(--navy); color: #fff; border-color: var(--navy); }
+    .btn-navy:hover { background: #0F172A; border-color: #0F172A; }
+    .btn-gold { background: var(--gold); color: #fff; border-color: var(--gold); }
+    .btn-gold:hover { background: #8A3F07; border-color: #8A3F07; }
+    .btn-outline { background: #fff; color: var(--navy); border-color: var(--navy); }
+    .btn-outline:hover { background: var(--navy); color: #fff; }
+    .btn-soft { background: var(--soft); color: var(--navy); border-color: var(--soft-line); }
+    .btn-soft:hover { background: #fff; border-color: var(--navy); }
+    .btn-ghost { background: transparent; color: var(--muted); border-color: transparent; }
+    .btn-ghost:hover { color: var(--navy); text-decoration: underline; }
+    .privacy { margin: 14px 0 0; padding: 10px 14px; background: var(--soft); border-radius: 10px; font-size: 12.5px; color: var(--muted); line-height: 1.65; }
+    .tool-msg { min-height: 20px; margin: 8px 0 0; font-size: 13px; font-weight: 700; color: var(--gold); }
+
+    /* ── 결과 ── */
+    .result { margin-top: 24px; scroll-margin-top: 74px; }
+    .score-panel { display: grid; grid-template-columns: 1.05fr 1fr; gap: 20px 26px; align-items: center; background: var(--navy); color: #fff; border-radius: 24px; padding: 28px 30px; box-shadow: 0 22px 44px -30px rgba(15, 23, 42, 0.55); }
+    .score-panel .kicker { color: #F5C98A; margin-bottom: 8px; }
+    .score-label { margin: 0; font-size: 13.5px; font-weight: 700; color: #CBD5E1; }
+    .score-num { margin: 0; display: flex; align-items: baseline; gap: 8px; line-height: 1; }
+    .score-num strong { font-size: clamp(58px, 9vw, 92px); font-weight: 800; letter-spacing: -0.04em; color: #fff; }
+    .score-num span { font-size: 16px; font-weight: 700; color: #F5C98A; }
+    .gauge { position: relative; height: 14px; border-radius: 999px; margin-top: 14px; background: linear-gradient(90deg, #475569 0 30%, #64748B 30% 55%, #A16207 55% 75%, #D97706 75% 100%); }
+    .gauge i { position: absolute; top: 50%; width: 22px; height: 22px; margin-left: -11px; border-radius: 50%; background: #fff; border: 4px solid var(--gold); transform: translateY(-50%); box-shadow: 0 4px 10px rgba(0, 0, 0, 0.35); transition: left 0.35s; }
+    .gauge-scale { display: flex; justify-content: space-between; margin-top: 6px; font-size: 11px; font-weight: 600; color: #94A3B8; }
+    .higher { margin: 10px 0 0; font-size: 13px; color: #CBD5E1; line-height: 1.6; }
+    .band-badge { display: inline-block; padding: 4px 12px; border-radius: 999px; background: rgba(245, 201, 138, 0.14); border: 1px solid rgba(245, 201, 138, 0.42); color: #F5C98A; font-size: 12.5px; font-weight: 800; letter-spacing: 0.04em; }
+    .band-title { margin: 12px 0 0; font-size: clamp(21px, 2.6vw, 28px); font-weight: 800; letter-spacing: -0.025em; line-height: 1.35; color: #fff; }
+    .band-desc { margin: 10px 0 0; font-size: 14px; line-height: 1.7; color: #D6DCE6; }
+    .stat-line { margin: 12px 0 0; padding-top: 10px; border-top: 1px solid rgba(255, 255, 255, 0.14); font-size: 12px; color: #94A3B8; line-height: 1.6; }
+
+    .block { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 26px; margin-top: 14px; }
+    .block-title { margin: 0; font-size: 19px; font-weight: 800; color: var(--navy); letter-spacing: -0.025em; line-height: 1.35; }
+    .block-note { margin: 5px 0 0; font-size: 13px; color: var(--muted); line-height: 1.6; }
+
+    .dims-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-top: 14px; }
+    .dim-card { border: 1px solid var(--line); border-left: 4px solid var(--line); border-radius: 14px; padding: 13px 16px 12px; background: var(--bg); }
+    .dim-card.is-ok { border-left-color: #5B8C6A; }
+    .dim-card.is-warn { border-left-color: var(--gold); }
+    .dim-card.is-risk { border-left-color: #B91C1C; }
+    .dim-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .dim-name { font-size: 14.5px; font-weight: 800; color: var(--navy); letter-spacing: -0.015em; line-height: 1.4; }
+    .dim-status { flex: 0 0 auto; padding: 3px 9px; border-radius: 999px; font-size: 11px; font-weight: 800; white-space: nowrap; }
+    .is-ok .dim-status { background: #E6F0E8; color: #2F5D3A; }
+    .is-warn .dim-status { background: #FBF1E4; color: #8A3F07; }
+    .is-risk .dim-status { background: #FBE4E4; color: #991B1B; }
+    .dim-bar { height: 8px; margin-top: 9px; border-radius: 999px; background: var(--soft); overflow: hidden; }
+    .dim-bar i { display: block; height: 100%; border-radius: 999px; background: var(--gold); }
+    .is-ok .dim-bar i { background: #5B8C6A; }
+    .is-risk .dim-bar i { background: #B91C1C; }
+    .dim-detail { display: flex; justify-content: space-between; gap: 8px; margin: 8px 0 0; font-size: 12.5px; color: var(--muted); line-height: 1.5; }
+    .dim-w { flex: 0 0 auto; color: #94A3B8; font-weight: 600; white-space: nowrap; }
+
+    .hl-legend { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 13px; }
+    .lg { display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; font-weight: 700; color: var(--navy); }
+    .lg i { display: inline-block; width: 14px; height: 14px; border-radius: 4px; }
+    .lg-abstract i { background: #FBE7C6; border: 1px solid #E9C58E; }
+    .lg-cliche i { background: #DCE6F2; border: 1px solid #B7CBE0; }
+    .hl-text { margin-top: 11px; padding: 15px 18px; border: 1px solid var(--soft-line); border-radius: 14px; background: var(--bg); font-size: 15.5px; line-height: 2.05; white-space: pre-wrap; overflow-wrap: anywhere; max-height: 380px; overflow: auto; }
+    .hl-text.is-empty { color: var(--muted); font-size: 13.5px; line-height: 1.7; }
+    mark.hl { padding: 2px 3px; border-radius: 4px; color: inherit; font-weight: inherit; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+    .hl-abstract { background: #FBE7C6; color: #7C3A0A; }
+    .hl-cliche { background: #DCE6F2; color: #1E3A5F; }
+    .sub-title { margin: 20px 0 0; font-size: 14.5px; font-weight: 800; color: var(--navy); }
+    .sent-list { list-style: none; margin: 10px 0 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+    .sent-list li { border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; background: var(--bg); }
+    .sent-list li.sent-empty { color: var(--muted); font-size: 13px; border-style: dashed; }
+    .sent-q { margin: 0; font-size: 14px; line-height: 1.65; color: var(--ink); }
+    .flag-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+    .flag-chip { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11.5px; font-weight: 700; border: 1px solid var(--soft-line); background: var(--soft); color: var(--muted); }
+    .flag-noNumber { background: #FBE4E4; color: #991B1B; border-color: #F3C4C4; }
+    .flag-noCase { background: #EDE9FE; color: #5B21B6; border-color: #D8CFF8; }
+    .flag-long { background: #DCE6F2; color: #1E3A5F; border-color: #B7CBE0; }
+
+    .tips-block { background: var(--soft); border-color: var(--soft-line); }
+    .tips-list { list-style: none; margin: 14px 0 0; padding: 0; display: flex; flex-direction: column; gap: 9px; }
+    .tips-list li { display: flex; align-items: flex-start; gap: 12px; padding: 12px 15px; background: #fff; border: 1px solid var(--soft-line); border-radius: 12px; }
+    .tip-num { flex: 0 0 auto; width: 26px; height: 26px; border-radius: 50%; background: var(--navy); color: #fff; display: inline-flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 800; line-height: 1; }
+    .tips-list p { margin: 0; font-size: 14.5px; line-height: 1.72; color: var(--ink); }
+
+    .share-canvas { display: block; width: 100%; max-width: 420px; height: auto; margin: 16px auto 0; border-radius: 16px; border: 1px solid var(--line); box-shadow: 0 18px 36px -24px rgba(24, 24, 27, 0.45); background: #fff; }
+    .share-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+    .share-actions .btn { padding: 11px 18px; font-size: 14px; }
+    .copy-msg { min-height: 20px; margin: 8px 0 0; font-size: 13px; font-weight: 700; color: #2F6B4A; }
+
+    .cta-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 14px; }
+    .cta-card { position: relative; display: flex; flex-direction: column; gap: 4px; min-width: 0; padding: 16px 18px 30px; border-radius: 14px; background: var(--navy); color: #fff; text-decoration: none; transition: transform 0.15s, background 0.15s; }
+    .cta-card:hover { background: #0F172A; transform: translateY(-1px); }
+    .cta-card strong { font-size: 15px; font-weight: 800; line-height: 1.4; letter-spacing: -0.01em; }
+    .cta-card span { font-size: 12.5px; line-height: 1.55; color: #CBD5E1; }
+    .cta-card em { position: absolute; right: 14px; bottom: 10px; font-style: normal; font-size: 18px; font-weight: 700; color: #F5C98A; }
+    .cta-card.cta-gold { background: var(--gold); }
+    .cta-card.cta-gold:hover { background: #8A3F07; }
+    .cta-card.cta-gold span { color: #FBE7C6; }
+    .cta-card.cta-gold em { color: #fff; }
+
+    /* ── 계산 방식 ── */
+    .how { margin-top: 30px; padding: 28px 0 6px; border-top: 1px solid var(--line); scroll-margin-top: 74px; }
+    .how h2 { margin: 0; font-size: clamp(23px, 3vw, 30px); font-weight: 800; color: var(--navy); letter-spacing: -0.035em; line-height: 1.25; }
+    .how-lead { margin: 10px 0 0; color: var(--muted); font-size: 14.5px; line-height: 1.75; }
+    .how-grid { list-style: none; margin: 20px 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .how-item { display: grid; grid-template-columns: 46px 1fr; column-gap: 12px; align-items: start; padding: 14px 16px; background: #fff; border: 1px solid var(--line); border-radius: 14px; }
+    .how-w { grid-row: 1 / span 2; width: 46px; height: 46px; border-radius: 50%; background: var(--soft); color: var(--gold); display: inline-flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 800; text-align: center; line-height: 1.2; }
+    .how-item strong { font-size: 14.5px; font-weight: 800; color: var(--navy); letter-spacing: -0.015em; line-height: 1.45; }
+    .how-item p { grid-column: 2; margin: 2px 0 0; font-size: 12.5px; color: var(--muted); line-height: 1.6; }
+    .how-note { margin: 16px 0 0; padding: 12px 16px; background: var(--soft); border-radius: 12px; font-size: 12.5px; color: var(--muted); line-height: 1.65; }
+
+    /* ── 푸터 ── */
+    .site-footer { border-top: 1px solid var(--line); margin-top: 40px; padding: 38px 0 48px; }
+    .footer-inner { display: flex; flex-direction: column; gap: 8px; align-items: center; text-align: center; }
+    .footer-brand { margin: 0; font-size: 15px; font-weight: 800; color: var(--navy); letter-spacing: -0.01em; }
+    .footer-links { margin: 0; font-size: 13.5px; color: var(--muted); line-height: 1.9; }
+    .footer-links a { color: var(--navy); font-weight: 600; text-decoration: none; border-bottom: 1px solid var(--soft-line); }
+    .footer-links a:hover { color: var(--gold); border-color: var(--gold); }
+    .footer-copy { margin: 4px 0 0; font-size: 12.5px; color: var(--muted); }
+    .noscript-note { margin: 14px 0 0; padding: 12px 14px; border: 1px solid var(--soft-line); background: var(--soft); border-radius: 12px; font-size: 13.5px; color: var(--navy); }
+
+    @media (max-width: 760px) {
+      .wrap { padding: 0 18px; }
+      .nav-inner { padding: 0 16px; gap: 8px; }
+      .nav-links a { font-size: 12.5px; padding: 6px 8px; }
+      .intro { padding-top: 30px; }
+      .tool-card { padding: 20px 16px 18px; border-radius: 18px; }
+      #input-text { min-height: 190px; padding: 14px; font-size: 15.5px; }
+      .actions .btn { flex: 1 1 auto; padding: 12px 16px; font-size: 14.5px; }
+      .score-panel { grid-template-columns: 1fr; padding: 24px 20px; }
+      .dims-grid { grid-template-columns: 1fr; }
+      .how-grid { grid-template-columns: 1fr; }
+      .cta-grid { grid-template-columns: 1fr; }
+      .block { padding: 18px 16px; }
+      .share-actions .btn { flex: 1 1 auto; }
+      .lang-switch { order: 2; }
+      .lang-menu { min-width: 160px; }
+      .lang-btn { font-size: 13px; padding: 7px 10px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { transition: none !important; animation: none !important; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "30초 AI 자소서 판별기",
+    "alternateName": "The 30-Second AI Résumé Detector",
+    "url": "https://kimyeonku-blip.github.io/ai-check/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "inLanguage": ["ko", "en", "ja", "zh-Hant"],
+    "isAccessibleForFree": true,
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "KRW" },
+    "author": { "@type": "Person", "name": "Yeonku Kim", "url": "https://kimyeonku-blip.github.io/" }
+  }
+  </script>
+  <script data-goatcounter="https://kimyeonku.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#main" data-i18n="skip">본문 바로가기</a>
+
+  <header class="site-nav">
+    <div class="nav-inner">
+      <a class="brand" id="brand-link" href="../" aria-label="김연구 · 그까이꺼 시리즈 홈으로">
+        <strong data-i18n="brandName">김연구</strong>
+        <span data-i18n="brandSub">그까이꺼 시리즈</span>
+      </a>
+      <div class="nav-right">
+        <nav class="nav-main" aria-label="주요 페이지">
+          <ul class="nav-links">
+            <li><a href="../" data-langhref="home" data-i18n="nav.home">홈</a></li>
+            <li><a href="../check/" data-langhref="check" data-i18n="nav.check">1분 자가진단</a></li>
+            <li><a href="../quiz/" data-i18n="nav.quiz">바이럴 테스트</a></li>
+            <li><a href="../#free-pdf" data-langhref="pdf" data-i18n="nav.pdf">무료 PDF</a></li>
+            <li><a href="https://www.youtube.com/@kimyeonku" target="_blank" rel="noopener" data-i18n="nav.youtube">유튜브</a></li>
+          </ul>
+        </nav>
+        <details class="lang-switch" id="lang-switch">
+          <summary aria-label="Language"><span aria-hidden="true">🌐</span> <span id="lang-current">KO</span> <span class="caret" aria-hidden="true">▾</span></summary>
+          <ul class="lang-menu" aria-label="Language">
+            <li><button type="button" class="lang-btn" data-lang="ko"><span>한국어</span><small>KO</small></button></li>
+            <li><button type="button" class="lang-btn" data-lang="en"><span>English</span><small>EN</small></button></li>
+            <li><button type="button" class="lang-btn" data-lang="ja"><span>日本語</span><small>JA</small></button></li>
+            <li><button type="button" class="lang-btn" data-lang="zh"><span>繁體中文</span><small>ZH-Hant</small></button></li>
+          </ul>
+        </details>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+
+    <section class="intro" aria-label="30초 AI 자소서 판별기 소개">
+      <p class="eyebrow" data-i18n="hero.eyebrow">무료 · 30초 · 서버 전송 0</p>
+      <h1><span data-i18n="hero.h1">30초 AI 자소서 판별기</span><span class="h1-sub" data-i18n="hero.h1sub">붙여넣은 한 문단에서 ‘AI 흔적’과 ‘검증 부족’을 읽어 냅니다</span></h1>
+      <p class="lead" data-i18n="hero.lead">자기소개서·이력서·면접 답변 한 문단을 붙여넣으면 <strong>0~100점 AI 흔적·검증 부족 점수</strong>, 문제 패턴 하이라이트, <strong>실전 수정 팁 3줄</strong>, <strong>1080×1080 공유 카드 PNG</strong>가 바로 나옵니다. 회원가입 없음, API 호출 없음, 100% 이 브라우저 안에서 계산합니다.</p>
+      <ul class="intro-points">
+        <li data-i18n="hero.chip1">30초</li>
+        <li data-i18n="hero.chip2">0~100점</li>
+        <li data-i18n="hero.chip3">패턴 하이라이트</li>
+        <li data-i18n="hero.chip4">수정 팁 3줄</li>
+        <li data-i18n="hero.chip5">1080×1080 카드</li>
+        <li data-i18n="hero.chip6">서버 전송 0</li>
+      </ul>
+      <div class="lang-pills" role="group" aria-label="Language">
+        <span class="lang-pills-label" data-i18n="lang.label">언어</span>
+        <button type="button" class="lang-pill" data-lang="ko">한국어</button>
+        <button type="button" class="lang-pill" data-lang="en">English</button>
+        <button type="button" class="lang-pill" data-lang="ja">日本語</button>
+        <button type="button" class="lang-pill" data-lang="zh">繁體中文</button>
+      </div>
+      <noscript><p class="noscript-note">이 도구는 JavaScript로 동작합니다. 브라우저에서 JavaScript를 허용한 뒤 다시 열어 주세요.</p></noscript>
+    </section>
+
+    <section class="tool-card" aria-labelledby="ed-label">
+      <p class="kicker" data-i18n="ed.kicker">STEP 1 · 붙여넣기</p>
+      <label class="ed-label" id="ed-label" for="input-text" data-i18n="ed.label">자기소개서 · 이력서 · 면접 답변 한 문단</label>
+      <textarea id="input-text" maxlength="5000" spellcheck="false" data-i18n-ph="ed.placeholder" placeholder="여기에 붙여넣으세요. 예: “저는 성실함과 책임감을 바탕으로 …” — 최대 5,000자"></textarea>
+      <div class="editor-meta">
+        <span class="count" id="char-count">0자 / 5,000자</span>
+        <span class="min-note" data-i18n="ed.minNote">60자 이상 한 문단이면 충분합니다.</span>
+      </div>
+      <div class="actions">
+        <button type="button" class="btn btn-navy btn-lg" id="btn-run" data-i18n="ed.run">30초 판별하기 →</button>
+        <button type="button" class="btn btn-soft" id="btn-sample-ai" data-i18n="ed.sampleAI">AI 같은 예시 넣기</button>
+        <button type="button" class="btn btn-soft" id="btn-sample-human" data-i18n="ed.sampleHuman">사람이 쓴 예시 넣기</button>
+        <button type="button" class="btn btn-ghost" id="btn-clear" data-i18n="ed.clear">지우기</button>
+      </div>
+      <p class="privacy" data-i18n="ed.privacy">붙여넣은 글은 어디로도 전송되지 않습니다. 이 브라우저 안에서만 계산되고 저장되지 않습니다.</p>
+      <p class="tool-msg" id="tool-msg" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="result" id="result" aria-labelledby="res-kicker" hidden>
+      <div class="score-panel">
+        <div class="score-left">
+          <p class="kicker" id="res-kicker" data-i18n="res.kicker">판별 결과 · 30초 AI 자소서 판별</p>
+          <p class="score-label" data-i18n="res.scoreLabel">AI 흔적 · 검증 부족 점수</p>
+          <p class="score-num"><strong id="res-score">0</strong><span data-i18n="res.unit">/ 100</span></p>
+          <div class="gauge" aria-hidden="true"><i id="res-gauge-marker" style="left:0%"></i></div>
+          <div class="gauge-scale" aria-hidden="true"><span>0</span><span>30</span><span>55</span><span>75</span><span>100</span></div>
+          <p class="higher" data-i18n="res.higher">높을수록 AI가 쓴 듯한 흔적과 검증 부족 신호가 많습니다.</p>
+        </div>
+        <div class="score-right">
+          <span class="band-badge" id="res-band-label"></span>
+          <h2 class="band-title" id="res-band-title"></h2>
+          <p class="band-desc" id="res-band-desc"></p>
+          <p class="stat-line" id="res-stat"></p>
+        </div>
+      </div>
+
+      <div class="block">
+        <h3 class="block-title" data-i18n="res.dimTitle">항목별 진단 6가지</h3>
+        <p class="block-note" data-i18n="res.dimNote">가중치 — 추상어 22 · 상투어 18 · 수치 18 · 사례 18 · 리듬 12 · 맞춤 12</p>
+        <div class="dims-grid" id="res-dims"></div>
+      </div>
+
+      <div class="block">
+        <h3 class="block-title" data-i18n="res.hlTitle">문제 패턴 하이라이트</h3>
+        <p class="block-note" data-i18n="res.hlNote">색칠된 단어·표현이 탐지된 신호입니다. 문장 단위 신호는 아래에 따로 정리했습니다.</p>
+        <div class="hl-legend">
+          <span class="lg lg-abstract"><i></i><span data-i18n="res.legAbstract">추상어·막연한 평가</span></span>
+          <span class="lg lg-cliche"><i></i><span data-i18n="res.legCliche">상투적 접속어·AI 관용구</span></span>
+        </div>
+        <div class="hl-text" id="res-hl-text"></div>
+        <h4 class="sub-title" data-i18n="res.sentTitle">문장 단위 신호</h4>
+        <ul class="sent-list" id="res-sent-list"></ul>
+      </div>
+
+      <div class="block tips-block">
+        <h3 class="block-title" data-i18n="res.tipsTitle">실전 수정 팁 3줄</h3>
+        <p class="block-note" data-i18n="res.tipsNote">점수가 높은 항목부터 순서대로 고치면 효과가 큽니다.</p>
+        <ol class="tips-list" id="res-tips"></ol>
+      </div>
+
+      <div class="block share-block">
+        <h3 class="block-title" data-i18n="res.shareTitle">1080×1080 SNS 공유 카드</h3>
+        <p class="block-note" data-i18n="res.shareNote">카드에는 점수와 6개 항목만 들어가고, 붙여넣은 원문은 들어가지 않습니다.</p>
+        <canvas id="res-canvas" class="share-canvas" width="1080" height="1080" aria-label="Share card"></canvas>
+        <div class="share-actions">
+          <button type="button" class="btn btn-gold" id="btn-download" data-i18n="res.download">결과 카드 PNG 저장</button>
+          <button type="button" class="btn btn-outline" id="btn-copy" data-i18n="res.copy">결과 문구 복사</button>
+          <button type="button" class="btn btn-outline" id="btn-x" data-i18n="res.xshare">X에 공유</button>
+          <button type="button" class="btn btn-outline" id="btn-native" data-i18n="res.nativeShare" hidden>기기로 공유</button>
+          <button type="button" class="btn btn-ghost" id="btn-redo" data-i18n="res.redo">다른 문단 판별하기</button>
+        </div>
+        <p class="copy-msg" id="copy-msg" role="status" aria-live="polite"></p>
+      </div>
+
+      <div class="block cta-block">
+        <h3 class="block-title" data-i18n="res.ctaTitle">다음 단계</h3>
+        <div class="cta-grid">
+          <a class="cta-card" id="cta-check" href="../en/check/">
+            <strong data-i18n="cta.checkT">1분 AI 자소서 탈락 위험도 자가진단</strong>
+            <span data-i18n="cta.checkS">10문항 · 1분 · 무료</span>
+            <em aria-hidden="true">→</em>
+          </a>
+          <a class="cta-card cta-gold" id="cta-sub" href="https://yeonkukim.substack.com/" target="_blank" rel="noopener">
+            <strong data-i18n="cta.subT">Substack 뉴스레터 구독</strong>
+            <span data-i18n="cta.subS">Hiring &amp; Life After 50 · 구독자 웰컴 메일로 12쪽 요약 PDF 발송</span>
+            <em aria-hidden="true">→</em>
+          </a>
+          <a class="cta-card" id="cta-home" href="../">
+            <strong data-i18n="cta.homeT">김연구 작가 공식 홈</strong>
+            <span data-i18n="cta.homeS">도서 · 칼럼 · 무료 체크리스트</span>
+            <em aria-hidden="true">→</em>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="how" id="how" aria-labelledby="how-h2">
+      <p class="kicker" data-i18n="how.kicker">HOW IT WORKS</p>
+      <h2 id="how-h2" data-i18n="how.h2">점수는 이렇게 계산합니다</h2>
+      <p class="how-lead" data-i18n="how.lead">외부 AI 모델이나 서버 없이, 브라우저에 들어 있는 규칙 엔진이 6개 신호를 셉니다. 참고용 자기점검이며 실제 채용 결과를 예측하지 않습니다.</p>
+      <ul class="how-grid">
+        <li class="how-item"><span class="how-w" data-i18n="how.w1">22점</span><strong data-i18n="dim.abstract.name">추상어 과다</strong><p data-i18n="dim.abstract.desc">성실·책임감·열정처럼 ‘무엇을 했는지’를 가리는 막연한 단어</p></li>
+        <li class="how-item"><span class="how-w" data-i18n="how.w2">18점</span><strong data-i18n="dim.cliche.name">상투적 접속어·관용구</strong><p data-i18n="dim.cliche.desc">또한·이를 통해·귀사처럼 어디에나 붙는 접속어와 AI 관용구</p></li>
+        <li class="how-item"><span class="how-w" data-i18n="how.w3">18점</span><strong data-i18n="dim.number.name">수치·근거 부재</strong><p data-i18n="dim.number.desc">성과를 확인할 수 있는 숫자·기간·금액·비율이 있는지</p></li>
+        <li class="how-item"><span class="how-w" data-i18n="how.w4">18점</span><strong data-i18n="dim.case.name">본인 사례·행동 주체 누락</strong><p data-i18n="dim.case.desc">‘저는 ~했습니다’처럼 내가 한 행동과 장면이 보이는지</p></li>
+        <li class="how-item"><span class="how-w" data-i18n="how.w5">12점</span><strong data-i18n="dim.rhythm.name">문장 리듬 균일·과장</strong><p data-i18n="dim.rhythm.desc">문장 길이가 지나치게 균일하거나 길게 이어지는지</p></li>
+        <li class="how-item"><span class="how-w" data-i18n="how.w6">12점</span><strong data-i18n="dim.fit.name">직무·상황 맞춤 부재</strong><p data-i18n="dim.fit.desc">공고·회사·직무·날짜처럼 이 자리에만 있는 구체적 단서</p></li>
+      </ul>
+      <p class="how-note" data-i18n="how.note">이 점수는 휴리스틱 기반 참고 지표입니다. 채용 담당자의 실제 판단을 대신하지 않으며, 입력한 글은 서버로 전송·저장되지 않습니다.</p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-brand" data-i18n="foot.brand">김연구 · 그까이꺼 시리즈</p>
+      <p class="footer-links">
+        <a href="../" data-langhref="home" data-i18n="foot.home">홈</a> ·
+        <a href="../check/" data-langhref="check" data-i18n="foot.check">1분 자가진단</a> ·
+        <a href="../#free-pdf" data-langhref="pdf" data-i18n="foot.pdf">무료 PDF 체크리스트</a> ·
+        <a href="https://yeonkukim.substack.com/" target="_blank" rel="noopener" data-i18n="foot.substack">Substack</a> ·
+        <a href="https://www.youtube.com/@kimyeonku" target="_blank" rel="noopener" data-i18n="foot.youtube">유튜브 @kimyeonku</a> ·
+        <a href="https://blog.naver.com/rick0907" target="_blank" rel="noopener" data-i18n="foot.blog">네이버 블로그</a>
+      </p>
+      <p class="footer-copy" data-i18n="foot.copy">© 김연구 · 그까이꺼 시리즈 공식 아카이브</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      "use strict";
+
+      /* ════════════════════════════════════════════════════════════
+         1. 다국어 사전 (KO / EN / JA / ZH-Hant)
+         ════════════════════════════════════════════════════════════ */
+      var I18N = {
+        ko: {
+          metaTitle: "30초 AI 자소서 판별기 — AI 흔적·검증 부족 점수 | 김연구 작가",
+          metaDesc: "자기소개서·이력서·면접 답변 한 문단을 붙여넣으면 30초 안에 0~100점 AI 흔적·검증 부족 점수, 문제 패턴 하이라이트, 실전 수정 팁 3줄, 1080×1080 공유 카드를 만들어 줍니다. 가입 없음 · 서버 전송 0 · 100% 브라우저 계산.",
+          skip: "본문 바로가기",
+          brandName: "김연구",
+          brandSub: "그까이꺼 시리즈",
+          brandAria: "김연구 · 그까이꺼 시리즈 홈으로",
+          "nav.home": "홈",
+          "nav.check": "1분 자가진단",
+          "nav.quiz": "바이럴 테스트",
+          "nav.pdf": "무료 PDF",
+          "nav.youtube": "유튜브",
+          "lang.label": "언어",
+          "hero.eyebrow": "무료 · 30초 · 서버 전송 0",
+          "hero.h1": "30초 AI 자소서 판별기",
+          "hero.h1sub": "붙여넣은 한 문단에서 ‘AI 흔적’과 ‘검증 부족’을 읽어 냅니다",
+          "hero.lead": "자기소개서·이력서·면접 답변 한 문단을 붙여넣으면 <strong>0~100점 AI 흔적·검증 부족 점수</strong>, 문제 패턴 하이라이트, <strong>실전 수정 팁 3줄</strong>, <strong>1080×1080 공유 카드 PNG</strong>가 바로 나옵니다. 회원가입 없음, API 호출 없음, 100% 이 브라우저 안에서 계산합니다.",
+          "hero.chip1": "30초",
+          "hero.chip2": "0~100점",
+          "hero.chip3": "패턴 하이라이트",
+          "hero.chip4": "수정 팁 3줄",
+          "hero.chip5": "1080×1080 카드",
+          "hero.chip6": "서버 전송 0",
+          "ed.kicker": "STEP 1 · 붙여넣기",
+          "ed.label": "자기소개서 · 이력서 · 면접 답변 한 문단",
+          "ed.placeholder": "여기에 붙여넣으세요. 예: “저는 성실함과 책임감을 바탕으로 …” — 최대 5,000자",
+          "ed.countFmt": "{n}자 / 5,000자",
+          "ed.sampleAI": "AI 같은 예시 넣기",
+          "ed.sampleHuman": "사람이 쓴 예시 넣기",
+          "ed.clear": "지우기",
+          "ed.run": "30초 판별하기 →",
+          "ed.privacy": "붙여넣은 글은 어디로도 전송되지 않습니다. 이 브라우저 안에서만 계산되고 저장되지 않습니다.",
+          "ed.minNote": "60자 이상 한 문단이면 충분합니다.",
+          "ed.short": "조금 더 붙여넣어 주세요. 한 문단(60자 이상)이면 판별할 수 있습니다.",
+          "ed.empty": "먼저 자기소개서 한 문단을 붙여넣어 주세요.",
+          "ed.loadedAI": "AI 같은 예시를 붙여넣었습니다.",
+          "ed.loadedHuman": "사람이 쓴 예시를 붙여넣었습니다.",
+          "ed.statFmt": "{chars}자 · 문장 {sent}개 · 숫자 {num}개 · 추상어 {abs}개 · 상투어 {cli}개",
+          "res.kicker": "판별 결과 · 30초 AI 자소서 판별",
+          "res.scoreLabel": "AI 흔적 · 검증 부족 점수",
+          "res.unit": "/ 100",
+          "res.higher": "높을수록 AI가 쓴 듯한 흔적과 검증 부족 신호가 많습니다.",
+          "res.dimTitle": "항목별 진단 6가지",
+          "res.dimNote": "가중치 — 추상어 22 · 상투어 18 · 수치 18 · 사례 18 · 리듬 12 · 맞춤 12",
+          "res.hlTitle": "문제 패턴 하이라이트",
+          "res.hlNote": "색칠된 단어·표현이 탐지된 신호입니다. 문장 단위 신호는 아래에 따로 정리했습니다.",
+          "res.legAbstract": "추상어·막연한 평가",
+          "res.legCliche": "상투적 접속어·AI 관용구",
+          "res.hlEmpty": "탐지된 추상어·상투적 표현이 없습니다. 좋은 신호입니다.",
+          "res.sentTitle": "문장 단위 신호",
+          "res.sentEmpty": "문장 단위로 걸린 신호가 없습니다.",
+          "res.flagLong": "긴 문장",
+          "res.flagNoNumber": "수치·근거 없음",
+          "res.flagNoCase": "본인 행동 없음",
+          "res.tipsTitle": "실전 수정 팁 3줄",
+          "res.tipsNote": "점수가 높은 항목부터 순서대로 고치면 효과가 큽니다.",
+          "res.shareTitle": "1080×1080 SNS 공유 카드",
+          "res.shareNote": "카드에는 점수와 6개 항목만 들어가고, 붙여넣은 원문은 들어가지 않습니다.",
+          "res.download": "결과 카드 PNG 저장",
+          "res.copy": "결과 문구 복사",
+          "res.copied": "복사됨 ✓",
+          "res.xshare": "X에 공유",
+          "res.nativeShare": "기기로 공유",
+          "res.saved": "PNG 카드를 저장했습니다 ✓",
+          "res.redo": "다른 문단 판별하기",
+          "res.ctaTitle": "다음 단계",
+          "cta.checkT": "1분 AI 자소서 탈락 위험도 자가진단",
+          "cta.checkS": "10문항 · 1분 · 무료",
+          "cta.subT": "Substack 뉴스레터 구독",
+          "cta.subS": "Hiring & Life After 50 · 구독자 웰컴 메일로 12쪽 요약 PDF 발송",
+          "cta.homeT": "김연구 작가 공식 홈",
+          "cta.homeS": "도서 · 칼럼 · 무료 체크리스트",
+          "dim.status.ok": "양호",
+          "dim.status.warn": "주의",
+          "dim.status.risk": "위험",
+          "dim.abstract.name": "추상어 과다",
+          "dim.abstract.short": "추상어",
+          "dim.abstract.desc": "성실·책임감·열정처럼 ‘무엇을 했는지’를 가리는 막연한 단어",
+          "dim.abstract.detail": "추상어 {n}개 감지",
+          "dim.abstract.tip": "‘성실·책임감·열정’ 같은 추상어 {n}개가 결과를 가립니다. 하나를 골라 ‘무엇을 → 어떻게 → 숫자’ 장면으로 바꾸세요.",
+          "dim.cliche.name": "상투적 접속어·관용구",
+          "dim.cliche.short": "상투어",
+          "dim.cliche.desc": "또한·이를 통해·귀사처럼 어디에나 붙는 접속어와 AI 관용구",
+          "dim.cliche.detail": "상투적 표현 {n}개",
+          "dim.cliche.tip": "‘또한·이를 통해·귀사’ 같은 상투적 표현 {n}개를 지우고, ‘상황 → 내가 한 행동 → 결과’ 순서로 다시 쓰세요.",
+          "dim.number.name": "수치·근거 부재",
+          "dim.number.short": "수치",
+          "dim.number.desc": "성과를 확인할 수 있는 숫자·기간·금액·비율이 있는지",
+          "dim.number.detail": "수치 {n}개 감지",
+          "dim.number.detail0": "숫자가 하나도 없습니다",
+          "dim.number.tip": "숫자가 부족합니다. ‘전 → 후’ 수치(예: 오류 12건 → 2건, 2시간 → 40분)를 최소 2개 넣으세요.",
+          "dim.case.name": "본인 사례·행동 주체 누락",
+          "dim.case.short": "본인 사례",
+          "dim.case.desc": "‘저는 ~했습니다’처럼 내가 한 행동과 장면이 보이는지",
+          "dim.case.detail": "본인 행동 신호 {n}개",
+          "dim.case.detail0": "본인 행동 신호가 없습니다",
+          "dim.case.tip": "‘저는 ~할 수 있습니다’ 대신 ‘2024년 3월, ○○에서 ~를 맡아 ~했습니다’처럼 때·장소·행동이 드러나는 사례를 한 문단에 하나 넣으세요.",
+          "dim.rhythm.name": "문장 리듬 균일·과장",
+          "dim.rhythm.short": "문장 리듬",
+          "dim.rhythm.desc": "문장 길이가 지나치게 균일하거나 길게 이어지는지",
+          "dim.rhythm.detail": "문장 {s}개 · 길이 균일도 {p}%",
+          "dim.rhythm.tip": "문장 길이가 비슷하거나 깁니다. 핵심 문장은 20자 안팎으로 끊고 결론을 먼저 쓰세요.",
+          "dim.fit.name": "직무·상황 맞춤 부재",
+          "dim.fit.short": "직무 맞춤",
+          "dim.fit.desc": "공고·회사·직무·날짜처럼 이 자리에만 있는 구체적 단서",
+          "dim.fit.detail": "구체적 단서 {n}개",
+          "dim.fit.tip": "이 공고에만 있는 단어가 {n}개뿐입니다. 공고의 ‘주요 업무’ 세 줄을 그대로 인용해 내 경험과 한 문장으로 연결하세요.",
+          "band.0.label": "매우 낮음",
+          "band.0.title": "사람의 경험이 살아 있는 글입니다",
+          "band.0.desc": "AI 흔적이 거의 없고, 구체적인 행동과 근거가 보입니다. 제출 전 확인한 사실만 한 줄 덧붙이면 충분합니다.",
+          "band.1.label": "낮음",
+          "band.1.title": "대체로 사람이 쓴 글입니다",
+          "band.1.desc": "구체적인 부분이 살아 있지만, 몇 군데 추상어·상투어가 섞여 있습니다. 아래 팁 3가지만 다듬어 보세요.",
+          "band.2.label": "주의",
+          "band.2.title": "AI 흔적·검증 부족 신호가 보입니다",
+          "band.2.desc": "문장은 매끈하지만 ‘내가 무엇을 했는지’가 흐립니다. 수치와 본인 사례를 넣어 다시 쓰면 인상이 달라집니다.",
+          "band.3.label": "높음",
+          "band.3.title": "AI 초안을 거의 그대로 낸 인상입니다",
+          "band.3.desc": "추상어와 상투적 표현이 많고, 숫자와 본인 사례가 빠져 있습니다. 첫 두 문장부터 다시 쓰는 것이 빠릅니다.",
+          "how.kicker": "HOW IT WORKS",
+          "how.h2": "점수는 이렇게 계산합니다",
+          "how.lead": "외부 AI 모델이나 서버 없이, 브라우저에 들어 있는 규칙 엔진이 6개 신호를 셉니다. 참고용 자기점검이며 실제 채용 결과를 예측하지 않습니다.",
+          "how.w1": "22점",
+          "how.w2": "18점",
+          "how.w3": "18점",
+          "how.w4": "18점",
+          "how.w5": "12점",
+          "how.w6": "12점",
+          "how.weightInline": "가중치 {w}점",
+          "how.note": "이 점수는 휴리스틱 기반 참고 지표입니다. 채용 담당자의 실제 판단을 대신하지 않으며, 입력한 글은 서버로 전송·저장되지 않습니다.",
+          "foot.brand": "김연구 · 그까이꺼 시리즈",
+          "foot.home": "홈",
+          "foot.check": "1분 자가진단",
+          "foot.pdf": "무료 PDF 체크리스트",
+          "foot.substack": "Substack",
+          "foot.youtube": "유튜브 @kimyeonku",
+          "foot.blog": "네이버 블로그",
+          "foot.copy": "© 김연구 · 그까이꺼 시리즈 공식 아카이브",
+          "card.kicker": "30초 AI 자소서 판별기",
+          "card.scoreLabel": "AI 흔적·검증 부족 점수",
+          "card.six": "6가지 신호",
+          "card.foot": "『취업! 그까이꺼』 김연구 · AI-Era Hiring: The Verification Playbook",
+          "share.title": "30초 AI 자소서 판별기",
+          "share.url": "https://kimyeonku-blip.github.io/ai-check/",
+          "share.tags": "#김연구 #김연구교수 #김연구작가",
+          "tips.fallback1": "잘 쓴 문단입니다. 제출 전에 ‘내가 확인한 사실’과 ‘확인하지 못한 것’을 한 줄 덧붙이면 신뢰가 더 올라갑니다.",
+          "tips.fallback2": "면접에서 ‘왜 그렇게 했나요?’를 물으면 답할 수 있도록, 문단 속 경험 하나를 골라 30초 분량으로 소리 내어 말해 보세요.",
+          "tips.fallback3": "지원하는 회사의 최근 소식이나 공고 문구 하나를 골라, 마지막 문장에 자연스럽게 연결해 보세요."
+        },
+        en: {
+          metaTitle: "The 30-Second AI Résumé Detector — Spot AI Traces and Verification Gaps | Yeonku Kim",
+          metaDesc: "Paste one paragraph of a cover letter, résumé or interview answer and get a 0–100 AI-trace & verification-gap score, problem-pattern highlights, three practical fixes and a 1080×1080 share card in seconds. No sign-up, no upload, 100% in your browser.",
+          skip: "Skip to content",
+          brandName: "Yeonku Kim",
+          brandSub: "That's Easy Series",
+          brandAria: "Yeonku Kim · That's Easy Series home",
+          "nav.home": "Home",
+          "nav.check": "1-Min Check",
+          "nav.quiz": "Viral Quiz",
+          "nav.pdf": "Free PDF",
+          "nav.youtube": "YouTube",
+          "lang.label": "Language",
+          "hero.eyebrow": "Free · 30 seconds · Nothing leaves your browser",
+          "hero.h1": "The 30-Second AI Résumé Detector",
+          "hero.h1sub": "Paste one paragraph. See the AI traces — and the verification gaps.",
+          "hero.lead": "Paste one paragraph from a cover letter, résumé or interview answer and get a <strong>0–100 AI-trace &amp; verification-gap score</strong>, problem-pattern highlights, <strong>three practical fixes</strong> and a <strong>1080×1080 share card PNG</strong> — instantly. No sign-up, no API call, 100% calculated in your browser.",
+          "hero.chip1": "30 seconds",
+          "hero.chip2": "0–100 score",
+          "hero.chip3": "Pattern highlights",
+          "hero.chip4": "3 fixes",
+          "hero.chip5": "1080×1080 card",
+          "hero.chip6": "No upload",
+          "ed.kicker": "STEP 1 · Paste",
+          "ed.label": "One paragraph of a cover letter, résumé or interview answer",
+          "ed.placeholder": "Paste here — e.g. “I am a dedicated and passionate professional…” (up to 5,000 characters)",
+          "ed.countFmt": "{n} / 5,000 characters",
+          "ed.sampleAI": "Try an AI-style sample",
+          "ed.sampleHuman": "Try a human-style sample",
+          "ed.clear": "Clear",
+          "ed.run": "Run the 30-second check →",
+          "ed.privacy": "Nothing you paste is sent anywhere. It is calculated inside this browser and never stored.",
+          "ed.minNote": "One paragraph of at least 60 characters is enough.",
+          "ed.short": "Add a little more — one paragraph of at least 60 characters is enough to check.",
+          "ed.empty": "Paste a paragraph of your cover letter first.",
+          "ed.loadedAI": "AI-style sample inserted.",
+          "ed.loadedHuman": "Human-style sample inserted.",
+          "ed.statFmt": "{chars} chars · {sent} sentences · {num} figures · {abs} abstract words · {cli} stock phrases",
+          "res.kicker": "Your result · 30-second AI check",
+          "res.scoreLabel": "AI-trace & verification-gap score",
+          "res.unit": "/ 100",
+          "res.higher": "Higher means more signs of an AI-shaped draft and missing verification.",
+          "res.dimTitle": "The six signals",
+          "res.dimNote": "Weights — abstract 22 · stock phrases 18 · numbers 18 · personal case 18 · rhythm 12 · fit 12",
+          "res.hlTitle": "Problem-pattern highlights",
+          "res.hlNote": "Coloured words and phrases are the signals detected. Sentence-level flags are listed below.",
+          "res.legAbstract": "Abstract words",
+          "res.legCliche": "Stock connectors & AI idioms",
+          "res.hlEmpty": "No abstract words or stock phrases found — a good sign.",
+          "res.sentTitle": "Sentence-level signals",
+          "res.sentEmpty": "No sentence-level flags.",
+          "res.flagLong": "Long sentence",
+          "res.flagNoNumber": "No number or evidence",
+          "res.flagNoCase": "No personal action",
+          "res.tipsTitle": "Three fixes you can make now",
+          "res.tipsNote": "Fix them in order, starting with the highest-scoring signal.",
+          "res.shareTitle": "1080×1080 share card",
+          "res.shareNote": "The card shows only your score and six signals — never the text you pasted.",
+          "res.download": "Save PNG card",
+          "res.copy": "Copy result text",
+          "res.copied": "Copied ✓",
+          "res.xshare": "Share on X",
+          "res.nativeShare": "Share…",
+          "res.saved": "PNG card saved ✓",
+          "res.redo": "Check another paragraph",
+          "res.ctaTitle": "Next steps",
+          "cta.checkT": "1-Minute AI Résumé Rejection-Risk Check",
+          "cta.checkS": "10 questions · 1 minute · free",
+          "cta.subT": "Subscribe on Substack",
+          "cta.subS": "Hiring & Life After 50 · 12-page summary PDF in the subscriber welcome email",
+          "cta.homeT": "Yeonku Kim — official site",
+          "cta.homeS": "Books · columns · free checklists",
+          "dim.status.ok": "Good",
+          "dim.status.warn": "Watch",
+          "dim.status.risk": "High",
+          "dim.abstract.name": "Abstract words",
+          "dim.abstract.short": "Abstract",
+          "dim.abstract.desc": "Vague words such as “dedicated” or “passionate” that hide what you actually did",
+          "dim.abstract.detail": "{n} abstract words found",
+          "dim.abstract.tip": "{n} abstract words such as “dedicated” or “passionate” hide the result. Pick one and replace it with a what → how → number scene.",
+          "dim.cliche.name": "Stock connectors & AI idioms",
+          "dim.cliche.short": "Stock phrases",
+          "dim.cliche.desc": "Connectors and AI idioms like “moreover”, “in today's fast-paced world” or “esteemed organization”",
+          "dim.cliche.detail": "{n} stock phrases",
+          "dim.cliche.tip": "Remove {n} stock phrases like “moreover” or “in today's fast-paced world”, and rewrite in situation → action → result order.",
+          "dim.number.name": "Missing numbers & evidence",
+          "dim.number.short": "Numbers",
+          "dim.number.desc": "Whether there are numbers, dates, amounts or rates that make a result checkable",
+          "dim.number.detail": "{n} figures found",
+          "dim.number.detail0": "No numbers at all",
+          "dim.number.tip": "Numbers are too thin. Add at least two before → after figures (e.g. errors 12 → 2, time 2 hours → 40 minutes).",
+          "dim.case.name": "No personal case or actor",
+          "dim.case.short": "Personal case",
+          "dim.case.desc": "Whether your own action is visible — “I rebuilt…”, “I cut…”",
+          "dim.case.detail": "{n} personal-action signals",
+          "dim.case.detail0": "No personal-action signal",
+          "dim.case.tip": "Replace “I can…” with one concrete, first-person case: a date, a place, what you did, and what changed.",
+          "dim.rhythm.name": "Uniform or overlong sentences",
+          "dim.rhythm.short": "Rhythm",
+          "dim.rhythm.desc": "Whether sentence lengths are suspiciously even or run long",
+          "dim.rhythm.detail": "{s} sentences · evenness {p}%",
+          "dim.rhythm.tip": "Your sentences are uniform or overlong. Break one into a 10–15 word sentence and lead with the result.",
+          "dim.fit.name": "Not tailored to the job",
+          "dim.fit.short": "Job fit",
+          "dim.fit.desc": "Company, role, posting or date — specific anchors unique to this job",
+          "dim.fit.detail": "{n} specific anchors",
+          "dim.fit.tip": "Only {n} words are specific to this job posting. Quote three lines of the job description and connect them to your experience in one sentence.",
+          "band.0.label": "Very low",
+          "band.0.title": "A human story is still visible",
+          "band.0.desc": "Almost no AI traces — concrete actions and evidence show through. Add one line on what you checked, and you are done.",
+          "band.1.label": "Low",
+          "band.1.title": "Reads like it was written by a person",
+          "band.1.desc": "The specifics survive, with a few abstract words or stock phrases mixed in. Try the three fixes below.",
+          "band.2.label": "Caution",
+          "band.2.title": "AI traces and verification gaps are showing",
+          "band.2.desc": "The prose is smooth, but what you actually did is blurred. Add numbers and one first-person case, and it reads differently.",
+          "band.3.label": "High",
+          "band.3.title": "Reads like an AI draft passed straight through",
+          "band.3.desc": "Too many abstract words and stock phrases, no numbers, no personal case. Rewrite from the first two sentences.",
+          "how.kicker": "HOW IT WORKS",
+          "how.h2": "How the score is calculated",
+          "how.lead": "No external AI model or server: a rule engine inside your browser counts six signals. This is a self-check for reference — it does not predict an actual hiring outcome.",
+          "how.w1": "22 pts",
+          "how.w2": "18 pts",
+          "how.w3": "18 pts",
+          "how.w4": "18 pts",
+          "how.w5": "12 pts",
+          "how.w6": "12 pts",
+          "how.weightInline": "weight {w}",
+          "how.note": "This score is a heuristic reference, not a substitute for a recruiter's judgement. What you paste is never sent to or stored on a server.",
+          "foot.brand": "Yeonku Kim · That's Easy Series",
+          "foot.home": "Home",
+          "foot.check": "1-Min Check",
+          "foot.pdf": "Free PDF checklists",
+          "foot.substack": "Substack",
+          "foot.youtube": "YouTube @kimyeonku",
+          "foot.blog": "Naver Blog",
+          "foot.copy": "© Yeonku Kim · That's Easy Series",
+          "card.kicker": "30-SECOND AI RÉSUMÉ CHECK",
+          "card.scoreLabel": "AI-trace & verification-gap score",
+          "card.six": "SIX SIGNALS",
+          "card.foot": "AI-Era Hiring: The Verification Playbook · Yeonku Kim",
+          "share.title": "30-Second AI Résumé Detector",
+          "share.url": "https://kimyeonku-blip.github.io/ai-check/",
+          "share.tags": "#YeonkuKim #AIVerification #Hiring",
+          "tips.fallback1": "This paragraph is in good shape. Before you send it, add one line on what you verified and what you could not — it raises trust.",
+          "tips.fallback2": "Pick one experience in the paragraph and say it out loud in 30 seconds, so you can answer “why did you do it that way?” in the interview.",
+          "tips.fallback3": "Choose one recent piece of news or one line from the job posting, and connect it naturally to your last sentence."
+        },
+        ja: {
+          metaTitle: "30秒AI志望動機チェッカー — AIの痕跡と検証不足を採点 | キム・ヨンク",
+          metaDesc: "志望動機・履歴書・面接回答の1段落を貼り付けると、30秒で0〜100点の「AI痕跡・検証不足スコア」、問題パターンのハイライト、すぐ直せるヒント3つ、1080×1080の共有カードを作成します。登録なし・送信ゼロ・100%ブラウザ内で計算。",
+          skip: "本文へ",
+          brandName: "キム・ヨンク",
+          brandSub: "大したことないシリーズ",
+          brandAria: "キム・ヨンク・大したことないシリーズ ホーム",
+          "nav.home": "ホーム",
+          "nav.check": "1分セルフ診断",
+          "nav.quiz": "バイラルテスト",
+          "nav.pdf": "無料PDF",
+          "nav.youtube": "YouTube",
+          "lang.label": "言語",
+          "hero.eyebrow": "無料・30秒・送信なし",
+          "hero.h1": "30秒 AI 志望動機チェッカー",
+          "hero.h1sub": "貼り付けた1段落から「AIの痕跡」と「検証不足」を読み取ります",
+          "hero.lead": "志望動機・履歴書・面接回答の1段落を貼り付けると、<strong>0〜100点の「AI痕跡・検証不足スコア」</strong>、問題パターンのハイライト、<strong>すぐ直せるヒント3つ</strong>、<strong>1080×1080の共有カードPNG</strong>がすぐに表示されます。会員登録なし、API呼び出しなし、すべてこのブラウザ内で計算します。",
+          "hero.chip1": "30秒",
+          "hero.chip2": "0〜100点",
+          "hero.chip3": "パターンハイライト",
+          "hero.chip4": "ヒント3つ",
+          "hero.chip5": "1080×1080 カード",
+          "hero.chip6": "送信ゼロ",
+          "ed.kicker": "STEP 1・貼り付け",
+          "ed.label": "志望動機・履歴書・面接回答の1段落",
+          "ed.placeholder": "ここに貼り付けてください。例：「私は責任感と向上心を大切にし…」 — 最大5,000文字",
+          "ed.countFmt": "{n}字 / 5,000字",
+          "ed.sampleAI": "AIっぽい例を入れる",
+          "ed.sampleHuman": "人が書いた例を入れる",
+          "ed.clear": "消去",
+          "ed.run": "30秒で判定する →",
+          "ed.privacy": "貼り付けた文章はどこにも送信されません。このブラウザ内だけで計算され、保存されません。",
+          "ed.minNote": "60字以上の1段落で判定できます。",
+          "ed.short": "もう少し貼り付けてください。60字以上の1段落で判定できます。",
+          "ed.empty": "先に志望動機の1段落を貼り付けてください。",
+          "ed.loadedAI": "AIっぽい例を貼り付けました。",
+          "ed.loadedHuman": "人が書いた例を貼り付けました。",
+          "ed.statFmt": "{chars}字・文{sent}・数字{num}・抽象語{abs}・定型句{cli}",
+          "res.kicker": "判定結果・30秒AIチェック",
+          "res.scoreLabel": "AI痕跡・検証不足スコア",
+          "res.unit": "/ 100",
+          "res.higher": "高いほど、AIが書いたような痕跡と検証不足のシグナルが多い状態です。",
+          "res.dimTitle": "6つの診断項目",
+          "res.dimNote": "重み — 抽象語22・定型句18・数字18・事例18・リズム12・職務適合12",
+          "res.hlTitle": "問題パターンのハイライト",
+          "res.hlNote": "色が付いた語句が検出されたシグナルです。文単位のシグナルは下にまとめました。",
+          "res.legAbstract": "抽象語・漠然とした自己評価",
+          "res.legCliche": "常套接続詞・AI定型句",
+          "res.hlEmpty": "抽象語・常套表現は見つかりませんでした。良い兆候です。",
+          "res.sentTitle": "文単位のシグナル",
+          "res.sentEmpty": "文単位のシグナルはありません。",
+          "res.flagLong": "長すぎる文",
+          "res.flagNoNumber": "数字・根拠なし",
+          "res.flagNoCase": "自分の行動なし",
+          "res.tipsTitle": "すぐ直せるヒント3つ",
+          "res.tipsNote": "点数の高い項目から順に直すと効果的です。",
+          "res.shareTitle": "1080×1080 SNS共有カード",
+          "res.shareNote": "カードに入るのはスコアと6項目だけ。貼り付けた原文は入りません。",
+          "res.download": "カードをPNG保存",
+          "res.copy": "結果をコピー",
+          "res.copied": "コピーしました ✓",
+          "res.xshare": "Xで共有",
+          "res.nativeShare": "端末で共有",
+          "res.saved": "PNGカードを保存しました ✓",
+          "res.redo": "別の文章を判定する",
+          "res.ctaTitle": "次のステップ",
+          "cta.checkT": "1分 AI 志望動機 落選リスク診断",
+          "cta.checkS": "10問・1分・無料",
+          "cta.subT": "Substack ニュースレター登録",
+          "cta.subS": "Hiring & Life After 50・登録者のウェルカムメールに12ページ要約PDFを添付",
+          "cta.homeT": "キム・ヨンク 公式サイト",
+          "cta.homeS": "書籍・コラム・無料チェックリスト",
+          "dim.status.ok": "良好",
+          "dim.status.warn": "注意",
+          "dim.status.risk": "高い",
+          "dim.abstract.name": "抽象語が多い",
+          "dim.abstract.short": "抽象語",
+          "dim.abstract.desc": "「責任感」「向上心」など、何をしたかを隠す漠然とした言葉",
+          "dim.abstract.detail": "抽象語 {n}個を検出",
+          "dim.abstract.tip": "「責任感」「向上心」のような抽象語が{n}個あります。1つ選び、「何を→どうして→数字」の場面に置き換えてください。",
+          "dim.cliche.name": "常套接続詞・定型句",
+          "dim.cliche.short": "定型句",
+          "dim.cliche.desc": "「また」「貴社」「〜と考えております」など、どこにでも付く表現とAI定型句",
+          "dim.cliche.detail": "常套表現 {n}個",
+          "dim.cliche.tip": "「また」「貴社」「〜と考えております」などの常套表現が{n}個。削って「状況→自分がしたこと→結果」の順に書き直してください。",
+          "dim.number.name": "数字・根拠の不足",
+          "dim.number.short": "数字",
+          "dim.number.desc": "成果を確かめられる数字・期間・金額・割合があるか",
+          "dim.number.detail": "数字 {n}個を検出",
+          "dim.number.detail0": "数字が1つもありません",
+          "dim.number.tip": "数字が足りません。「前→後」（例：ミス12件→2件、2時間→40分）の数字を最低2つ入れてください。",
+          "dim.case.name": "自分の事例・行動主体がない",
+          "dim.case.short": "自分の事例",
+          "dim.case.desc": "「私が〜しました」のように、自分がした行動と場面が見えるか",
+          "dim.case.detail": "自分の行動シグナル {n}個",
+          "dim.case.detail0": "自分の行動を示すシグナルがありません",
+          "dim.case.tip": "「〜することができます」ではなく「2024年3月、○○で〜を担当し、〜しました」と、時・場所・行動がわかる自分の事例を1つ入れてください。",
+          "dim.rhythm.name": "文のリズムが均一・長すぎる",
+          "dim.rhythm.short": "文のリズム",
+          "dim.rhythm.desc": "文の長さが不自然に揃っている、または長く続いていないか",
+          "dim.rhythm.detail": "文 {s}個・長さの均一さ {p}%",
+          "dim.rhythm.tip": "文の長さが揃っているか、長すぎます。1文は20〜30字で区切り、結論を先に書いてください。",
+          "dim.fit.name": "職務・状況への合わせ込み不足",
+          "dim.fit.short": "職務適合",
+          "dim.fit.desc": "会社名・職種・求人の言葉・日付など、この求人にしかない具体的な手がかり",
+          "dim.fit.detail": "具体的な手がかり {n}個",
+          "dim.fit.tip": "この求人にしかない言葉が{n}個しかありません。求人の「仕事内容」を3行そのまま引用し、自分の経験と1文でつなげてください。",
+          "band.0.label": "とても低い",
+          "band.0.title": "自分の経験が生きている文章です",
+          "band.0.desc": "AIの痕跡はほとんどなく、具体的な行動と根拠が見えます。提出前に確認した事実を1行足せば十分です。",
+          "band.1.label": "低い",
+          "band.1.title": "おおむね人が書いた文章です",
+          "band.1.desc": "具体性は残っていますが、抽象語や定型句が少し混じっています。下のヒント3つを整えてみてください。",
+          "band.2.label": "注意",
+          "band.2.title": "AIの痕跡と検証不足のシグナルがあります",
+          "band.2.desc": "文章は滑らかですが「自分が何をしたか」がぼやけています。数字と自分の事例を入れると印象が変わります。",
+          "band.3.label": "高い",
+          "band.3.title": "AIの下書きをほぼそのまま出した印象です",
+          "band.3.desc": "抽象語と定型句が多く、数字と自分の事例がありません。最初の2文から書き直すのが早道です。",
+          "how.kicker": "HOW IT WORKS",
+          "how.h2": "スコアの計算方法",
+          "how.lead": "外部のAIモデルやサーバーは使いません。ブラウザ内のルールエンジンが6つのシグナルを数えます。参考用のセルフチェックであり、実際の採用結果を予測するものではありません。",
+          "how.w1": "22点",
+          "how.w2": "18点",
+          "how.w3": "18点",
+          "how.w4": "18点",
+          "how.w5": "12点",
+          "how.w6": "12点",
+          "how.weightInline": "重み {w}",
+          "how.note": "このスコアはヒューリスティックによる参考指標です。採用担当者の実際の判断の代わりにはなりません。入力した文章はサーバーへ送信・保存されません。",
+          "foot.brand": "キム・ヨンク・大したことないシリーズ",
+          "foot.home": "ホーム",
+          "foot.check": "1分セルフ診断",
+          "foot.pdf": "無料PDFチェックリスト",
+          "foot.substack": "Substack",
+          "foot.youtube": "YouTube @kimyeonku",
+          "foot.blog": "Naver ブログ",
+          "foot.copy": "© キム・ヨンク・大したことないシリーズ",
+          "card.kicker": "30秒 AI 志望動機チェック",
+          "card.scoreLabel": "AI痕跡・検証不足スコア",
+          "card.six": "6つのシグナル",
+          "card.foot": "AI-Era Hiring: The Verification Playbook · キム・ヨンク",
+          "share.title": "30秒 AI 志望動機チェッカー",
+          "share.url": "https://kimyeonku-blip.github.io/ai-check/",
+          "share.tags": "#キムヨンク #AI検証 #採用",
+          "tips.fallback1": "よく書けている段落です。提出前に「確認した事実」と「確認できなかったこと」を1行足すと、信頼がさらに上がります。",
+          "tips.fallback2": "段落の中から経験を1つ選び、30秒で声に出して話せるようにしておくと、面接の「なぜそうしたのですか」に答えられます。",
+          "tips.fallback3": "応募先の最近のニュースか求人票の一文を1つ選び、最後の文に自然につなげてみてください。"
+        },
+        zh: {
+          metaTitle: "30 秒 AI 自傳判別器 — 檢測 AI 痕跡與驗證不足 | Yeonku Kim",
+          metaDesc: "貼上自傳、履歷或面試回答的一段文字，30 秒內得到 0–100 分的「AI 痕跡・驗證不足分數」、問題句型標示、3 條馬上可改的建議與 1080×1080 分享卡。不用註冊、零上傳、100% 在瀏覽器內計算。",
+          skip: "跳至內容",
+          brandName: "Yeonku Kim",
+          brandSub: "沒什麼大不了系列",
+          brandAria: "Yeonku Kim · 沒什麼大不了系列 首頁",
+          "nav.home": "首頁",
+          "nav.check": "1 分鐘檢測",
+          "nav.quiz": "病毒式測驗",
+          "nav.pdf": "免費 PDF",
+          "nav.youtube": "YouTube",
+          "lang.label": "語言",
+          "hero.eyebrow": "免費・30 秒・不上傳",
+          "hero.h1": "30 秒 AI 自傳判別器",
+          "hero.h1sub": "貼上一段文字，看出「AI 痕跡」與「驗證不足」",
+          "hero.lead": "貼上自傳、履歷或面試回答的一段文字，立刻得到 <strong>0–100 分的「AI 痕跡・驗證不足分數」</strong>、問題句型標示、<strong>3 條馬上可改的建議</strong>、<strong>1080×1080 分享卡 PNG</strong>。不用註冊、不呼叫 API，100% 在你的瀏覽器內計算。",
+          "hero.chip1": "30 秒",
+          "hero.chip2": "0–100 分",
+          "hero.chip3": "句型標示",
+          "hero.chip4": "3 條建議",
+          "hero.chip5": "1080×1080 卡片",
+          "hero.chip6": "零上傳",
+          "ed.kicker": "STEP 1・貼上",
+          "ed.label": "自傳、履歷或面試回答的一段文字",
+          "ed.placeholder": "在這裡貼上，例如：「我是個認真負責、積極主動的人…」 — 最多 5,000 字",
+          "ed.countFmt": "{n} 字 / 5,000 字",
+          "ed.sampleAI": "放入 AI 風格範例",
+          "ed.sampleHuman": "放入真人風格範例",
+          "ed.clear": "清除",
+          "ed.run": "30 秒檢驗 →",
+          "ed.privacy": "你貼上的文字不會傳到任何地方，只在這個瀏覽器內計算，也不會儲存。",
+          "ed.minNote": "60 字以上的一段文字就能檢驗。",
+          "ed.short": "再多貼一點——60 字以上的一段文字就能檢驗。",
+          "ed.empty": "請先貼上一段自傳文字。",
+          "ed.loadedAI": "已放入 AI 風格範例。",
+          "ed.loadedHuman": "已放入真人風格範例。",
+          "ed.statFmt": "{chars} 字・{sent} 句・數字 {num} 個・抽象詞 {abs} 個・套語 {cli} 個",
+          "res.kicker": "檢驗結果・30 秒 AI 判別",
+          "res.scoreLabel": "AI 痕跡・驗證不足分數",
+          "res.unit": "/ 100",
+          "res.higher": "分數越高，代表 AI 痕跡與驗證不足的訊號越多。",
+          "res.dimTitle": "六項診斷",
+          "res.dimNote": "權重 — 抽象詞 22・套語 18・數字 18・個人案例 18・節奏 12・職缺對應 12",
+          "res.hlTitle": "問題句型標示",
+          "res.hlNote": "有顏色的詞句就是偵測到的訊號。句子層級的訊號列在下方。",
+          "res.legAbstract": "抽象詞・空泛評價",
+          "res.legCliche": "套語與 AI 慣用語",
+          "res.hlEmpty": "沒有偵測到抽象詞或套語，這是好跡象。",
+          "res.sentTitle": "句子層級訊號",
+          "res.sentEmpty": "沒有句子層級的訊號。",
+          "res.flagLong": "句子過長",
+          "res.flagNoNumber": "沒有數字或證據",
+          "res.flagNoCase": "沒有個人行動",
+          "res.tipsTitle": "馬上可改的 3 條建議",
+          "res.tipsNote": "從分數最高的項目開始依序修改，效果最好。",
+          "res.shareTitle": "1080×1080 社群分享卡",
+          "res.shareNote": "卡片只會顯示分數與六項訊號，不會出現你貼上的原文。",
+          "res.download": "下載 PNG 卡片",
+          "res.copy": "複製結果文字",
+          "res.copied": "已複製 ✓",
+          "res.xshare": "分享到 X",
+          "res.nativeShare": "分享…",
+          "res.saved": "已儲存 PNG 卡片 ✓",
+          "res.redo": "檢驗另一段文字",
+          "res.ctaTitle": "下一步",
+          "cta.checkT": "1 分鐘 AI 自傳淘汰風險檢測",
+          "cta.checkS": "10 題・1 分鐘・免費",
+          "cta.subT": "訂閱 Substack 電子報",
+          "cta.subS": "Hiring & Life After 50・訂閱者歡迎信附上 12 頁摘要 PDF",
+          "cta.homeT": "Yeonku Kim 官方網站",
+          "cta.homeS": "書籍・專欄・免費檢查表",
+          "dim.status.ok": "良好",
+          "dim.status.warn": "注意",
+          "dim.status.risk": "偏高",
+          "dim.abstract.name": "抽象詞太多",
+          "dim.abstract.short": "抽象詞",
+          "dim.abstract.desc": "「認真負責」「積極主動」等，把「做了什麼」藏起來的模糊詞",
+          "dim.abstract.detail": "偵測到 {n} 個抽象詞",
+          "dim.abstract.tip": "「認真負責」「積極主動」這類抽象詞有 {n} 個，會把成果藏起來。挑一個改成「做什麼 → 怎麼做 → 數字」的場景。",
+          "dim.cliche.name": "套語與 AI 慣用語",
+          "dim.cliche.short": "套語",
+          "dim.cliche.desc": "「此外」「貴公司」「持續成長」等隨處可加的連接詞與 AI 慣用語",
+          "dim.cliche.detail": "{n} 個套語",
+          "dim.cliche.tip": "「此外」「貴公司」「持續成長」等套語有 {n} 個。刪掉，改寫成「情境 → 我做的事 → 結果」。",
+          "dim.number.name": "缺少數字與依據",
+          "dim.number.short": "數字",
+          "dim.number.desc": "是否有能驗證成果的數字、期間、金額或比例",
+          "dim.number.detail": "偵測到 {n} 個數字",
+          "dim.number.detail0": "完全沒有數字",
+          "dim.number.tip": "數字不夠。至少放入兩個「前 → 後」的數字（例：錯誤 12 件 → 2 件、2 小時 → 40 分鐘）。",
+          "dim.case.name": "缺少個人案例與行動主體",
+          "dim.case.short": "個人案例",
+          "dim.case.desc": "看不看得出「我做了什麼」，例如「我重新核對了…」",
+          "dim.case.detail": "{n} 個個人行動訊號",
+          "dim.case.detail0": "沒有第一人稱行動訊號",
+          "dim.case.tip": "把「我可以…」換成一個具體的親身案例：時間、地點、你做了什麼、結果如何。",
+          "dim.rhythm.name": "句子節奏太一致或太長",
+          "dim.rhythm.short": "節奏",
+          "dim.rhythm.desc": "句子長度是否不自然地一致，或一路太長",
+          "dim.rhythm.detail": "{s} 句・長度一致度 {p}%",
+          "dim.rhythm.tip": "句子長度太一致或太長。把一句拆成 15 字左右，先寫結果。",
+          "dim.fit.name": "未對應職缺與情境",
+          "dim.fit.short": "職缺對應",
+          "dim.fit.desc": "公司、職缺、職缺用語、日期等，只屬於這個職位的具體線索",
+          "dim.fit.detail": "{n} 個具體線索",
+          "dim.fit.tip": "只有 {n} 個字詞跟這份職缺有關。直接引用職缺「工作內容」三行，再用一句話連到你的經驗。",
+          "band.0.label": "很低",
+          "band.0.title": "仍看得見真實的個人經驗",
+          "band.0.desc": "幾乎沒有 AI 痕跡，具體行動與依據清楚可見。提交前補上一句「我確認了什麼」就足夠。",
+          "band.1.label": "低",
+          "band.1.title": "大體像真人寫的文章",
+          "band.1.desc": "具體的部分還在，但混入了幾個抽象詞或套語。把下方 3 條建議改一改即可。",
+          "band.2.label": "注意",
+          "band.2.title": "出現 AI 痕跡與驗證不足的訊號",
+          "band.2.desc": "文字很順，但「我做了什麼」變得模糊。補上數字與一個親身案例，印象會完全不同。",
+          "band.3.label": "高",
+          "band.3.title": "像把 AI 草稿幾乎原封不動交出",
+          "band.3.desc": "抽象詞與套語太多，沒有數字、沒有個人案例。從前兩句開始重寫最快。",
+          "how.kicker": "HOW IT WORKS",
+          "how.h2": "分數怎麼算",
+          "how.lead": "不使用外部 AI 模型或伺服器，由瀏覽器內的規則引擎計算六項訊號。這是參考用的自我檢查，不能預測實際錄取結果。",
+          "how.w1": "22 分",
+          "how.w2": "18 分",
+          "how.w3": "18 分",
+          "how.w4": "18 分",
+          "how.w5": "12 分",
+          "how.w6": "12 分",
+          "how.weightInline": "權重 {w}",
+          "how.note": "此分數是啟發式參考指標，不能取代招募人員的實際判斷。你貼上的文字不會被傳送或儲存到伺服器。",
+          "foot.brand": "Yeonku Kim・沒什麼大不了系列",
+          "foot.home": "首頁",
+          "foot.check": "1 分鐘檢測",
+          "foot.pdf": "免費 PDF 檢查表",
+          "foot.substack": "Substack",
+          "foot.youtube": "YouTube @kimyeonku",
+          "foot.blog": "Naver 部落格",
+          "foot.copy": "© Yeonku Kim・沒什麼大不了系列",
+          "card.kicker": "30 秒 AI 自傳判別",
+          "card.scoreLabel": "AI 痕跡・驗證不足分數",
+          "card.six": "六項訊號",
+          "card.foot": "AI-Era Hiring: The Verification Playbook · Yeonku Kim",
+          "share.title": "30 秒 AI 自傳判別器",
+          "share.url": "https://kimyeonku-blip.github.io/ai-check/",
+          "share.tags": "#YeonkuKim #AI驗證 #招募",
+          "tips.fallback1": "這段文字寫得不錯。送出前補上一句「我確認了什麼、還不能確認什麼」，信任感會更高。",
+          "tips.fallback2": "從段落中挑一個經驗，用 30 秒說出來，面試被問「為什麼這樣做？」時就能答得出來。",
+          "tips.fallback3": "挑一則應徵公司的新消息或職缺的一句話，自然接到最後一句。"
+        }
+      };
+
+      /* ════════════════════════════════════════════════════════════
+         2. 언어별 휴리스틱 사전 (추상어 · 상투어 · 행동/화자 · 숫자)
+         ════════════════════════════════════════════════════════════ */
+      var LEX = {
+        ko: {
+          abstract: ["성실", "책임감", "책임 있는", "열정", "열심히", "최선", "노력", "도전", "성장", "협력", "소통", "기여", "글로벌", "혁신", "주도적", "적극적", "긍정적", "꼼꼼", "완벽", "자기계발", "리더십", "창의성", "문제해결력", "적응력", "유연성", "배려심", "신뢰", "모범", "솔선수범", "프로페셔널", "성취", "발전", "역량", "잠재력", "끊임없", "지속적", "체계적", "효과적", "효율적", "다양한", "폭넓은", "높은", "우수한", "탁월한", "뛰어난", "꾸준", "배움", "열린 마음"],
+          cliche: ["또한", "따라서", "이를 통해", "나아가", "뿐만 아니라", "더불어", "아울러", "한편", "반면", "결론적으로", "요약하면", "종합적으로", "첫째", "둘째", "셋째", "마지막으로", "귀사", "귀하", "지원하게 되었습니다", "기회를 주신다면", "이에 따라", "더욱더", "한층 더", "무엇보다도", "살펴보았습니다", "되새겼습니다", "다짐했습니다", "의미 있는 시간이었습니다", "값진 경험", "소중한 경험", "큰 깨달음", "앞으로도", "거듭나", "한 걸음", "밑거름", "초석", "발판", "날개", "하고자 합니다", "노력하여", "성장하고자", "배웠습니다", "키웠습니다"],
+          voice: "저는|제가|저의|내가|나의|저희|나에게|내게",
+          action: ["했", "하였", "해냈", "만들었", "줄였", "줄이었", "개선했", "이끌었", "담당했", "해결했", "시작했", "바꿨", "정리했", "확인했", "제안했", "설계했", "구축했", "운영했", "작성했", "분석했", "검토했", "조율했", "설득했", "달성했", "절감했", "단축했", "시도했", "진행했", "참여했", "맡았", "거쳤", "고쳤", "찾았", "잡았", "세웠", "올렸", "붙였", "냈", "썼", "읽었", "물었", "말했", "대조했", "줄이려", "늘렸", "이뤘", "받았", "가졌", "봤"],
+          num: "\\d[\\d,.]*|(?:한|두|세|네|다섯|여섯|일곱|여덟|아홉|열)\\s?(?:명|건|개|회|시간|분|일|주|개월|년|배|가지|곳|팀|원)|[일이삼사오육칠팔구십백천만]+\\s?(?:명|건|회|개월|년|배)",
+          longLimit: 70,
+          senMin: 12
+        },
+        en: {
+          abstract: ["passionate", "dedicated", "hardworking", "hard-working", "self-motivated", "team player", "detail-oriented", "detail oriented", "results-driven", "results driven", "dynamic", "innovative", "creative thinker", "versatile", "proactive", "positive attitude", "strong communication", "interpersonal skills", "leadership skills", "problem-solving", "problem solving", "quick learner", "go-getter", "synergy", "excellence", "strive", "seamlessly", "holistic", "robust", "leverage", "leveraging", "cutting-edge", "state-of-the-art", "world-class", "comprehensive", "meticulous", "dependable", "reliable", "adaptable", "ambitious", "driven", "motivated", "enthusiastic", "people person", "growth mindset", "thrive", "empowering", "impactful", "meaningful", "valuable", "unique", "excellent", "outstanding", "proven track record", "track record"],
+          cliche: ["moreover", "furthermore", "additionally", "consequently", "therefore", "in conclusion", "in summary", "to sum up", "ultimately", "it is important to note", "it is worth noting", "in today's fast-paced world", "in today's world", "in the ever-evolving", "ever-changing", "ever-evolving", "delve into", "delved", "tapestry", "testament to", "navigating the landscape", "landscape", "realm", "pivotal role", "play a crucial role", "a wide range of", "a variety of", "on the other hand", "as a result", "in addition", "first and foremost", "last but not least", "with that being said", "that being said", "needless to say", "when it comes to", "in terms of", "at the end of the day", "invaluable", "profound", "resonate", "embark on", "eager to", "eager to contribute", "align with", "aligned with", "hit the ground running", "go above and beyond", "think outside the box", "seamless", "unlock", "unleash", "elevate", "empower", "foster", "spearhead", "streamline", "optimize", "esteemed organization", "honored", "passion for", "fast-paced"],
+          voice: "\\b(?:I|I'm|I've|I'd|I'll|my|me|myself)\\b",
+          action: ["built", "created", "reduced", "cut", "launched", "managed", "designed", "developed", "delivered", "implemented", "analyzed", "reviewed", "fixed", "caught", "spotted", "found", "solved", "negotiated", "coordinated", "organized", "ran", "drove", "saved", "increased", "decreased", "shortened", "streamlined", "trained", "mentored", "wrote", "prepared", "handled", "oversaw", "completed", "introduced", "established", "initiated", "achieved", "exceeded", "earned", "won", "hired", "changed", "revised", "replaced", "verified", "checked", "tested", "rebuilt", "moved", "flagged", "added", "took", "led", "confirmed", "rewrote", "restructured", "scheduled", "recruited", "selected", "closed", "opened"],
+          num: "\\d[\\d,.]*|(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|twenty|thirty|forty|fifty|hundred)\\s+(?:percent|people|employees|candidates|hours?|days?|weeks?|months?|years?|projects?|clients?|times?)",
+          longLimit: 28,
+          senMin: 8
+        },
+        ja: {
+          abstract: ["責任感", "向上心", "コミュニケーション能力", "積極性", "積極的", "主体性", "主体的", "協調性", "貢献", "成長", "挑戦", "丁寧", "誠実", "熱意", "情熱", "努力", "最善", "全力", "柔軟性", "適応力", "リーダーシップ", "チームワーク", "問題解決能力", "創造性", "行動力", "実行力", "忍耐力", "粘り強", "気配り", "思いやり", "信頼", "誠意", "真摯", "前向き", "ポジティブ", "グローバル", "イノベーション", "革新的", "効率的", "効果的", "体系的", "多様な", "幅広い", "高い", "優れた", "卓越した", "様々な", "継続的", "不断", "常に", "日々", "心がけ", "意識して", "専門性", "学習", "向上"],
+          cliche: ["また", "さらに", "したがって", "そのため", "加えて", "一方で", "まず", "次に", "最後に", "結論として", "まとめると", "総じて", "貴社", "御社", "申し上げます", "と考えています", "と考えております", "と言えるでしょう", "ではないでしょうか", "が重要です", "が不可欠です", "を目指します", "を目指してまいります", "貢献したいと思います", "貢献してまいります", "努めてまいります", "励んでまいりました", "取り組んでまいりました", "取り組んでいきたいと思います", "活かしてまいります", "成長してまいりたい", "成長できると考え", "挑戦したいと考え", "学びを深め", "経験を積み", "価値提供", "付加価値", "ベストを尽く", "全力を尽く", "大きな学び", "貴重な経験", "かけがえのない", "一助となれ", "力になれ", "貢献できるよう", "これまでの経験", "通じて", "取り組んで", "努めて", "学びました"],
+          voice: "私|わたし|僕|自分|わたくし",
+          action: ["しました", "行いました", "行った", "改善しました", "削減しました", "短縮しました", "担当しました", "取り組みました", "実施しました", "解決しました", "提案しました", "設計しました", "構築しました", "運用しました", "分析しました", "検証しました", "確認しました", "修正しました", "調整しました", "説得しました", "達成しました", "増やしました", "減らしました", "立ち上げました", "作りました", "変えました", "見つけました", "気づきました", "作り直しました", "確認し", "組み替え", "依頼し", "追加しました", "減らし", "使っていた", "調べ", "まとめ", "作り直し"],
+          num: "\\d[\\d,.]*|[一二三四五六七八九十百千万]+\\s?(?:つ|人|日|週間|か月|ヶ月|年|回|件|社|割|倍|時間|分)",
+          longLimit: 60,
+          senMin: 10
+        },
+        zh: {
+          abstract: ["負責任", "積極主動", "主動積極", "積極", "認真", "負責", "學習能力強", "溝通能力", "團隊合作", "抗壓性", "適應力", "協調性", "領導力", "執行力", "創造力", "創新", "成長", "挑戰", "貢獻", "熱情", "努力", "盡力", "全力以赴", "細心", "耐心", "誠懇", "誠信", "專業", "謙虛", "良好的", "優秀的", "卓越的", "傑出的", "多元的", "多元", "廣泛的", "全面的", "系統性的", "有效率的", "正面的", "樂觀", "上進心", "企圖心", "責任感", "向心力", "不斷地", "持續地", "堅持不懈", "自我要求", "不斷學習", "追求卓越", "持續學習", "持續成長", "專業能力", "正向的", "影響力", "競爭力", "抱負"],
+          cliche: ["首先", "其次", "此外", "除此之外", "因此", "不僅如此", "不但", "而且", "另一方面", "最後", "總結來說", "總而言之", "綜上所述", "由此可知", "值得一提的是", "不可否認", "眾所周知", "在這個快速變化的時代", "在當今社會", "隨著", "期望", "期盼", "貴公司", "貴司", "感謝您給我這個機會", "若能進入貴公司", "我會努力", "貢獻自己的力量", "盡一己之力", "成為貴公司的助力", "共同努力", "一起成長", "持續學習", "持續進步", "成長茁壯", "奠定基礎", "邁向", "迎向", "開創", "打造", "深耕", "帶來正向的影響"],
+          voice: "我|本人|自己|我們|筆者",
+          action: ["我做了", "我負責", "我完成", "我將", "我在", "進行了", "完成了", "負責了", "改善了", "提升了", "降低了", "減少了", "縮短了", "解決了", "設計了", "建立了", "實施了", "執行了", "分析了", "檢查了", "發現了", "修正了", "協助了", "協調了", "說服了", "達成了", "推動了", "規劃了", "開發了", "製作了", "改寫了", "核對了", "重新核對", "接手了", "調到", "降到", "減少", "發現", "標記", "確認"],
+          num: "\\d[\\d,.]*|[一二三四五六七八九十百千萬]+\\s?(?:個|人|天|週|個月|年|次|件|家|成|倍|小時|分鐘)",
+          longLimit: 55,
+          senMin: 10
+        }
+      };
+
+      /* ── 4개 언어 예시 문단 ── */
+      var SAMPLES = {
+        ko: {
+          ai: "저는 성실함과 책임감을 바탕으로 맡은 업무에 최선을 다하는 사람입니다. 또한 다양한 경험을 통해 소통 능력과 협력의 중요성을 배웠습니다. 이를 통해 주도적으로 문제를 해결하고 팀에 기여할 수 있는 역량을 키웠습니다. 나아가 글로벌한 시각과 혁신적인 사고를 바탕으로 지속적으로 성장하고자 합니다. 귀사의 발전에 기여할 수 있는 기회를 주신다면 열정과 열심히 노력하여 좋은 결과를 만들어내겠습니다.",
+          human: "저는 2024년 3월 안산 물류센터에서 재고 정리 업무를 처음 맡았습니다. 당시 주 3건씩 발생하던 재고 불일치를 줄이려고, 출고 전표와 실제 재고를 매일 오후 5시에 대조했습니다. 두 달 뒤 오류는 월 12건에서 3건으로 줄었고, 검수 체크리스트를 만들어 팀 7명이 같은 방식으로 쓰게 했습니다. 지금도 그 체크리스트는 쓰이고 있습니다. 면접에서 “왜 매일 대조했나요?”라고 물으면, 오류가 발견되는 시점이 늦을수록 되돌리기 어렵다는 점을 먼저 말씀드리겠습니다."
+        },
+        en: {
+          ai: "I am a dedicated and passionate professional with strong communication skills and a positive attitude. Moreover, I have consistently leveraged my diverse experience to foster collaboration and drive innovative solutions. Furthermore, I am eager to contribute to a dynamic team and grow in a fast-paced environment. In today's ever-changing world, I am confident that my proactive mindset and problem-solving abilities will make a meaningful impact. I would be honored to bring my enthusiasm and hard work to your esteemed organization.",
+          human: "In March 2024 I took over the night-shift schedule for a 42-person warehouse team. Overtime had reached 310 hours a month, mostly because we were scheduling three temporary workers against a cap that HR had revised in October. I rebuilt the roster against the new cap, moved the Sunday intake to Wednesday, and cut overtime to 190 hours by June — about 39 percent. I flagged one thing I could not confirm: whether the agency workers counted toward the cap. Finance confirmed it two weeks later, and I added that question to our weekly check."
+        },
+        ja: {
+          ai: "私は責任感と向上心を大切にし、常に最善を尽くすよう心がけております。また、これまでの経験を通じてコミュニケーション能力や協調性の重要性を学びました。さらに、主体的に課題を解決し、チームに貢献できるよう取り組んでまいりました。一方で、より幅広い視野と高い専門性を身につけるため、継続的な学習にも努めております。貴社の一員として成長し、イノベーションに貢献したいと考えております。",
+          human: "2024年4月、私は物流センターのシフト表を作り直しました。残業は月280時間を超え、最大の原因は、10月に改定された上限を旧版のまま使っていたことでした。私は発注データを毎朝確認し、3人分の交代配置を組み替え、6月には残業を190時間まで減らしました。確認できなかったのは派遣社員の上限区分だけだったため、週次チェックに確認欄を追加しました。"
+        },
+        zh: {
+          ai: "我是個認真負責、積極主動的人，具有良好的溝通能力和團隊合作精神。此外，我持續學習並累積多元經驗，以提升自己的專業能力。不僅如此，面對挑戰時我總是保持正面的態度，努力尋找創新的解決方案。因此，我相信自己能為團隊帶來正向的影響。貴公司若給予我機會，我將全力以赴，持續成長並為公司貢獻力量。",
+          human: "2024年3月，我接手了42人物流中心的夜班排班。加班時數原本每月超過310小時，主因是排班系統仍套用已於10月修訂的舊上限。我重新核對出勤資料，把週日進貨調到週三，並在6月前把加班降到190小時，約減少39%。有一件事我無法確認：派遣人員是否計入上限。我先把這個問題標記在每週檢查表上，兩週後由財務確認。"
+        }
+      };
+
+      /* ════════════════════════════════════════════════════════════
+         3. 상수 · 상태
+         ════════════════════════════════════════════════════════════ */
+      var MAX_CHARS = 5000;
+      var MIN_CHARS = 60;
+      var WEIGHT = { abstract: 22, cliche: 18, number: 18, "case": 18, rhythm: 12, fit: 12 };
+      var ORDER = ["abstract", "cliche", "number", "case", "rhythm", "fit"];
+      var LANG = "ko";
+      var lastAnalysis = null;
+      var debTimer = null;
+
+      function clamp(v, lo, hi) { return Math.max(lo, Math.min(hi, v)); }
+      function esc(s) {
+        return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+      }
+      function escapeRe(s) { return String(s).replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
+      function fmt(tpl, obj) {
+        return String(tpl).replace(/\{(\w+)\}/g, function (m, k) {
+          return (obj && obj[k] !== undefined && obj[k] !== null) ? obj[k] : m;
+        });
+      }
+      function buildList(words, lang) {
+        var arr = words.slice().sort(function (a, b) { return b.length - a.length; });
+        var body = arr.map(escapeRe).join("|");
+        if (lang === "en") return new RegExp("\\b(?:" + body + ")\\b", "gi");
+        return new RegExp("(?:" + body + ")", "g");
+      }
+      function collect(text, re) {
+        var out = [], m;
+        re.lastIndex = 0;
+        while ((m = re.exec(text)) !== null) {
+          if (m[0].length === 0) { re.lastIndex += 1; continue; }
+          out.push({ s: m.index, e: m.index + m[0].length, t: m[0] });
+        }
+        return out;
+      }
+      function mergeRanges(list) {
+        var arr = list.slice().sort(function (a, b) { return a.s - b.s || b.e - a.e; });
+        var out = [];
+        for (var i = 0; i < arr.length; i++) {
+          var cur = arr[i];
+          if (out.length && cur.s < out[out.length - 1].e) {
+            if (cur.e > out[out.length - 1].e) out[out.length - 1].e = cur.e;
+          } else {
+            out.push({ s: cur.s, e: cur.e, kind: cur.kind });
+          }
+        }
+        return out;
+      }
+      function splitSentences(text) {
+        var out = [], m;
+        var re = /[^.!?。！？\n]+[.!?。！？]?/g;
+        while ((m = re.exec(text)) !== null) {
+          var s = m[0].trim();
+          if (s.length > 0) out.push(s);
+        }
+        return out;
+      }
+      function measureSentence(s, lang) {
+        if (lang === "en") {
+          var w = s.trim().split(/\s+/).filter(function (x) { return x.length > 0; });
+          return w.length;
+        }
+        return s.replace(/\s+/g, "").length;
+      }
+
+      /* ════════════════════════════════════════════════════════════
+         4. 분석 엔진 (100% 클라이언트사이드 휴리스틱)
+         ════════════════════════════════════════════════════════════ */
+      function analyze(text, lang) {
+        var L = LEX[lang];
+        var chars = text.replace(/\s+/g, "").length;
+
+        var absRaw = collect(text, buildList(L.abstract, lang));
+        var cliRaw = collect(text, buildList(L.cliche, lang));
+        for (var q = 0; q < absRaw.length; q++) absRaw[q].kind = "abstract";
+        for (q = 0; q < cliRaw.length; q++) cliRaw[q].kind = "cliche";
+        var absM = mergeRanges(absRaw);
+        var cliM = mergeRanges(cliRaw);
+
+        var numM = collect(text, new RegExp(L.num, lang === "en" ? "gi" : "g"));
+        var voiceM = collect(text, new RegExp(L.voice, "g"));
+        var actM = mergeRanges(collect(text, buildList(L.action, lang)));
+
+        var absHits = absM.length;
+        var cliHits = cliM.length;
+        var numCount = numM.length;
+        var actCount = actM.length;
+        var hasVoice = voiceM.length > 0;
+
+        var subAbs = clamp(Math.round(absHits / Math.max(chars, 1) * 100 * 55), 0, 100);
+        var subCli = clamp(Math.round(cliHits / Math.max(chars, 1) * 100 * 50), 0, 100);
+        var subNum = clamp(Math.round(100 - (numCount / Math.max(0.2, chars / 150)) * 40), 0, 100);
+        var subCase = clamp(100 - (Math.min(actCount, 5) * 22 + (hasVoice ? 14 : 0)), 0, 100);
+
+        var sents = splitSentences(text);
+        var lens = [];
+        for (q = 0; q < sents.length; q++) lens.push(measureSentence(sents[q], lang));
+        var nSent = lens.length;
+        var evenPct = 0;
+        var subRhy = 35;
+        if (nSent >= 3) {
+          var mean = 0, i;
+          for (i = 0; i < nSent; i++) mean += lens[i];
+          mean = mean / nSent;
+          var varSum = 0;
+          for (i = 0; i < nSent; i++) varSum += (lens[i] - mean) * (lens[i] - mean);
+          varSum = varSum / nSent;
+          var sd = Math.sqrt(varSum);
+          var cv = mean > 0 ? sd / mean : 0;
+          var uni = clamp((0.45 - cv) / 0.30 * 100, 0, 100);
+          evenPct = Math.round(uni);
+          var longN = 0;
+          for (i = 0; i < nSent; i++) if (lens[i] > L.longLimit) longN++;
+          var longShare = longN / nSent * 100;
+          subRhy = clamp(Math.round(uni * 0.6 + longShare * 0.4), 0, 100);
+        }
+
+        /* 구체적 단서(고유명사·날짜·인용·괄호) */
+        var anchorSet = {};
+        var anchors = numCount;
+        var qm = text.match(/「[^」]{1,40}」|『[^』]{1,40}』|“[^”]{1,40}”|"[^"]{1,40}"|‘[^’]{1,40}’/g);
+        if (qm) anchors += qm.length;
+        var pm = text.match(/[（(][^）)]{1,30}[）)]/g);
+        if (pm) anchors += pm.length;
+        if (lang !== "en") {
+          var lm = text.match(/[A-Za-z][A-Za-z0-9&.\-]{1,}/g);
+          if (lm) { for (q = 0; q < lm.length; q++) anchorSet["l:" + lm[q].toLowerCase()] = 1; }
+        } else {
+          var reP = /\b([A-Z][a-zA-Z]{1,})\b/g, mp;
+          while ((mp = reP.exec(text)) !== null) {
+            var wd = mp[1];
+            if (wd === "I") continue;
+            var before = text.slice(0, mp.index).replace(/\s+$/, "");
+            var prev = before.charAt(before.length - 1);
+            if (before.length === 0 || /[.!?。！？\n"“”]/.test(prev)) continue;
+            anchorSet["p:" + wd.toLowerCase()] = 1;
+          }
+        }
+        anchors += Object.keys(anchorSet).length;
+        var subFit = clamp(100 - anchors * 15, 0, 100);
+
+        /* 문장 단위 신호 */
+        var flags = [];
+        for (q = 0; q < sents.length; q++) {
+          var st = sents[q];
+          var slen = lens[q];
+          var kinds = [];
+          if (slen > L.longLimit) kinds.push("long");
+          var hasNum = new RegExp(L.num, lang === "en" ? "gi" : "g").test(st);
+          var hasVoiceS = new RegExp(L.voice, "g").test(st);
+          var hasActS = buildList(L.action, lang).test(st);
+          if (!hasNum && slen >= L.senMin) kinds.push("noNumber");
+          if (!hasVoiceS && !hasActS && slen >= L.senMin + 2) kinds.push("noCase");
+          if (kinds.length) flags.push({ text: st, kinds: kinds });
+        }
+
+        /* 하이라이트 HTML */
+        var merged = mergeRanges(absRaw.concat(cliRaw));
+        var htmlOut = "";
+        var pos = 0;
+        for (q = 0; q < merged.length; q++) {
+          var r = merged[q];
+          if (r.s < pos) continue;
+          htmlOut += esc(text.slice(pos, r.s));
+          htmlOut += "<mark class=\"hl hl-" + r.kind + "\">" + esc(text.slice(r.s, r.e)) + "</mark>";
+          pos = r.e;
+        }
+        htmlOut += esc(text.slice(pos));
+
+        var dims = {
+          abstract: { sub: subAbs, hits: absHits },
+          cliche: { sub: subCli, hits: cliHits },
+          number: { sub: subNum, hits: numCount },
+          "case": { sub: subCase, hits: actCount },
+          rhythm: { sub: subRhy, hits: nSent },
+          fit: { sub: subFit, hits: anchors }
+        };
+
+        var score = Math.round((
+          subAbs * WEIGHT.abstract + subCli * WEIGHT.cliche + subNum * WEIGHT.number +
+          subCase * WEIGHT["case"] + subRhy * WEIGHT.rhythm + subFit * WEIGHT.fit
+        ) / 100);
+        score = clamp(score, 0, 100);
+        var band = score < 30 ? 0 : score < 55 ? 1 : score < 75 ? 2 : 3;
+
+        return {
+          score: score,
+          band: band,
+          dims: dims,
+          stats: {
+            chars: chars, sentences: nSent, num: numCount, abstract: absHits, cliche: cliHits,
+            action: actCount, voice: hasVoice, anchors: anchors, evenPct: evenPct
+          },
+          hlHtml: htmlOut,
+          hasHl: merged.length > 0,
+          flags: flags.slice(0, 4)
+        };
+      }
+
+      /* ════════════════════════════════════════════════════════════
+         5. 렌더링
+         ════════════════════════════════════════════════════════════ */
+      function statusOf(sub) { return sub >= 60 ? "risk" : sub >= 30 ? "warn" : "ok"; }
+
+      function dimDetail(D, id, a, d) {
+        var tpl;
+        if (id === "number") tpl = a.stats.num === 0 ? D["dim.number.detail0"] : D["dim.number.detail"];
+        else if (id === "case") tpl = (a.stats.action === 0 && !a.stats.voice) ? D["dim.case.detail0"] : D["dim.case.detail"];
+        else tpl = D["dim." + id + ".detail"];
+        return fmt(tpl, { n: d.hits, s: a.stats.sentences, p: a.stats.evenPct });
+      }
+
+      function renderResult(a) {
+        var D = I18N[LANG];
+        document.getElementById("res-score").textContent = String(a.score);
+        document.getElementById("res-band-label").textContent = D["band." + a.band + ".label"];
+        document.getElementById("res-band-title").textContent = D["band." + a.band + ".title"];
+        document.getElementById("res-band-desc").textContent = D["band." + a.band + ".desc"];
+        document.getElementById("res-gauge-marker").style.left = clamp(a.score, 0, 100) + "%";
+        document.getElementById("res-stat").textContent = fmt(D["ed.statFmt"], {
+          chars: a.stats.chars, sent: a.stats.sentences, num: a.stats.num, abs: a.stats.abstract, cli: a.stats.cliche
+        });
+
+        var wrap = document.getElementById("res-dims");
+        wrap.innerHTML = "";
+        for (var i = 0; i < ORDER.length; i++) {
+          var id = ORDER[i];
+          var d = a.dims[id];
+          var st = statusOf(d.sub);
+          var card = document.createElement("div");
+          card.className = "dim-card is-" + st;
+          card.innerHTML =
+            "<div class=\"dim-top\"><span class=\"dim-name\">" + esc(D["dim." + id + ".name"]) + "</span>" +
+            "<span class=\"dim-status\">" + esc(D["dim.status." + st]) + "</span></div>" +
+            "<div class=\"dim-bar\"><i style=\"width:" + d.sub + "%\"></i></div>" +
+            "<p class=\"dim-detail\"><span>" + esc(dimDetail(D, id, a, d)) + "</span>" +
+            "<span class=\"dim-w\">" + esc(fmt(D["how.weightInline"], { w: WEIGHT[id] })) + "</span></p>";
+          wrap.appendChild(card);
+        }
+
+        var hlEl = document.getElementById("res-hl-text");
+        hlEl.className = a.hasHl ? "hl-text" : "hl-text is-empty";
+        if (a.hasHl) hlEl.innerHTML = a.hlHtml; else hlEl.textContent = D["res.hlEmpty"];
+
+        var sl = document.getElementById("res-sent-list");
+        sl.innerHTML = "";
+        if (!a.flags.length) {
+          var emptyLi = document.createElement("li");
+          emptyLi.className = "sent-empty";
+          emptyLi.textContent = D["res.sentEmpty"];
+          sl.appendChild(emptyLi);
+        } else {
+          for (i = 0; i < a.flags.length; i++) {
+            var fl = a.flags[i];
+            var chips = "";
+            for (var k = 0; k < fl.kinds.length; k++) {
+              var kk = fl.kinds[k];
+              var label = kk === "long" ? D["res.flagLong"] : kk === "noNumber" ? D["res.flagNoNumber"] : D["res.flagNoCase"];
+              chips += "<span class=\"flag-chip flag-" + kk + "\">" + esc(label) + "</span>";
+            }
+            var li = document.createElement("li");
+            li.innerHTML = "<p class=\"sent-q\">" + esc(fl.text) + "</p><div class=\"flag-row\">" + chips + "</div>";
+            sl.appendChild(li);
+          }
+        }
+
+        /* 실전 수정 팁 3줄 */
+        var ranked = [];
+        for (i = 0; i < ORDER.length; i++) {
+          var did = ORDER[i];
+          if (a.dims[did].sub >= 30) ranked.push({ id: did, p: a.dims[did].sub * WEIGHT[did] });
+        }
+        ranked.sort(function (x, y) { return y.p - x.p; });
+        var chosen = [];
+        for (i = 0; i < ranked.length && chosen.length < 3; i++) chosen.push(ranked[i].id);
+        var fbs = ["fallback1", "fallback2", "fallback3"];
+        var fi = 0;
+        while (chosen.length < 3) { chosen.push("__" + fbs[fi]); fi++; }
+        var tipsEl = document.getElementById("res-tips");
+        tipsEl.innerHTML = "";
+        for (i = 0; i < chosen.length; i++) {
+          var cid = chosen[i];
+          var tipText;
+          if (cid.indexOf("__") === 0) tipText = D["tips." + cid.slice(2)];
+          else tipText = fmt(D["dim." + cid + ".tip"], { n: a.dims[cid].hits });
+          var tli = document.createElement("li");
+          tli.innerHTML = "<span class=\"tip-num\">" + (i + 1) + "</span><p>" + esc(tipText) + "</p>";
+          tipsEl.appendChild(tli);
+        }
+
+        drawCard(a);
+        if (document.fonts && document.fonts.ready && document.fonts.ready.then) {
+          document.fonts.ready.then(function () { drawCard(a); });
+        }
+      }
+
+      function resultText(a) {
+        var D = I18N[LANG];
+        var lines = [];
+        lines.push("[" + D["share.title"] + "]");
+        lines.push(D["res.scoreLabel"] + ": " + a.score + " / 100 — " + D["band." + a.band + ".label"] + " · " + D["band." + a.band + ".title"]);
+        lines.push("· " + D["dim.abstract.name"] + " " + a.dims.abstract.sub + " · " + D["dim.number.name"] + " " + a.dims.number.sub + " · " + D["dim.case.name"] + " " + a.dims["case"].sub);
+        lines.push("→ " + D["share.url"]);
+        lines.push(D["share.tags"]);
+        return lines.join("\n");
+      }
+
+      /* ════════════════════════════════════════════════════════════
+         6. 1080×1080 공유 카드 (Canvas)
+         ════════════════════════════════════════════════════════════ */
+      function rrect(ctx, x, y, w, h, r) {
+        ctx.beginPath();
+        ctx.moveTo(x + r, y);
+        ctx.arcTo(x + w, y, x + w, y + h, r);
+        ctx.arcTo(x + w, y + h, x, y + h, r);
+        ctx.arcTo(x, y + h, x, y, r);
+        ctx.arcTo(x, y, x + w, y, r);
+        ctx.closePath();
+      }
+      function wrapCanvas(ctx, text, maxWidth) {
+        var lines = [], cur = "";
+        var tokens = String(text).match(/[A-Za-z0-9’'\-\.,%&]+|\s+|./g) || [];
+        for (var i = 0; i < tokens.length; i++) {
+          var t = tokens[i];
+          if (ctx.measureText(cur + t).width > maxWidth && cur.length) {
+            lines.push(cur.replace(/\s+$/, ""));
+            cur = /\s/.test(t) ? "" : t;
+          } else {
+            cur += t;
+          }
+        }
+        if (cur.replace(/\s+/g, "").length) lines.push(cur.replace(/\s+$/, ""));
+        return lines;
+      }
+      function fitCanvasFont(ctx, text, weight, start, maxWidth, min) {
+        var size = start;
+        while (size > min) {
+          ctx.font = weight + " " + size + "px " + CANVAS_FONT;
+          if (ctx.measureText(text).width <= maxWidth) break;
+          size -= 2;
+        }
+        return size;
+      }
+      var CANVAS_FONT = '"Noto Sans KR","Noto Sans JP","Noto Sans TC","Noto Sans",-apple-system,"Segoe UI",sans-serif';
+
+      function drawCard(a) {
+        var canvas = document.getElementById("res-canvas");
+        if (!canvas || !canvas.getContext) return;
+        var ctx = canvas.getContext("2d");
+        if (!ctx) return;
+        var W = 1080, H = 1080;
+        var D = I18N[LANG];
+        var BG = "#FAF9F6", NAVY = "#1E293B", GOLD = "#B45309", MUTED = "#57534E",
+            LINE = "#E7E4DC", SOFT = "#F1EEE6", SOFTLINE = "#E3DED2";
+
+        ctx.save();
+        ctx.fillStyle = BG;
+        ctx.fillRect(0, 0, W, H);
+
+        rrect(ctx, 44, 44, 992, 992, 44);
+        ctx.fillStyle = "#FFFFFF";
+        ctx.fill();
+        ctx.strokeStyle = SOFTLINE;
+        ctx.lineWidth = 2;
+        ctx.stroke();
+
+        /* 헤더 */
+        ctx.fillStyle = GOLD;
+        rrect(ctx, 100, 96, 8, 36, 4);
+        ctx.fill();
+
+        ctx.textBaseline = "alphabetic";
+        ctx.textAlign = "left";
+        ctx.font = "700 24px " + CANVAS_FONT;
+        ctx.fillStyle = GOLD;
+        ctx.fillText(D.brandName + " · " + D.brandSub, 122, 126);
+
+        ctx.textAlign = "right";
+        ctx.font = "600 19px " + CANVAS_FONT;
+        ctx.fillStyle = MUTED;
+        ctx.fillText(D["card.kicker"], 980, 126);
+
+        ctx.strokeStyle = LINE;
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.moveTo(100, 162);
+        ctx.lineTo(980, 162);
+        ctx.stroke();
+
+        /* 점수 링 */
+        var cx = 842, cy = 326, r = 112;
+        ctx.lineWidth = 20;
+        ctx.strokeStyle = SOFT;
+        ctx.beginPath();
+        ctx.arc(cx, cy, r, 0, Math.PI * 2);
+        ctx.stroke();
+        if (a.score > 0) {
+          ctx.strokeStyle = GOLD;
+          ctx.lineCap = "round";
+          ctx.beginPath();
+          ctx.arc(cx, cy, r, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * (a.score / 100));
+          ctx.stroke();
+          ctx.lineCap = "butt";
+        }
+        var ns = 100;
+        while (ns > 40) {
+          ctx.font = "800 " + ns + "px " + CANVAS_FONT;
+          if (ctx.measureText(String(a.score)).width <= 180) break;
+          ns -= 4;
+        }
+        ctx.fillStyle = NAVY;
+        ctx.textAlign = "center";
+        ctx.fillText(String(a.score), cx, cy + 20);
+        ctx.font = "600 24px " + CANVAS_FONT;
+        ctx.fillStyle = MUTED;
+        ctx.fillText("/ 100", cx, cy + 60);
+
+        /* 왼쪽 점수 설명 */
+        ctx.textAlign = "left";
+        ctx.font = "700 24px " + CANVAS_FONT;
+        ctx.fillStyle = GOLD;
+        ctx.fillText(D["card.scoreLabel"], 100, 246);
+
+        var bandLabel = D["band." + a.band + ".label"];
+        var bs = fitCanvasFont(ctx, bandLabel, "800", 92, 590, 46);
+        ctx.font = "800 " + bs + "px " + CANVAS_FONT;
+        ctx.fillStyle = NAVY;
+        ctx.fillText(bandLabel, 100, 352);
+
+        ctx.font = "500 31px " + CANVAS_FONT;
+        ctx.fillStyle = MUTED;
+        var titleLines = wrapCanvas(ctx, D["band." + a.band + ".title"], 600);
+        if (titleLines.length > 2) titleLines = titleLines.slice(0, 2);
+        for (var li = 0; li < titleLines.length; li++) {
+          ctx.fillText(titleLines[li], 100, 412 + li * 44);
+        }
+
+        /* 6가지 신호 */
+        ctx.textAlign = "left";
+        ctx.font = "800 22px " + CANVAS_FONT;
+        ctx.fillStyle = GOLD;
+        ctx.fillText(D["card.six"], 100, 524);
+
+        var y = 562;
+        for (var i = 0; i < ORDER.length; i++) {
+          var id = ORDER[i];
+          var d = a.dims[id];
+          ctx.textAlign = "left";
+          ctx.font = "700 26px " + CANVAS_FONT;
+          ctx.fillStyle = NAVY;
+          ctx.fillText(D["dim." + id + ".short"], 100, y + 24);
+
+          rrect(ctx, 392, y + 6, 448, 16, 8);
+          ctx.fillStyle = SOFT;
+          ctx.fill();
+          if (d.sub > 0) {
+            rrect(ctx, 392, y + 6, Math.max(16, 448 * (d.sub / 100)), 16, 8);
+            ctx.fillStyle = d.sub >= 60 ? GOLD : NAVY;
+            ctx.fill();
+          }
+          ctx.textAlign = "right";
+          ctx.font = "700 26px " + CANVAS_FONT;
+          ctx.fillStyle = MUTED;
+          ctx.fillText(String(d.sub), 980, y + 24);
+          y += 50;
+        }
+
+        ctx.strokeStyle = LINE;
+        ctx.lineWidth = 2;
+        ctx.beginPath();
+        ctx.moveTo(100, 892);
+        ctx.lineTo(980, 892);
+        ctx.stroke();
+
+        ctx.textAlign = "left";
+        ctx.font = "700 30px " + CANVAS_FONT;
+        ctx.fillStyle = NAVY;
+        ctx.fillText("kimyeonku-blip.github.io/ai-check", 100, 946);
+
+        ctx.textAlign = "right";
+        ctx.font = "700 20px " + CANVAS_FONT;
+        ctx.fillStyle = GOLD;
+        ctx.fillText("AI-ERA HIRING", 980, 946);
+
+        ctx.textAlign = "left";
+        ctx.font = "500 20px " + CANVAS_FONT;
+        ctx.fillStyle = MUTED;
+        var footLines = wrapCanvas(ctx, D["card.foot"], 880);
+        if (footLines.length > 1) footLines = [footLines[0]];
+        ctx.fillText(footLines[0] || "", 100, 992);
+
+        ctx.restore();
+      }
+
+      /* ════════════════════════════════════════════════════════════
+         7. 다운로드 · 복사 · 공유
+         ════════════════════════════════════════════════════════════ */
+      function sendEvent(path, title) {
+        try {
+          if (window.goatcounter && typeof window.goatcounter.count === "function") {
+            window.goatcounter.count({ path: path, title: title, event: true });
+          }
+        } catch (e) {}
+      }
+      function fallbackCopy(text) {
+        var ta = document.createElement("textarea");
+        ta.value = text;
+        ta.setAttribute("readonly", "");
+        ta.style.position = "fixed";
+        ta.style.top = "0";
+        ta.style.left = "-9999px";
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand("copy"); } catch (e) {}
+        document.body.removeChild(ta);
+      }
+      function copyText(text, done) {
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard.writeText(text).then(done, function () { fallbackCopy(text); done(); });
+        } else {
+          fallbackCopy(text); done();
+        }
+      }
+      function downloadCard(a) {
+        var canvas = document.getElementById("res-canvas");
+        if (!canvas) return;
+        var filename = "30s-AI-check_" + a.score + ".png";
+        function openDataUrl() {
+          var data = canvas.toDataURL("image/png");
+          var w = window.open(data, "_blank");
+          if (!w) {
+            var aEl = document.createElement("a");
+            aEl.href = data;
+            aEl.download = filename;
+            document.body.appendChild(aEl);
+            aEl.click();
+            document.body.removeChild(aEl);
+          }
+        }
+        function saveBlob(blob) {
+          if (navigator.msSaveOrOpenBlob) { navigator.msSaveOrOpenBlob(blob, filename); return; }
+          if (!window.URL || !URL.createObjectURL) { openDataUrl(); return; }
+          var url = URL.createObjectURL(blob);
+          var aEl = document.createElement("a");
+          aEl.href = url;
+          aEl.download = filename;
+          aEl.style.display = "none";
+          document.body.appendChild(aEl);
+          aEl.click();
+          setTimeout(function () {
+            if (aEl.parentNode) aEl.parentNode.removeChild(aEl);
+            URL.revokeObjectURL(url);
+          }, 1200);
+        }
+        if (canvas.toBlob) {
+          canvas.toBlob(function (blob) { if (blob) saveBlob(blob); else openDataUrl(); }, "image/png");
+        } else {
+          openDataUrl();
+        }
+      }
+      function showCopyMsg(t) {
+        var el = document.getElementById("copy-msg");
+        if (el) el.textContent = t;
+      }
+
+      /* ════════════════════════════════════════════════════════════
+         8. 언어 전환
+         ════════════════════════════════════════════════════════════ */
+      function normalizeLang(v) {
+        if (!v) return null;
+        v = String(v).toLowerCase();
+        if (v.indexOf("zh") === 0) return "zh";
+        if (v.indexOf("ko") === 0) return "ko";
+        if (v.indexOf("en") === 0) return "en";
+        if (v.indexOf("ja") === 0) return "ja";
+        return null;
+      }
+      function detectLang() {
+        var q = null;
+        try { q = new URLSearchParams(location.search).get("lang"); } catch (e) { q = null; }
+        var ql = normalizeLang(q);
+        if (ql) return ql;
+        var nav = normalizeLang(navigator.language || "ko");
+        return nav || "ko";
+      }
+
+      function updateCount() {
+        var input = document.getElementById("input-text");
+        var n = input ? input.value.length : 0;
+        document.getElementById("char-count").textContent = fmt(I18N[LANG]["ed.countFmt"], { n: n });
+      }
+
+      function setLang(lang, opts) {
+        if (!I18N[lang]) lang = "ko";
+        LANG = lang;
+        document.documentElement.lang = lang === "zh" ? "zh-Hant" : lang;
+        var D = I18N[lang];
+        document.title = D.metaTitle;
+        var md = document.querySelector("meta[name=\"description\"]");
+        if (md) md.setAttribute("content", D.metaDesc);
+
+        var nodes = document.querySelectorAll("[data-i18n]");
+        for (var i = 0; i < nodes.length; i++) {
+          var k = nodes[i].getAttribute("data-i18n");
+          if (D[k] !== undefined) nodes[i].innerHTML = D[k];
+        }
+        var phs = document.querySelectorAll("[data-i18n-ph]");
+        for (i = 0; i < phs.length; i++) {
+          var pk = phs[i].getAttribute("data-i18n-ph");
+          if (D[pk] !== undefined) phs[i].setAttribute("placeholder", D[pk]);
+        }
+        var bl = document.getElementById("brand-link");
+        if (bl) bl.setAttribute("aria-label", D.brandAria);
+        document.getElementById("lang-current").textContent = lang === "zh" ? "繁" : lang.toUpperCase();
+
+        var btns = document.querySelectorAll(".lang-btn, .lang-pill");
+        for (i = 0; i < btns.length; i++) {
+          var on = btns[i].getAttribute("data-lang") === lang;
+          btns[i].setAttribute("aria-pressed", on ? "true" : "false");
+          if (on) btns[i].className = btns[i].className.replace(/\s*is-current/, "") + " is-current";
+          else btns[i].className = btns[i].className.replace(/\s*is-current/, "");
+        }
+
+        var base = lang === "ko" ? "../" : "../" + lang + "/";
+        var map = { home: base, check: base + "check/", pdf: base + "#free-pdf" };
+        var lh = document.querySelectorAll("[data-langhref]");
+        for (i = 0; i < lh.length; i++) {
+          var lk = lh[i].getAttribute("data-langhref");
+          lh[i].setAttribute("href", map[lk] || base);
+        }
+        var ch = document.getElementById("cta-home");
+        if (ch) ch.setAttribute("href", base);
+
+        var ls = document.getElementById("lang-switch");
+        if (ls) ls.removeAttribute("open");
+
+        updateCount();
+        if (lastAnalysis) renderResult(lastAnalysis);
+        showCopyMsg("");
+        if (toolMsgEl) toolMsgEl.textContent = "";
+
+        if (opts && opts.push && window.history && history.replaceState) {
+          try { history.replaceState(null, "", location.pathname + "?lang=" + lang); } catch (e) {}
+        }
+        if (opts && opts.event) sendEvent("ai-check-lang-" + lang, "AI check language: " + lang);
+      }
+
+      /* ════════════════════════════════════════════════════════════
+         9. 초기화
+         ════════════════════════════════════════════════════════════ */
+      var inputEl = document.getElementById("input-text");
+      var toolMsgEl = document.getElementById("tool-msg");
+
+      function showMsg(t) { if (toolMsgEl) toolMsgEl.textContent = t || ""; }
+      function hideResult() {
+        var r = document.getElementById("result");
+        if (r) r.hidden = true;
+        lastAnalysis = null;
+      }
+
+      function run(shouldScroll) {
+        if (!inputEl) return;
+        var text = inputEl.value.replace(/\r/g, "").trim();
+        if (text.length < MIN_CHARS) { showMsg(I18N[LANG]["ed.short"]); return; }
+        if (text.length > MAX_CHARS) text = text.slice(0, MAX_CHARS);
+        showMsg("");
+        lastAnalysis = analyze(text, LANG);
+        var res = document.getElementById("result");
+        res.hidden = false;
+        renderResult(lastAnalysis);
+        sendEvent("ai-check-run", "AI 자소서 판별 실행");
+        if (shouldScroll !== false && res.scrollIntoView) {
+          try { res.scrollIntoView({ behavior: "smooth", block: "start" }); } catch (e) { res.scrollIntoView(); }
+        }
+      }
+
+      function setSample(kind) {
+        if (!inputEl) return;
+        inputEl.value = SAMPLES[LANG][kind] || "";
+        updateCount();
+        showMsg(I18N[LANG][kind === "ai" ? "ed.loadedAI" : "ed.loadedHuman"]);
+        run(false);
+      }
+
+      if (inputEl) {
+        inputEl.addEventListener("input", function () {
+          updateCount();
+          showMsg("");
+          if (debTimer) clearTimeout(debTimer);
+          var n = inputEl.value.trim().length;
+          if (n === 0) { hideResult(); return; }
+          if (n >= MIN_CHARS) {
+            debTimer = setTimeout(function () { run(false); }, 500);
+          } else {
+            hideResult();
+            showMsg(I18N[LANG]["ed.short"]);
+          }
+        });
+      }
+
+      var btnRun = document.getElementById("btn-run");
+      if (btnRun) btnRun.addEventListener("click", function () {
+        if (!inputEl.value.trim()) { showMsg(I18N[LANG]["ed.empty"]); inputEl.focus(); return; }
+        run(true);
+      });
+      var btnSampleAI = document.getElementById("btn-sample-ai");
+      if (btnSampleAI) btnSampleAI.addEventListener("click", function () { setSample("ai"); });
+      var btnSampleHuman = document.getElementById("btn-sample-human");
+      if (btnSampleHuman) btnSampleHuman.addEventListener("click", function () { setSample("human"); });
+      var btnClear = document.getElementById("btn-clear");
+      if (btnClear) btnClear.addEventListener("click", function () {
+        inputEl.value = "";
+        updateCount(); hideResult(); showMsg("");
+        inputEl.focus();
+      });
+
+      var btnDownload = document.getElementById("btn-download");
+      if (btnDownload) btnDownload.addEventListener("click", function () {
+        if (!lastAnalysis) return;
+        drawCard(lastAnalysis);
+        downloadCard(lastAnalysis);
+        showCopyMsg(I18N[LANG]["res.saved"]);
+        sendEvent("ai-check-download", "AI 자소서 판별 카드 PNG 저장");
+      });
+      var btnCopy = document.getElementById("btn-copy");
+      if (btnCopy) btnCopy.addEventListener("click", function () {
+        if (!lastAnalysis) return;
+        copyText(resultText(lastAnalysis), function () {
+          showCopyMsg(I18N[LANG]["res.copied"]);
+          sendEvent("ai-check-copy", "AI 자소서 판별 결과 복사");
+        });
+      });
+      var btnX = document.getElementById("btn-x");
+      if (btnX) btnX.addEventListener("click", function () {
+        if (!lastAnalysis) return;
+        var text = encodeURIComponent(resultText(lastAnalysis));
+        var url = encodeURIComponent(I18N[LANG]["share.url"]);
+        window.open("https://twitter.com/intent/tweet?text=" + text + "&url=" + url, "_blank", "noopener");
+        sendEvent("ai-check-x", "AI 자소서 판별 X 공유");
+      });
+      var btnNative = document.getElementById("btn-native");
+      if (btnNative && navigator.share) {
+        btnNative.hidden = false;
+        btnNative.addEventListener("click", function () {
+          if (!lastAnalysis) return;
+          try {
+            navigator.share({
+              title: I18N[LANG]["share.title"],
+              text: resultText(lastAnalysis),
+              url: I18N[LANG]["share.url"]
+            });
+            sendEvent("ai-check-native", "AI 자소서 판별 기기 공유");
+          } catch (e) {}
+        });
+      }
+      var btnRedo = document.getElementById("btn-redo");
+      if (btnRedo) btnRedo.addEventListener("click", function () {
+        var card = document.querySelector(".tool-card");
+        if (card && card.scrollIntoView) {
+          try { card.scrollIntoView({ behavior: "smooth", block: "start" }); } catch (e) { card.scrollIntoView(); }
+        }
+        inputEl.focus();
+        inputEl.select();
+      });
+
+      var langBtns = document.querySelectorAll(".lang-btn, .lang-pill");
+      for (var b = 0; b < langBtns.length; b++) {
+        langBtns[b].addEventListener("click", function () {
+          var lg = this.getAttribute("data-lang");
+          setLang(lg, { push: true, event: true });
+        });
+      }
+      document.addEventListener("click", function (e) {
+        var d = document.getElementById("lang-switch");
+        if (!d || !d.hasAttribute("open")) return;
+        var t = e.target;
+        if (d.contains(t)) return;
+        d.removeAttribute("open");
+      });
+
+      /* 시작 */
+      setLang(detectLang(), { push: false, event: false });
+      updateCount();
+    })();
+  </script>
+</body>
+</html>
