@@ -174,6 +174,18 @@
     .diag-link small { font-size: 12px; font-weight: 600; color: var(--muted); }
     .diag-link:hover { background: #F5C98A; }
     .diag-link:hover small { color: var(--navy); }
+    /* ── 무료 웹 도구 직통 CTA ── */
+    .tools-cta { display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.3fr); gap: 14px 26px; align-items: center; padding: 22px 26px; margin: 0 0 44px; border-radius: 20px; background: var(--navy); color: #fff; }
+    .tools-cta .tools-kicker { margin: 0 0 6px; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; color: #F5C98A; }
+    .tools-cta h2 { margin: 0; font-size: 19px; font-weight: 800; letter-spacing: -0.02em; color: #fff; line-height: 1.4; }
+    .tools-cta .tools-desc { margin: 6px 0 0; font-size: 13.5px; line-height: 1.65; color: #D6DCE6; }
+    .tools-links { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; min-width: 0; }
+    .tool-link { display: flex; flex-direction: column; gap: 3px; min-width: 0; padding: 14px 16px; border-radius: 14px; background: #fff; color: var(--navy); text-decoration: none; transition: background 0.15s, color 0.15s; }
+    .tool-link .tool-tag { font-size: 11px; font-weight: 800; letter-spacing: 0.06em; color: var(--gold); }
+    .tool-link strong { font-size: 15px; font-weight: 800; line-height: 1.4; }
+    .tool-link small { font-size: 12px; font-weight: 600; color: var(--muted); line-height: 1.5; }
+    .tool-link:hover { background: #F5C98A; }
+    .tool-link:hover .tool-tag, .tool-link:hover small { color: var(--navy); }
 
     /* ── videos ── */
     .video-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
@@ -233,6 +245,7 @@
       .press-grid, .video-grid, .pdf-grid { grid-template-columns: 1fr; }
       .pdf-panel { padding: 26px 20px; border-radius: 20px; }
       .diag-cta { grid-template-columns: 1fr; padding: 20px; }
+      .tools-cta { grid-template-columns: 1fr; padding: 20px; margin-bottom: 34px; }
       .sec { padding: 44px 0; }
       .intl { padding: 16px; }
     }
@@ -262,6 +275,8 @@
       .shorts-line .sub-link { margin-left: 0; }
       .cta .btn-navy { flex: 1 1 100%; }
       .cta .btn-outline { flex: 1 1 calc(50% - 5px); }
+      .tools-links { grid-template-columns: 1fr; }
+      .tools-cta h2 { font-size: 17.5px; }
     }
   </style>
   <script type="application/ld+json">
@@ -408,6 +423,27 @@
           <a class="btn btn-outline" href="#free-pdf">Free PDF Checklists</a>
           <a class="btn btn-outline" href="../">Korean Home</a>
         </div>
+      </div>
+    </section>
+
+    <!-- 무료 웹 도구 직통 CTA: /ai-check/ · /quiz/ -->
+    <section class="tools-cta" id="tools" aria-labelledby="tools-title">
+      <div class="tools-copy">
+        <p class="tools-kicker">FREE WEB TOOLS · NEW</p>
+        <h2 id="tools-title">Two free tools, no sign-up required</h2>
+        <p class="tools-desc">A 30-second AI résumé detector and a 1-minute career &amp; retirement quiz — one click to start.</p>
+      </div>
+      <div class="tools-links">
+        <a class="tool-link" href="../ai-check/?lang=en">
+          <span class="tool-tag">30 SEC · FREE</span>
+          <strong>30-Second AI Résumé Detector&nbsp;→</strong>
+          <small>AI-trace &amp; verification-gap score, instantly in your browser</small>
+        </a>
+        <a class="tool-link" href="../quiz/">
+          <span class="tool-tag">1 MIN · FREE</span>
+          <strong>1-Min Career &amp; Retirement Quiz&nbsp;→</strong>
+          <small>10 questions · 0–100 score · 4 types · Korean only</small>
+        </a>
       </div>
     </section>
 

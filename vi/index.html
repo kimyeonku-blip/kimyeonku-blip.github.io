@@ -180,6 +180,18 @@
     .diag-link small { font-size: 12px; font-weight: 600; color: var(--muted); }
     .diag-link:hover { background: #F5C98A; }
     .diag-link:hover small { color: var(--navy); }
+    /* ── 무료 웹 도구 직통 CTA ── */
+    .tools-cta { display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.3fr); gap: 14px 26px; align-items: center; padding: 22px 26px; margin: 0 0 44px; border-radius: 20px; background: var(--navy); color: #fff; }
+    .tools-cta .tools-kicker { margin: 0 0 6px; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; color: #F5C98A; }
+    .tools-cta h2 { margin: 0; font-size: 19px; font-weight: 800; letter-spacing: -0.02em; color: #fff; line-height: 1.4; }
+    .tools-cta .tools-desc { margin: 6px 0 0; font-size: 13.5px; line-height: 1.65; color: #D6DCE6; }
+    .tools-links { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; min-width: 0; }
+    .tool-link { display: flex; flex-direction: column; gap: 3px; min-width: 0; padding: 14px 16px; border-radius: 14px; background: #fff; color: var(--navy); text-decoration: none; transition: background 0.15s, color 0.15s; }
+    .tool-link .tool-tag { font-size: 11px; font-weight: 800; letter-spacing: 0.06em; color: var(--gold); }
+    .tool-link strong { font-size: 15px; font-weight: 800; line-height: 1.4; }
+    .tool-link small { font-size: 12px; font-weight: 600; color: var(--muted); line-height: 1.5; }
+    .tool-link:hover { background: #F5C98A; }
+    .tool-link:hover .tool-tag, .tool-link:hover small { color: var(--navy); }
 
     /* ── videos ── */
     .video-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
@@ -239,6 +251,7 @@
       .press-grid, .video-grid, .pdf-grid { grid-template-columns: 1fr; }
       .pdf-panel { padding: 26px 20px; border-radius: 20px; }
       .diag-cta { grid-template-columns: 1fr; padding: 20px; }
+      .tools-cta { grid-template-columns: 1fr; padding: 20px; margin-bottom: 34px; }
       .sec { padding: 44px 0; }
       .intl { padding: 16px; }
     }
@@ -268,6 +281,8 @@
       .shorts-line .sub-link { margin-left: 0; }
       .cta .btn-navy { flex: 1 1 100%; }
       .cta .btn-outline { flex: 1 1 calc(50% - 5px); }
+      .tools-links { grid-template-columns: 1fr; }
+      .tools-cta h2 { font-size: 17.5px; }
     }
   </style>
   <script type="application/ld+json">
@@ -453,6 +468,27 @@
           <a class="btn btn-outline" href="#free-pdf">Danh sách kiểm tra PDF miễn phí</a>
           <a class="btn btn-outline" href="../">Trang tiếng Hàn</a>
         </div>
+      </div>
+    </section>
+
+    <!-- 무료 웹 도구 직통 CTA: /ai-check/ · /quiz/ -->
+    <section class="tools-cta" id="tools" aria-labelledby="tools-title">
+      <div class="tools-copy">
+        <p class="tools-kicker">CÔNG CỤ WEB MIỄN PHÍ · NEW</p>
+        <h2 id="tools-title">Hai công cụ miễn phí dùng ngay, không cần đăng ký</h2>
+        <p class="tools-desc">Kiểm tra CV bằng AI trong 30 giây và trắc nghiệm 1 phút về sự nghiệp &amp; nghỉ hưu — một cú nhấp để bắt đầu.</p>
+      </div>
+      <div class="tools-links">
+        <a class="tool-link" href="../ai-check/?lang=en">
+          <span class="tool-tag">30 GIÂY · MIỄN PHÍ</span>
+          <strong>Kiểm tra CV bằng AI trong 30 giây&nbsp;→</strong>
+          <small>Bản tiếng Anh (cũng có tiếng Hàn · Nhật · Trung phồn thể)</small>
+        </a>
+        <a class="tool-link" href="../quiz/">
+          <span class="tool-tag">1 PHÚT · MIỄN PHÍ</span>
+          <strong>Trắc nghiệm 1 phút: sự nghiệp &amp; nghỉ hưu&nbsp;→</strong>
+          <small>10 câu hỏi · 0–100 điểm · 4 kiểu (chỉ tiếng Hàn)</small>
+        </a>
       </div>
     </section>
 

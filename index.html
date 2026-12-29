@@ -191,6 +191,18 @@
     .diag-link small { font-size: 12px; font-weight: 600; color: var(--muted); }
     .diag-link:hover { background: #F5C98A; }
     .diag-link:hover small { color: var(--navy); }
+    /* ── 무료 웹 도구 직통 CTA ── */
+    .tools-cta { display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.3fr); gap: 14px 26px; align-items: center; padding: 22px 26px; margin: 0 0 44px; border-radius: 20px; background: var(--navy); color: #fff; }
+    .tools-cta .tools-kicker { margin: 0 0 6px; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; color: #F5C98A; }
+    .tools-cta h2 { margin: 0; font-size: 19px; font-weight: 800; letter-spacing: -0.02em; color: #fff; line-height: 1.4; }
+    .tools-cta .tools-desc { margin: 6px 0 0; font-size: 13.5px; line-height: 1.65; color: #D6DCE6; }
+    .tools-links { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; min-width: 0; }
+    .tool-link { display: flex; flex-direction: column; gap: 3px; min-width: 0; padding: 14px 16px; border-radius: 14px; background: #fff; color: var(--navy); text-decoration: none; transition: background 0.15s, color 0.15s; }
+    .tool-link .tool-tag { font-size: 11px; font-weight: 800; letter-spacing: 0.06em; color: var(--gold); }
+    .tool-link strong { font-size: 15px; font-weight: 800; line-height: 1.4; }
+    .tool-link small { font-size: 12px; font-weight: 600; color: var(--muted); line-height: 1.5; }
+    .tool-link:hover { background: #F5C98A; }
+    .tool-link:hover .tool-tag, .tool-link:hover small { color: var(--navy); }
 
     /* ── 칼럼 ── */
     .posts-card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 6px 28px 10px; box-shadow: 0 1px 2px rgba(24, 24, 27, 0.03); }
@@ -253,6 +265,7 @@
       .press-grid, .video-grid, .pdf-grid { grid-template-columns: 1fr; }
       .pdf-panel { padding: 26px 20px; border-radius: 20px; }
       .diag-cta { grid-template-columns: 1fr; padding: 20px; }
+      .tools-cta { grid-template-columns: 1fr; padding: 20px; margin-bottom: 34px; }
       .sec { padding: 44px 0; }
     }
     @media (max-width: 620px) {
@@ -285,6 +298,8 @@
       .hero .bio br { display: none; }
       .cta .btn-navy { flex: 1 1 100%; }
       .cta .btn-outline { flex: 1 1 calc(50% - 5px); }
+      .tools-links { grid-template-columns: 1fr; }
+      .tools-cta h2 { font-size: 17.5px; }
     }
   </style>
   <script type="application/ld+json">
@@ -394,6 +409,27 @@
           <a class="btn btn-outline" href="https://www.youtube.com/@kimyeonku" target="_blank" rel="noopener">유튜브 채널</a>
           <a class="btn btn-outline" href="https://blog.naver.com/rick0907" target="_blank" rel="noopener">네이버 블로그</a>
         </div>
+      </div>
+    </section>
+
+    <!-- 무료 웹 도구 직통 CTA: /ai-check/ · /quiz/ -->
+    <section class="tools-cta" id="tools" aria-labelledby="tools-title">
+      <div class="tools-copy">
+        <p class="tools-kicker">무료 웹 도구 · NEW</p>
+        <h2 id="tools-title">가입 없이 30초~1분, 무료 진단 도구 2종</h2>
+        <p class="tools-desc">30초 AI 자소서 판별기와 1분 커리어·은퇴 유형 테스트 — 버튼만 누르면 바로 시작합니다.</p>
+      </div>
+      <div class="tools-links">
+        <a class="tool-link" href="./ai-check/">
+          <span class="tool-tag">30초 · 무료</span>
+          <strong>30초 AI 자소서 판별기&nbsp;→</strong>
+          <small>AI 흔적·검증 부족 점수 즉시 확인 · 가입 없음</small>
+        </a>
+        <a class="tool-link" href="./quiz/">
+          <span class="tool-tag">1분 · 무료</span>
+          <strong>1분 커리어·은퇴 유형 테스트&nbsp;→</strong>
+          <small>10문항 · 0~100점 · 4유형 · 결과 카드 PNG</small>
+        </a>
       </div>
     </section>
 
