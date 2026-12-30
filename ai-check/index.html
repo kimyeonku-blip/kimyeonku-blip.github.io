@@ -8,6 +8,9 @@
   <meta name="keywords" content="AI 자소서 판별기, AI 자소서, 자소서 검사, AI 흔적, 검증 부족, 자소서 첨삭, 30초 자가진단, 김연구, 김연구 작가, AI-Era Hiring, The Verification Playbook" />
   <meta name="theme-color" content="#FAF9F6" />
   <link rel="canonical" href="https://kimyeonku-blip.github.io/ai-check/" />
+  <link rel="icon" href="../favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
   <meta property="og:title" content="30초 AI 자소서 판별기 — AI 흔적·검증 부족 점수 | 김연구 작가" />
   <meta property="og:description" content="한 문단만 붙여넣으면 0~100점 점수, 문제 패턴 하이라이트, 실전 수정 팁 3줄, 1080×1080 공유 카드까지. 무료 · 서버 전송 0." />
   <meta property="og:type" content="website" />
@@ -23,7 +26,7 @@
   <meta name="twitter:image" content="https://kimyeonku-blip.github.io/assets/og-card-1200x630.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&family=Noto+Sans+JP:wght@400;500;700;800&family=Noto+Sans+TC:wght@400;500;700;800&family=Noto+Sans:wght@400;500;700;800&display=swap" rel="stylesheet" />
+  <!-- P7: Google Fonts는 현재 언어 1패밀리만 JS가 동적으로 로드합니다(setLang → loadFont). 4패밀리 동시 로드(≈353KB gzip) 제거 -->
   <style>
     :root {
       --bg: #FAF9F6;
@@ -226,6 +229,13 @@
     .cta-card.cta-gold span { color: #FBE7C6; }
     .cta-card.cta-gold em { color: #fff; }
 
+    /* ── KIT_CTA_SLOT (「AI 시대 채용 검증 키트」 — KIT_URL 입력 전 hidden) ── */
+    .kit-cta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 22px; background: #FFF8EE; border-color: #F0DFC4; }
+    .kit-cta .kit-copy { flex: 1 1 320px; min-width: 0; }
+    .kit-cta .kicker { margin-bottom: 4px; }
+    .kit-cta .btn { flex: 0 0 auto; }
+    @media (max-width: 760px) { .kit-cta .btn { width: 100%; } }
+
     /* ── 계산 방식 ── */
     .how { margin-top: 30px; padding: 28px 0 6px; border-top: 1px solid var(--line); scroll-margin-top: 74px; }
     .how h2 { margin: 0; font-size: clamp(23px, 3vw, 30px); font-weight: 800; color: var(--navy); letter-spacing: -0.035em; line-height: 1.25; }
@@ -420,7 +430,7 @@
       <div class="block cta-block">
         <h3 class="block-title" data-i18n="res.ctaTitle">다음 단계</h3>
         <div class="cta-grid">
-          <a class="cta-card" id="cta-check" href="../en/check/">
+          <a class="cta-card" id="cta-check" href="../check/" data-langhref="check">
             <strong data-i18n="cta.checkT">1분 AI 자소서 탈락 위험도 자가진단</strong>
             <span data-i18n="cta.checkS">10문항 · 1분 · 무료</span>
             <em aria-hidden="true">→</em>
@@ -436,6 +446,19 @@
             <em aria-hidden="true">→</em>
           </a>
         </div>
+      </div>
+
+      <!-- KIT_CTA_SLOT ─ 「AI 시대 채용 검증 키트」 (ko → 리틀리 39,000원 · en/ja/zh → Gumroad $29)
+           실URL 확보 전까지 hidden 유지(깨진 링크 0건). 스크립트의 KIT_URL 값만 채우면 setLang이 href 연결·노출합니다. -->
+      <div class="block kit-cta" id="kit-cta" hidden>
+        <div class="kit-copy">
+          <p class="kicker" data-i18n="kit.kicker">채용 담당자 · HR 실무 키트</p>
+          <h3 class="block-title" data-i18n="kit.title">AI 시대 채용 검증 키트</h3>
+          <p class="block-note" data-i18n="kit.desc">30항목 스코어카드 · 검증 면접 질문 60선 · 루브릭 5종 · 서면 템플릿 8종 · 1페이지 SOP</p>
+        </div>
+        <a class="btn btn-gold" id="kit-cta-link" href="#" target="_blank" rel="noopener">
+          <span data-i18n="kit.btn">키트 보기</span> <span id="kit-cta-price" data-i18n="kit.price">39,000원</span>
+        </a>
       </div>
     </section>
 
@@ -551,6 +574,11 @@
           "cta.subS": "Hiring & Life After 50 · 구독자 웰컴 메일로 12쪽 요약 PDF 발송",
           "cta.homeT": "김연구 작가 공식 홈",
           "cta.homeS": "도서 · 칼럼 · 무료 체크리스트",
+          "kit.kicker": "채용 담당자 · HR 실무 키트",
+          "kit.title": "AI 시대 채용 검증 키트",
+          "kit.desc": "30항목 스코어카드 · 검증 면접 질문 60선 · 루브릭 5종 · 서면 템플릿 8종 · 1페이지 SOP",
+          "kit.btn": "키트 보기",
+          "kit.price": "39,000원",
           "dim.status.ok": "양호",
           "dim.status.warn": "주의",
           "dim.status.risk": "위험",
@@ -700,6 +728,11 @@
           "cta.subS": "Hiring & Life After 50 · 12-page summary PDF in the subscriber welcome email",
           "cta.homeT": "Yeonku Kim — official site",
           "cta.homeS": "Books · columns · free checklists",
+          "kit.kicker": "HR & HIRING TEAM WORK KIT",
+          "kit.title": "AI-Era Hiring Verification Kit",
+          "kit.desc": "30-item scorecard · 60 verification interview questions · 5 rubrics · 8 HR templates · 1-page SOP",
+          "kit.btn": "View the kit",
+          "kit.price": "$29",
           "dim.status.ok": "Good",
           "dim.status.warn": "Watch",
           "dim.status.risk": "High",
@@ -849,6 +882,11 @@
           "cta.subS": "Hiring & Life After 50・登録者のウェルカムメールに12ページ要約PDFを添付",
           "cta.homeT": "キム・ヨンク 公式サイト",
           "cta.homeS": "書籍・コラム・無料チェックリスト",
+          "kit.kicker": "採用担当者・HR 実務キット",
+          "kit.title": "AI時代 採用検証キット",
+          "kit.desc": "30項目スコアカード・検証面接質問60選・ルーブリック5種・書面テンプレート8種・1ページSOP",
+          "kit.btn": "キットを見る",
+          "kit.price": "$29",
           "dim.status.ok": "良好",
           "dim.status.warn": "注意",
           "dim.status.risk": "高い",
@@ -998,6 +1036,11 @@
           "cta.subS": "Hiring & Life After 50・訂閱者歡迎信附上 12 頁摘要 PDF",
           "cta.homeT": "Yeonku Kim 官方網站",
           "cta.homeS": "書籍・專欄・免費檢查表",
+          "kit.kicker": "招募主管・HR 實務套件",
+          "kit.title": "AI 時代 招募驗證套件",
+          "kit.desc": "30 項評分卡・驗證面試題目 60 題・評分規準 5 種・書面範本 8 種・1 頁 SOP",
+          "kit.btn": "查看套件",
+          "kit.price": "$29",
           "dim.status.ok": "良好",
           "dim.status.warn": "注意",
           "dim.status.risk": "偏高",
@@ -1732,10 +1775,37 @@
         document.getElementById("char-count").textContent = fmt(I18N[LANG]["ed.countFmt"], { n: n });
       }
 
+      /* P7: 현재 언어 1패밀리만 Google Fonts로 로드 (4패밀리 동시 로드 제거) */
+      var GF_STYLE = "https://fonts.googleapis.com/css2?family=";
+      var GF_FAMILY = {
+        ko: "Noto+Sans+KR:wght@400;500;700;800",
+        en: "Noto+Sans:wght@400;500;700;800",
+        ja: "Noto+Sans+JP:wght@400;500;700;800",
+        zh: "Noto+Sans+TC:wght@400;500;700;800"
+      };
+      var gfLoadedLang = null;
+      function loadFont(lang) {
+        if (gfLoadedLang === lang || !GF_FAMILY[lang]) return;
+        gfLoadedLang = lang;
+        var link = document.getElementById("gf-fonts");
+        if (!link) {
+          link = document.createElement("link");
+          link.id = "gf-fonts";
+          link.rel = "stylesheet";
+          document.head.appendChild(link);
+        }
+        link.href = GF_STYLE + GF_FAMILY[lang] + "&display=swap";
+      }
+
+      /* KIT_CTA_SLOT: 실URL 확보 후 아래 값만 채우면 노출됩니다.
+         ko → 리틀리(39,000원) / en·ja·zh → Gumroad($29, 영문판). 빈 문자열이면 숨김(깨진 링크 0건). */
+      var KIT_URL = { ko: "", en: "", ja: "", zh: "" };
+
       function setLang(lang, opts) {
         if (!I18N[lang]) lang = "ko";
         LANG = lang;
         document.documentElement.lang = lang === "zh" ? "zh-Hant" : lang;
+        loadFont(lang);
         var D = I18N[lang];
         document.title = D.metaTitle;
         var md = document.querySelector("meta[name=\"description\"]");
@@ -1772,6 +1842,16 @@
         }
         var ch = document.getElementById("cta-home");
         if (ch) ch.setAttribute("href", base);
+
+        var kit = document.getElementById("kit-cta");
+        if (kit) {
+          var kitUrl = KIT_URL[lang] || "";
+          var kitLink = document.getElementById("kit-cta-link");
+          if (kitLink) {
+            if (kitUrl) { kitLink.setAttribute("href", kitUrl); kit.hidden = false; }
+            else { kitLink.setAttribute("href", "#"); kit.hidden = true; }
+          }
+        }
 
         var ls = document.getElementById("lang-switch");
         if (ls) ls.removeAttribute("open");
