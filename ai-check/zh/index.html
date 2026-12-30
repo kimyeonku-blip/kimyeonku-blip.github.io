@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="refresh" content="0; url=../?lang=zh" />
+  <title>30 秒 AI 自傳判別器 — 檢測 AI 痕跡與驗證不足 | Yeonku Kim</title>
+  <meta name="description" content="貼上自傳、履歷或面試回答的一段文字，30 秒內得到 0–100 分的「AI 痕跡・驗證不足分數」、問題句型標示、3 條馬上可改的建議與 1080×1080 分享卡。不用註冊、零上傳、100% 在瀏覽器內計算。" />
+  <meta name="theme-color" content="#1E293B" />
+  <link rel="canonical" href="https://kimyeonku-blip.github.io/ai-check/zh/" />
+  <link rel="icon" href="../../favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+  <link rel="apple-touch-icon" href="../../apple-touch-icon.png" />
+  <link rel="alternate" hreflang="ko" href="https://kimyeonku-blip.github.io/ai-check/" />
+  <link rel="alternate" hreflang="en" href="https://kimyeonku-blip.github.io/ai-check/en/" />
+  <link rel="alternate" hreflang="ja" href="https://kimyeonku-blip.github.io/ai-check/ja/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://kimyeonku-blip.github.io/ai-check/zh/" />
+  <link rel="alternate" hreflang="x-default" href="https://kimyeonku-blip.github.io/ai-check/" />
+  <meta property="og:title" content="30 秒 AI 自傳判別器 — 檢測 AI 痕跡與驗證不足 | Yeonku Kim" />
+  <meta property="og:description" content="貼上自傳、履歷或面試回答的一段文字，30 秒內得到 0–100 分的「AI 痕跡・驗證不足分數」、問題句型標示、3 條馬上可改的建議與 1080×1080 分享卡。不用註冊、零上傳、100% 在瀏覽器內計算。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="zh_TW" />
+  <meta property="og:locale:alternate" content="ko_KR" />
+  <meta property="og:locale:alternate" content="en_US" />
+  <meta property="og:locale:alternate" content="ja_JP" />
+  <meta property="og:site_name" content="Yeonku Kim · 沒什麼大不了系列" />
+  <meta property="og:url" content="https://kimyeonku-blip.github.io/ai-check/zh/" />
+  <meta property="og:image" content="https://kimyeonku-blip.github.io/ai-check/og-zh.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="30 秒 AI 自傳判別器 — AI 痕跡・驗證不足分數 0–100。免費・30 秒・不上傳。" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@yeonku_kim" />
+  <meta name="twitter:creator" content="@yeonku_kim" />
+  <meta name="twitter:title" content="30 秒 AI 自傳判別器 — 檢測 AI 痕跡與驗證不足" />
+  <meta name="twitter:description" content="貼上一段文字，30 秒內得到 0–100 分的「AI 痕跡・驗證不足分數」、句型標示與 3 條建議。不用註冊、零上傳。" />
+  <meta name="twitter:image" content="https://kimyeonku-blip.github.io/ai-check/og-zh.png" />
+  <meta name="twitter:image:alt" content="30 秒 AI 自傳判別器 — AI 痕跡・驗證不足分數 0–100。" />
+  <style>
+    :root { --bg: #FAF9F6; --card: #FFFFFF; --ink: #18181B; --navy: #1E293B; --gold: #B45309; --muted: #57534E; --line: #E7E4DC; --soft: #F1EEE6; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px; background: var(--bg); color: var(--ink); font-family: "Noto Sans TC", "Noto Sans", -apple-system, BlinkMacSystemFont, "PingFang TC", "Microsoft JhengHei", sans-serif; font-size: 16px; line-height: 1.8; }
+    .card { width: 100%; max-width: 640px; background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 32px 32px 26px; box-shadow: 0 22px 44px -32px rgba(15, 23, 42, 0.45); }
+    .brand { display: flex; align-items: center; gap: 10px; margin: 0 0 14px; font-size: 14px; font-weight: 800; letter-spacing: 0.04em; color: var(--navy); }
+    .brand i { display: inline-block; width: 3px; height: 15px; border-radius: 2px; background: var(--gold); }
+    .eyebrow { margin: 0 0 8px; font-size: 13px; font-weight: 700; letter-spacing: 0.04em; color: var(--gold); }
+    h1 { margin: 0; font-size: clamp(25px, 4.6vw, 34px); line-height: 1.25; font-weight: 800; letter-spacing: -0.01em; color: var(--navy); }
+    .desc { margin: 14px 0 0; color: var(--muted); font-size: 15px; line-height: 1.85; }
+    .actions { margin: 22px 0 0; display: flex; flex-wrap: wrap; gap: 10px; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; padding: 13px 24px; border-radius: 999px; background: var(--navy); color: #fff; font-size: 15.5px; font-weight: 700; text-decoration: none; }
+    .btn:hover { background: #0F172A; }
+    .langs { margin: 20px 0 0; padding-top: 16px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); }
+    .langs a { padding: 4px 12px; border-radius: 999px; border: 1px solid var(--line); color: var(--navy); font-weight: 700; text-decoration: none; }
+    .langs a.is-current { background: var(--navy); border-color: var(--navy); color: #fff; }
+    .note { margin: 14px 0 0; font-size: 12.5px; color: var(--muted); }
+    .note a { color: var(--navy); font-weight: 700; }
+    @media (max-width: 480px) { .card { padding: 24px 18px 20px; } .btn { width: 100%; } }
+  </style>
+  <script>location.replace("../?lang=zh" + (location.search ? "&" + location.search.slice(1) : "") + (location.hash || ""));</script>
+</head>
+<body>
+  <main class="card">
+    <p class="brand"><i></i>Yeonku Kim · 沒什麼大不了系列</p>
+    <p class="eyebrow">免費・30 秒・不上傳</p>
+    <h1>30 秒 AI 自傳判別器</h1>
+    <p class="desc">貼上自傳、履歷或面試回答的一段文字，30 秒內得到 0–100 分的「AI 痕跡・驗證不足分數」、問題句型標示、3 條馬上可改的建議與 1080×1080 分享卡。不用註冊、零上傳、100% 在瀏覽器內計算。</p>
+    <p class="actions"><a class="btn" href="../?lang=zh">開啟 30 秒 AI 自傳判別器 →</a></p>
+    <p class="langs">語言：
+      <a href="../?lang=ko" lang="ko" hreflang="ko">한국어</a>
+      <a href="../?lang=en" lang="en" hreflang="en">English</a>
+      <a href="../?lang=ja" lang="ja" hreflang="ja">日本語</a>
+      <a class="is-current" href="../?lang=zh" lang="zh-Hant" hreflang="zh-Hant" aria-current="page">繁體中文</a>
+    </p>
+    <noscript><p class="note">如果沒有自動跳轉，請<a href="../?lang=zh">開啟 30 秒 AI 自傳判別器 →</a></p></noscript>
+    <p class="note">正在開啟工具…</p>
+  </main>
+</body>
+</html>
