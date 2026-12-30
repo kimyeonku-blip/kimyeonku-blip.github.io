@@ -3,11 +3,14 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Yeonku Kim | Autor von Job! Das ist doch einfach &amp; Rente! Das ist doch einfach</title>
-  <meta name="description" content="Offizielle deutsche Website von Yeonku Kim — Autor von Job! Das ist doch einfach und Rente! Das ist doch einfach, Lehrbeauftragter und seit über 20 Jahren in Personal und Recruiting tätig. Kostenlose einseitige PDF-Checklisten (englisch) sowie ausgewählte Videos mit englischen, japanischen und chinesischen Untertiteln." />
+  <title>Yeonku Kim | Autor von Job! &amp; Rente! Das ist doch einfach</title>
+  <meta name="description" content="Offizielle Seite von Yeonku Kim, Autor von Job! und Rente! Das ist doch einfach. Kostenlose englische PDF-Checklisten, Videos und Ratgeber zu Job und Rente." />
   <meta name="keywords" content="Yeonku Kim, 김연구, Job Korea, Rente mit 50, KI Lebenslauf, erstes Jahr nach der Rente, Personal Recruiting, kostenlose Checkliste, Job Das ist doch einfach, Rente Das ist doch einfach" />
   <meta name="theme-color" content="#FAF9F6" />
   <link rel="canonical" href="https://kimyeonku-blip.github.io/de/" />
+  <link rel="icon" href="../favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
   <link rel="alternate" hreflang="ko" href="https://kimyeonku-blip.github.io/" />
   <link rel="alternate" hreflang="en" href="https://kimyeonku-blip.github.io/en/" />
   <link rel="alternate" hreflang="ja" href="https://kimyeonku-blip.github.io/ja/" />
@@ -17,8 +20,8 @@
   <link rel="alternate" hreflang="fr" href="https://kimyeonku-blip.github.io/fr/" />
   <link rel="alternate" hreflang="de" href="https://kimyeonku-blip.github.io/de/" />
   <link rel="alternate" hreflang="x-default" href="https://kimyeonku-blip.github.io/en/" />
-  <meta property="og:title" content="Yeonku Kim | Autor von Job! Das ist doch einfach &amp; Rente! Das ist doch einfach" />
-  <meta property="og:description" content="Seit über 20 Jahren in Personal und Recruiting tätig, Lehrbeauftragter und Autor. Kostenlose einseitige PDF-Checklisten (englisch) und ausgewählte Videos mit englischen, japanischen und chinesischen Untertiteln." />
+  <meta property="og:title" content="Yeonku Kim | Autor von Job! &amp; Rente! Das ist doch einfach" />
+  <meta property="og:description" content="Offizielle Seite von Yeonku Kim, Autor von Job! und Rente! Das ist doch einfach. Kostenlose englische PDF-Checklisten, Videos und Ratgeber zu Job und Rente." />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="de_DE" />
   <meta property="og:locale:alternate" content="ko_KR" />
@@ -36,8 +39,10 @@
   <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:alt" content="Yeonku Kim · Das-ist-doch-einfach-Reihe — Job! Das ist doch einfach, Rente! Das ist doch einfach" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Yeonku Kim | Autor von Job! Das ist doch einfach &amp; Rente! Das ist doch einfach" />
-  <meta name="twitter:description" content="Seit über 20 Jahren in Personal und Recruiting tätig, Lehrbeauftragter und Autor. Kostenlose PDF-Checklisten und ausgewählte Videos." />
+  <meta name="twitter:site" content="@yeonku_kim" />
+  <meta name="twitter:creator" content="@yeonku_kim" />
+  <meta name="twitter:title" content="Yeonku Kim | Autor von Job! &amp; Rente! Das ist doch einfach" />
+  <meta name="twitter:description" content="Offizielle Seite von Yeonku Kim, Autor von Job! und Rente! Das ist doch einfach. Kostenlose englische PDF-Checklisten, Videos und Ratgeber zu Job und Rente." />
   <meta name="twitter:image" content="https://kimyeonku-blip.github.io/assets/og-card-1200x630.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -116,6 +121,7 @@
     .hero { display: grid; grid-template-columns: 216px 1fr; gap: 48px; align-items: center; padding: 68px 0 60px; }
     .hero-photo { width: 216px; height: 216px; border-radius: 50%; overflow: hidden; border: 5px solid #fff; box-shadow: 0 0 0 1px var(--line), 0 22px 44px -22px rgba(24, 24, 27, 0.45); background: #D6D3CE; }
     .hero-photo img { width: 100%; height: 100%; object-fit: cover; }
+    .hero-photo picture { display: block; width: 100%; height: 100%; }
     .eyebrow { display: flex; align-items: center; gap: 10px; margin: 0 0 14px; color: var(--gold); font-size: 13.5px; font-weight: 700; letter-spacing: 0.03em; text-transform: uppercase; }
     .eyebrow::before { content: ""; width: 3px; height: 15px; background: var(--gold); border-radius: 2px; }
     .hero h1 { margin: 0; font-family: var(--serif); font-size: clamp(42px, 6vw, 62px); line-height: 1.05; font-weight: 900; letter-spacing: -0.02em; color: var(--navy); }
@@ -129,6 +135,8 @@
     .btn-navy:hover { background: #0F172A; border-color: #0F172A; }
     .btn-outline { background: #fff; color: var(--navy); border-color: var(--navy); }
     .btn-outline:hover { background: var(--navy); color: #fff; }
+    .btn-gold { background: var(--gold); color: #fff; border-color: var(--gold); }
+    .btn-gold:hover { background: #8A3F07; border-color: #8A3F07; }
 
     /* ── section basics ── */
     section[id] { scroll-margin-top: 74px; }
@@ -197,6 +205,19 @@
     .video-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
     .video-embed { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 14px; background: #0F172A; border: 1px solid var(--line); }
     .video-embed iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+    .video-facade .video-play { position: absolute; top: 0; left: 0; width: 100%; height: 100%; padding: 0; border: 0; background: #0F172A; cursor: pointer; display: block; overflow: hidden; }
+    .video-facade .video-play img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.86; transition: opacity 0.15s; }
+    .video-facade .video-play:hover img, .video-facade .video-play:focus-visible img { opacity: 1; }
+    .video-facade .play-icon { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 70px; height: 48px; border-radius: 14px; background: rgba(15, 23, 42, 0.86); color: #fff; font-size: 19px; line-height: 1; display: flex; align-items: center; justify-content: center; transition: background 0.15s; }
+    .video-facade .video-play:hover .play-icon, .video-facade .video-play:focus-visible .play-icon { background: var(--gold); }
+    /* ── Substack 12-page summary CTA ── */
+    .substack-box { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 22px; margin-top: 18px; padding: 20px 24px; border-radius: 16px; background: #FFF8EE; border: 1px solid #F0DFC4; }
+    .substack-box .substack-kicker { margin: 0 0 4px; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; color: var(--gold); }
+    .substack-box h3 { margin: 0; font-size: 18px; font-weight: 800; letter-spacing: -0.02em; color: var(--navy); line-height: 1.4; }
+    .substack-box p { margin: 4px 0 0; font-size: 13.5px; color: var(--muted); line-height: 1.65; }
+    .substack-box .substack-copy { flex: 1 1 320px; min-width: 0; }
+    .substack-box .btn { flex: 0 0 auto; }
+    @media (max-width: 620px) { .substack-box { padding: 18px 18px; } .substack-box .btn { width: 100%; } }
     .video-cap { margin: 12px 0 0; font-size: 14.5px; font-weight: 600; color: var(--ink); line-height: 1.55; }
     .video-cap a { color: var(--navy); text-decoration: none; border-bottom: 1px solid var(--soft-line); }
     .video-cap a:hover { color: var(--gold); border-color: var(--gold); }
@@ -246,8 +267,8 @@
       .book-grid { grid-template-columns: 1fr; }
     }
     @media (max-width: 760px) {
-      .hero { grid-template-columns: 1fr; gap: 26px; padding: 44px 0 40px; justify-items: start; }
-      .hero-photo { width: 148px; height: 148px; }
+      .hero { grid-template-columns: 1fr; gap: 18px; padding: 24px 0 24px; justify-items: start; }
+      .hero-photo { width: 116px; height: 116px; }
       .press-grid, .video-grid, .pdf-grid { grid-template-columns: 1fr; }
       .pdf-panel { padding: 26px 20px; border-radius: 20px; }
       .diag-cta { grid-template-columns: 1fr; padding: 20px; }
@@ -293,8 +314,8 @@
       "@type": "WebPage",
       "@id": "https://kimyeonku-blip.github.io/de/#webpage",
       "url": "https://kimyeonku-blip.github.io/de/",
-      "name": "Yeonku Kim | Autor von Job! Das ist doch einfach & Rente! Das ist doch einfach",
-      "description": "Offizielle deutsche Website von Yeonku Kim — Autor, Lehrbeauftragter, seit über 20 Jahren in Personal und Recruiting tätig. Kostenlose einseitige PDF-Checklisten (englisch) und ausgewählte Videos mit englischen, japanischen und chinesischen Untertiteln.",
+      "name": "Yeonku Kim | Autor von Job! & Rente! Das ist doch einfach",
+      "description": "Offizielle Seite von Yeonku Kim, Autor von Job! und Rente! Das ist doch einfach. Kostenlose englische PDF-Checklisten, Videos und Ratgeber zu Job und Rente.",
       "inLanguage": "de",
       "isPartOf": {
         "@id": "https://kimyeonku-blip.github.io/#website"
@@ -338,12 +359,30 @@
       "sameAs": [
         "https://www.youtube.com/@kimyeonku",
         "https://blog.naver.com/rick0907",
+        "https://www.aladin.co.kr/author/wauthor_overview.aspx?AuthorSearch=%4010155779",
         "https://kimyeonku-blip.github.io/",
-        "https://cheonanseniortimes.kr/news/view.php?no=941",
-        "https://senioredupro.com/%ED%87%B4%EC%A7%81-%ED%9B%84-%EC%B2%AB-1%EB%85%84-3%EA%B0%80%EC%A7%80-%EC%9D%80%ED%87%B4%EC%A0%84%EB%9E%B5/",
+        "https://x.com/yeonku_kim",
+        "https://ameblo.jp/ejlove09/",
+        "https://medium.com/@kimyeonku",
+        "https://www.linkedin.com/in/yeonku-kim",
+        "https://yeonkukim.substack.com/",
+        "https://note.com/ejlove09",
+        "https://www.sisaenews.com/news/articleView.html?idxno=12318",
         "https://www.seniortimes.kr/news/articleView.html?idxno=3012358",
-        "https://www.sisaenews.com/news/articleView.html?idxno=12318"
+        "https://cheonanseniortimes.kr/news/view.php?no=941",
+        "https://senioredupro.com/%ED%87%B4%EC%A7%81-%ED%9B%84-%EC%B2%AB-1%EB%85%84-3%EA%B0%80%EC%A7%80-%EC%9D%80%ED%87%B4%EC%A0%84%EB%9E%B5/"
       ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://kimyeonku-blip.github.io/#website",
+      "name": "김연구 작가 공식 홈페이지",
+      "alternateName": "그까이꺼 시리즈",
+      "url": "https://kimyeonku-blip.github.io/",
+      "inLanguage": "ko",
+      "publisher": {
+        "@id": "https://kimyeonku-blip.github.io/de/#person"
+      }
     },
     {
       "@type": "Book",
@@ -453,7 +492,10 @@
     <!-- Hero -->
     <section class="hero" aria-label="Über den Autor">
       <div class="hero-photo">
-        <img src="../assets/author-profile.png" alt="Porträt des Autors Yeonku Kim" width="400" height="400" />
+        <picture>
+          <source srcset="../assets/author-profile.webp" type="image/webp" />
+          <img src="../assets/author-profile.png" alt="Porträt des Autors Yeonku Kim" width="400" height="400" fetchpriority="high" />
+        </picture>
       </div>
       <div class="hero-copy">
         <p class="eyebrow">Offizielle Autorenseite · Das-ist-doch-einfach-Reihe</p>
@@ -464,9 +506,9 @@
           Lehrbeauftragter · Beiratsmitglied des Rats für Beschäftigung von Älteren und Berufserfahrenen
         </p>
         <div class="cta">
-          <a class="btn btn-navy" href="https://www.youtube.com/@kimyeonku" target="_blank" rel="noopener">Auf YouTube ansehen</a>
-          <a class="btn btn-outline" href="#free-pdf">Gratis-PDF-Checklisten</a>
-          <a class="btn btn-outline" href="../">Koreanische Startseite</a>
+          <a class="btn btn-navy" href="#free-pdf">Gratis-PDF-Checklisten</a>
+          <a class="btn btn-outline" href="https://yeonkukim.substack.com/" target="_blank" rel="noopener">Substack · 12-Seiten-PDF</a>
+          <a class="btn btn-outline" href="https://www.youtube.com/@kimyeonku" target="_blank" rel="noopener">Auf YouTube ansehen</a>
         </div>
       </div>
     </section>
@@ -568,6 +610,14 @@
             <span class="pdf-meta">1 Seite · A4 · PDF (englisch)</span>
           </div>
         </div>
+        <div class="substack-box">
+          <div class="substack-copy">
+            <p class="substack-kicker">SUBSTACK-NEWSLETTER · GRATIS</p>
+            <h3>Kostenlose 12-seitige englische Zusammenfassung (PDF)</h3>
+            <p>Abonnieren Sie <strong>Hiring &amp; Life After 50</strong> auf Substack — die Willkommens-E-Mail enthält die 12-seitige englische Zusammenfassung beider Bücher.</p>
+          </div>
+          <a class="btn btn-gold" href="https://yeonkukim.substack.com/" target="_blank" rel="noopener">Auf Substack abonnieren →</a>
+        </div>
         <div class="diag-cta">
           <div>
             <p class="diag-kicker">1-MINUTEN-SELBSTTEST · NEU</p>
@@ -591,14 +641,20 @@
       </div>
       <div class="video-grid">
         <div>
-          <div class="video-embed">
-            <iframe src="https://www.youtube-nocookie.com/embed/QIH56aPZkLg" title="Wie ein Recruiter mit 20 Jahren Erfahrung KI-geschriebene Lebensläufe in 3 Sekunden aussortiert" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          <div class="video-embed video-facade" data-video="QIH56aPZkLg" data-title="Wie ein Recruiter mit 20 Jahren Erfahrung KI-geschriebene Lebensläufe in 3 Sekunden aussortiert">
+            <button type="button" class="video-play" aria-label="Video abspielen: Wie ein Recruiter mit 20 Jahren Erfahrung KI-geschriebene Lebensläufe in 3 Sekunden aussortiert">
+              <img src="https://i.ytimg.com/vi/QIH56aPZkLg/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
+              <span class="play-icon" aria-hidden="true">&#9654;</span>
+            </button>
           </div>
           <p class="video-cap"><a href="https://www.youtube.com/watch?v=QIH56aPZkLg" target="_blank" rel="noopener">[Karriere] Wie ein Recruiter mit 20 Jahren Erfahrung KI-geschriebene Lebensläufe in 3 Sekunden aussortiert</a></p>
         </div>
         <div>
-          <div class="video-embed">
-            <iframe src="https://www.youtube-nocookie.com/embed/JdJaGWdSDeA" title="Erstes Jahr nach dem Ruhestand mit 50: 3 Dinge, die vor dem Geld zerbrechen" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          <div class="video-embed video-facade" data-video="JdJaGWdSDeA" data-title="Erstes Jahr nach dem Ruhestand mit 50: 3 Dinge, die vor dem Geld zerbrechen">
+            <button type="button" class="video-play" aria-label="Video abspielen: Erstes Jahr nach dem Ruhestand mit 50: 3 Dinge, die vor dem Geld zerbrechen">
+              <img src="https://i.ytimg.com/vi/JdJaGWdSDeA/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
+              <span class="play-icon" aria-hidden="true">&#9654;</span>
+            </button>
           </div>
           <p class="video-cap"><a href="https://www.youtube.com/watch?v=JdJaGWdSDeA" target="_blank" rel="noopener">[Ruhestand] Erstes Jahr nach dem Ruhestand mit 50: 3 Dinge, die vor dem Geld zerbrechen</a></p>
         </div>
@@ -629,6 +685,16 @@
           <h3>[Expertenbeitrag] Warum zuerst gewählt wird, wer die Antworten der KI prüft – und nicht, wer KI gut nutzt</h3>
           <p class="press-desc">Die Kompetenz, die Unternehmen suchen, wandert von „Kannst du KI nutzen?“ zu „Kannst du die Antworten der KI prüfen?“ — Kriterien setzen, Interviews, die nach dem „Was hast du korrigiert?“ fragen, und die Grundlagen für Bewerber.</p>
           <p class="press-more">Beitrag lesen →</p>
+        </a>
+        <a class="card press-card" href="https://www.seniortimes.kr/news/articleView.html?idxno=3012358" target="_blank" rel="noopener">
+          <span class="press-top">
+            <span class="badge badge-gold">Senior Times</span>
+            <span class="badge">Topmeldung · Titelgeschichte Nr. 1</span>
+            <span class="press-date">2026-12-29 · Kolumne von Yeonku Kim</span>
+          </span>
+          <h3>Nach dem Ruhestand können Sie die Visitenkarte ablegen, aber nicht Ihre Karriere löschen — 3 Umgestaltungsprinzipien, die Fünfzigjährige übersehen</h3>
+          <p class="press-desc">Wie Sie Ihre Karriere über die gelösten Probleme statt über den Titel neu schreiben, die dreistufige Einkommensstruktur für den zweiten Lebensabschnitt und ein neu gestalteter Tagesplan — drei Prinzipien für die zweite Lebenshälfte.</p>
+          <p class="press-more">Artikel lesen →</p>
         </a>
         <a class="card press-card" href="https://cheonanseniortimes.kr/news/view.php?no=941" target="_blank" rel="noopener">
           <span class="press-top">
@@ -670,6 +736,12 @@
       <p class="footer-brand">Yeonku Kim · Das-ist-doch-einfach-Reihe</p>
       <p class="footer-links">
         <a href="https://www.youtube.com/@kimyeonku" target="_blank" rel="noopener">YouTube @kimyeonku</a>
+        · <a href="https://yeonkukim.substack.com/" target="_blank" rel="noopener">Substack</a>
+        · <a href="https://medium.com/@kimyeonku" target="_blank" rel="noopener">Medium</a>
+        · <a href="https://www.linkedin.com/in/yeonku-kim" target="_blank" rel="noopener">LinkedIn</a>
+        · <a href="https://x.com/yeonku_kim" target="_blank" rel="noopener">X @yeonku_kim</a>
+        · <a href="https://ameblo.jp/ejlove09/" target="_blank" rel="noopener">Ameba</a>
+        · <a href="https://note.com/ejlove09" target="_blank" rel="noopener">note</a>
         · <a href="https://blog.naver.com/rick0907" target="_blank" rel="noopener">Naver-Blog</a>
         · <a href="../">Koreanische Startseite (한국어)</a>
         · <a href="mailto:ejlove09@naver.com">E-Mail</a>
@@ -712,6 +784,34 @@
         closeLang(d);
       });
       document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeLang(null); });
+    })();
+  </script>
+
+  <script>
+    /* P7: YouTube 클릭 재생 facade — 클릭 전에는 iframe·3rd-party 요청 0건, 클릭 시에만 nocookie iframe 주입 */
+    (function () {
+      var facades = document.querySelectorAll('.video-facade');
+      for (var i = 0; i < facades.length; i++) {
+        (function (box) {
+          var btn = box.querySelector('.video-play');
+          if (!btn) return;
+          btn.addEventListener('click', function () {
+            var id = box.getAttribute('data-video');
+            var title = box.getAttribute('data-title') || 'YouTube video';
+            var f = document.createElement('iframe');
+            f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1';
+            f.title = title;
+            f.setAttribute('allow', 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture');
+            f.setAttribute('allowfullscreen', '');
+            f.setAttribute('loading', 'eager');
+            box.innerHTML = '';
+            box.appendChild(f);
+            if (window.goatcounter && typeof window.goatcounter.count === 'function') {
+              window.goatcounter.count({ path: 'yt-play-' + id, title: 'YouTube play: ' + id, event: true });
+            }
+          });
+        })(facades[i]);
+      }
     })();
   </script>
 </body>
