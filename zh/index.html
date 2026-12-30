@@ -103,19 +103,34 @@
     .nav-links a.is-current { color: var(--navy); background: var(--soft); }
     /* ── language dropdown ── */
     .lang-switch { position: relative; flex: 0 0 auto; }
-    .lang-switch summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 5px; font-size: 12.5px; font-weight: 700; color: var(--navy); padding: 5px 11px; border: 1px solid var(--line); border-radius: 999px; background: #fff; white-space: nowrap; -webkit-user-select: none; user-select: none; }
+    .lang-switch summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 38px; font-size: 12.5px; font-weight: 700; color: var(--navy); padding: 6px 12px; border: 1.5px solid var(--navy); border-radius: 999px; background: #f0f4ff; white-space: nowrap; -webkit-user-select: none; user-select: none; }
     .lang-switch summary::-webkit-details-marker { display: none; }
     .lang-switch summary::marker { content: ""; }
-    .lang-switch summary:hover, .lang-switch[open] summary { border-color: var(--navy); }
+    .lang-switch summary:hover, .lang-switch[open] summary { background: #dfe8ff; }
     .lang-switch .caret { font-size: 10px; line-height: 1; transition: transform 0.15s; }
     .lang-switch[open] .caret { transform: rotate(180deg); }
     .lang-menu { position: absolute; right: 0; top: calc(100% + 8px); z-index: 60; min-width: 168px; margin: 0; padding: 6px; list-style: none; background: #fff; border: 1px solid var(--line); border-radius: 14px; box-shadow: 0 18px 36px -18px rgba(24, 24, 27, 0.35), 0 2px 6px rgba(24, 24, 27, 0.08); }
     .lang-menu li { margin: 0; }
-    .lang-menu a { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 8px 10px; border-radius: 8px; text-decoration: none; font-size: 13.5px; font-weight: 600; color: var(--ink); white-space: nowrap; }
+    .lang-menu a { display: flex; align-items: center; justify-content: space-between; gap: 14px; padding: 8px 10px; min-height: 42px; border-radius: 8px; text-decoration: none; font-size: 14px; font-weight: 600; color: var(--ink); white-space: nowrap; }
     .lang-menu a small { font-size: 10.5px; font-weight: 700; color: var(--muted); letter-spacing: 0.06em; }
     .lang-menu a:hover { background: var(--soft); color: var(--navy); }
     .lang-menu a[aria-current="true"] { background: var(--soft); color: var(--navy); }
     .lang-menu a[aria-current="true"] small { color: var(--gold); }
+    .flag { font-family: "Noto Color Emoji", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", sans-serif; font-weight: 400; }
+    /* ── smart language bar ── */
+    .smart-lang { background: var(--navy); color: #fff; }
+    .smart-lang[hidden] { display: none; }
+    .smart-lang .smart-inner { max-width: var(--max); margin: 0 auto; padding: 8px 24px; display: flex; align-items: center; justify-content: center; gap: 8px; }
+    .smart-lang .smart-link { color: #fff; font-size: 13.5px; font-weight: 800; text-decoration: underline; text-underline-offset: 3px; padding: 5px 2px; }
+    .smart-lang .smart-link:hover { color: #F5C98A; }
+    .smart-lang .smart-close { flex: 0 0 auto; width: 32px; height: 32px; min-width: 32px; border: 1px solid rgba(255, 255, 255, 0.55); background: transparent; color: #fff; border-radius: 50%; font-size: 17px; line-height: 1; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; padding: 0; }
+    .smart-lang .smart-close:hover { background: rgba(255, 255, 255, 0.15); }
+
+    /* ── footer language line ── */
+    .footer-langs { margin: 2px 0 0; font-size: 13.5px; line-height: 1.9; color: var(--muted); }
+    .footer-langs a { display: inline-block; color: var(--navy); font-weight: 700; text-decoration: none; border-bottom: 1px solid var(--soft-line); white-space: nowrap; padding: 2px 1px; }
+    .footer-langs a:hover { color: var(--gold); border-color: var(--gold); }
+    .footer-langs a[aria-current="true"] { color: var(--gold); border-color: var(--gold); }
 
     /* ── hero ── */
     .hero { display: grid; grid-template-columns: 216px 1fr; gap: 48px; align-items: center; padding: 68px 0 60px; }
@@ -305,9 +320,11 @@
       .brand span { display: none; }
       .nav-links { gap: 0; }
       .nav-links a { font-size: 12.5px; padding: 6px 8px; }
-      .lang-switch summary { font-size: 11.5px; padding: 4px 9px; gap: 4px; }
+      .lang-switch summary { font-size: 12.5px; padding: 6px 12px; gap: 5px; }
       .lang-menu { min-width: 158px; }
-      .lang-menu a { font-size: 13px; padding: 7px 10px; }
+      .lang-menu a { font-size: 14px; padding: 7px 10px; min-height: 42px; }
+      .smart-lang .smart-inner { padding: 8px 18px; }
+      .footer-langs { font-size: 13px; }
       .book-card { grid-template-columns: 1fr; gap: 18px; padding: 20px; }
       .book-cover { width: 168px; margin: 0 auto; }
       .book-body { text-align: left; }
@@ -496,6 +513,13 @@
 <body id="top">
   <a class="skip" href="#main">跳至主要內容</a>
 
+  <div class="smart-lang" id="smart-lang" hidden>
+    <div class="smart-inner">
+      <a class="smart-link" id="smart-lang-link" href="#"></a>
+      <button class="smart-close" id="smart-lang-close" type="button" aria-label="Close">×</button>
+    </div>
+  </div>
+
   <header class="site-nav">
     <div class="nav-inner">
       <a class="brand" href="#top" aria-label="Yeonku Kim · 沒什麼大不了系列 首頁">
@@ -513,16 +537,16 @@
           </ul>
         </nav>
         <details class="lang-switch">
-          <summary aria-label="Language"><span aria-hidden="true">🌐</span> ZH <span class="caret" aria-hidden="true">▾</span></summary>
+          <summary aria-label="Language"><span aria-hidden="true">🌐</span> Language · ZH <span class="caret" aria-hidden="true">▾</span></summary>
           <ul class="lang-menu">
-            <li><a href="/" hreflang="ko" lang="ko">한국어 <small>KO</small></a></li>
-            <li><a href="/en/" hreflang="en" lang="en">English <small>EN</small></a></li>
-            <li><a href="/ja/" hreflang="ja" lang="ja">日本語 <small>JA</small></a></li>
-            <li><a href="/zh/" hreflang="zh-Hant" lang="zh-Hant" aria-current="true">繁體中文 <small>ZH</small></a></li>
-            <li><a href="/es/" hreflang="es" lang="es">Español <small>ES</small></a></li>
-            <li><a href="/vi/" hreflang="vi" lang="vi">Tiếng Việt <small>VI</small></a></li>
-            <li><a href="/fr/" hreflang="fr" lang="fr">Français <small>FR</small></a></li>
-            <li><a href="/de/" hreflang="de" lang="de">Deutsch <small>DE</small></a></li>
+            <li><a href="/" hreflang="ko" lang="ko"><span class="flag" aria-hidden="true">🇰🇷</span> 한국어 <small>KO</small></a></li>
+            <li><a href="/en/" hreflang="en" lang="en"><span class="flag" aria-hidden="true">🇺🇸</span> English <small>EN</small></a></li>
+            <li><a href="/ja/" hreflang="ja" lang="ja"><span class="flag" aria-hidden="true">🇯🇵</span> 日本語 <small>JA</small></a></li>
+            <li><a href="/zh/" hreflang="zh-Hant" lang="zh-Hant" aria-current="true"><span class="flag" aria-hidden="true">🇹🇼</span> 繁體中文 <small>ZH</small></a></li>
+            <li><a href="/es/" hreflang="es" lang="es"><span class="flag" aria-hidden="true">🇪🇸</span> Español <small>ES</small></a></li>
+            <li><a href="/vi/" hreflang="vi" lang="vi"><span class="flag" aria-hidden="true">🇻🇳</span> Tiếng Việt <small>VI</small></a></li>
+            <li><a href="/fr/" hreflang="fr" lang="fr"><span class="flag" aria-hidden="true">🇫🇷</span> Français <small>FR</small></a></li>
+            <li><a href="/de/" hreflang="de" lang="de"><span class="flag" aria-hidden="true">🇩🇪</span> Deutsch <small>DE</small></a></li>
           </ul>
         </details>
       </div>
@@ -829,9 +853,18 @@
         · <a href="https://ameblo.jp/ejlove09/" target="_blank" rel="noopener">Ameba</a>
         · <a href="https://note.com/ejlove09" target="_blank" rel="noopener">note</a>
         · <a href="https://blog.naver.com/rick0907" target="_blank" rel="noopener">Naver 部落格</a>
-        · <a href="../">韓文首頁（한국어）</a>
         · <a href="mailto:ejlove09@naver.com">電子郵件</a>
         · <a href="#top">回到頁首 ↑</a>
+      </p>
+      <p class="footer-langs" aria-label="Language">
+        <a href="/" hreflang="ko" lang="ko"><span class="flag" aria-hidden="true">🇰🇷</span> 한국어</a>
+        · <a href="/en/" hreflang="en" lang="en"><span class="flag" aria-hidden="true">🇺🇸</span> EN</a>
+        · <a href="/ja/" hreflang="ja" lang="ja"><span class="flag" aria-hidden="true">🇯🇵</span> 日本語</a>
+        · <a href="/zh/" hreflang="zh-Hant" lang="zh-Hant" aria-current="true"><span class="flag" aria-hidden="true">🇹🇼</span> 繁體中文</a>
+        · <a href="/es/" hreflang="es" lang="es"><span class="flag" aria-hidden="true">🇪🇸</span> ES</a>
+        · <a href="/vi/" hreflang="vi" lang="vi"><span class="flag" aria-hidden="true">🇻🇳</span> Tiếng Việt</a>
+        · <a href="/fr/" hreflang="fr" lang="fr"><span class="flag" aria-hidden="true">🇫🇷</span> FR</a>
+        · <a href="/de/" hreflang="de" lang="de"><span class="flag" aria-hidden="true">🇩🇪</span> DE</a>
       </p>
       <p class="footer-copy">© 2026 Yeonku Kim · 沒什麼大不了系列官方網站</p>
     </div>
@@ -898,6 +931,45 @@
           });
         })(facades[i]);
       }
+    })();
+  </script>
+  <script>
+    /* Smart language bar: shown only when the browser language differs from this page's language (no redirect). */
+    (function () {
+      var CUR = 'zh';
+      var KEY = 'ky_smart_lang_dismissed';
+      var LINKS = { ko: '/', en: '/en/', ja: '/ja/', zh: '/zh/', es: '/es/', vi: '/vi/', fr: '/fr/', de: '/de/' };
+      var MSG = {
+        ko: '한국어로 보기 →',
+        en: 'View this site in English →',
+        ja: '日本語で見る →',
+        zh: '切換至繁體中文 →',
+        es: 'Ver en español →',
+        vi: 'Xem bằng tiếng Việt →',
+        fr: 'Voir en français →',
+        de: 'Auf Deutsch ansehen →'
+      };
+      try { if (sessionStorage.getItem(KEY)) return; } catch (e) {}
+      var list = (navigator.languages && navigator.languages.length) ? navigator.languages : [navigator.language || ''];
+      var want = null;
+      for (var i = 0; i < list.length; i++) {
+        var code = String(list[i] || '').toLowerCase().slice(0, 2);
+        if (LINKS[code]) { want = code; break; }
+      }
+      if (!want || want === CUR) return;
+      var bar = document.getElementById('smart-lang');
+      var a = document.getElementById('smart-lang-link');
+      if (!bar || !a) return;
+      a.href = LINKS[want];
+      a.setAttribute('hreflang', want === 'zh' ? 'zh-Hant' : want);
+      a.setAttribute('lang', want === 'zh' ? 'zh-Hant' : want);
+      a.textContent = MSG[want];
+      var close = document.getElementById('smart-lang-close');
+      if (close) close.addEventListener('click', function () {
+        try { sessionStorage.setItem(KEY, '1'); } catch (e) {}
+        bar.hidden = true;
+      });
+      bar.hidden = false;
     })();
   </script>
 </body>
