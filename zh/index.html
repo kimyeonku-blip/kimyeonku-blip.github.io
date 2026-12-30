@@ -202,7 +202,7 @@
     .tool-link:hover .tool-tag, .tool-link:hover small { color: var(--navy); }
 
     /* ── videos ── */
-    .video-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+    .video-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
     .video-embed { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 14px; background: #0F172A; border: 1px solid var(--line); }
     .video-embed iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
     .video-facade .video-play { position: absolute; top: 0; left: 0; width: 100%; height: 100%; padding: 0; border: 0; background: #0F172A; cursor: pointer; display: block; overflow: hidden; }
@@ -223,10 +223,26 @@
     .video-cap a:hover { color: var(--gold); border-color: var(--gold); }
     .cc-line { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; margin: 20px 0 0; padding: 14px 18px; border-radius: 12px; background: #fff; border: 1px solid var(--line); font-size: 14px; color: var(--ink); }
     .cc-badge { display: inline-flex; align-items: center; padding: 3px 9px; border-radius: 6px; background: var(--navy); color: #fff; font-size: 11.5px; font-weight: 700; letter-spacing: 0.04em; }
-    .shorts-line { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 22px; margin-top: 20px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
-    .shorts-line a { color: var(--navy); font-weight: 600; text-decoration: none; border-bottom: 1px solid #CBD5E1; }
-    .shorts-line a:hover { color: var(--gold); border-color: var(--gold); }
-    .shorts-line .sub-link { margin-left: auto; color: var(--gold); border-bottom-color: var(--gold); }
+    /* ── 쇼츠 9:16 세로 카드 ── */
+    .shorts-band { margin-top: 28px; padding-top: 24px; border-top: 1px solid var(--line); }
+    .shorts-title { display: flex; align-items: center; gap: 10px; margin: 0 0 14px; font-size: 19px; font-weight: 800; color: var(--navy); letter-spacing: -0.02em; line-height: 1.3; }
+    .shorts-pill { flex: 0 0 auto; display: inline-flex; align-items: center; padding: 4px 9px; border-radius: 6px; background: #FF0033; color: #fff; font-size: 11px; font-weight: 800; letter-spacing: 0.08em; line-height: 1; }
+    .shorts-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    .shorts-card { position: relative; display: block; aspect-ratio: 9 / 14; border-radius: 12px; overflow: hidden; background: #0F172A; border: 1px solid rgba(15, 23, 42, 0.14); text-decoration: none; box-shadow: 0 14px 28px -22px rgba(15, 23, 42, 0.7); transition: transform 0.18s, box-shadow 0.18s; }
+    .shorts-card:hover, .shorts-card:focus-visible { transform: translateY(-3px); box-shadow: 0 22px 36px -22px rgba(15, 23, 42, 0.75); }
+    .shorts-card img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%; transition: transform 0.3s; }
+    .shorts-card:hover img { transform: scale(1.05); }
+    .shorts-shade { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(180deg, rgba(15, 23, 42, 0) 44%, rgba(15, 23, 42, 0.5) 68%, rgba(15, 23, 42, 0.95) 100%); }
+    .shorts-badge { position: absolute; top: 10px; left: 10px; z-index: 2; display: inline-flex; align-items: center; padding: 4px 7px; border-radius: 5px; background: #FF0033; color: #fff; font-size: 10px; font-weight: 800; letter-spacing: 0.07em; line-height: 1; box-shadow: 0 6px 14px -6px rgba(255, 0, 51, 0.9); }
+    .shorts-play { position: absolute; top: 45%; left: 50%; z-index: 2; transform: translate(-50%, -50%); width: 46px; height: 46px; border-radius: 50%; display: flex; align-items: center; justify-content: center; padding-left: 3px; background: rgba(15, 23, 42, 0.42); border: 1.5px solid rgba(255, 255, 255, 0.85); color: #fff; font-size: 15px; line-height: 1; transition: background 0.15s, border-color 0.15s, transform 0.15s; }
+    .shorts-card:hover .shorts-play, .shorts-card:focus-visible .shorts-play { background: #FF0033; border-color: #FF0033; transform: translate(-50%, -50%) scale(1.08); }
+    .shorts-cap { position: absolute; left: 0; right: 0; bottom: 10px; z-index: 2; margin: 0; padding: 0 10px; color: #fff; font-size: 13px; font-weight: 800; line-height: 1.34; letter-spacing: -0.01em; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.55); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .shorts-foot { display: flex; justify-content: center; margin: 18px 0 0; }
+    .shorts-foot .btn { padding: 13px 34px; font-size: 15.5px; }
+    @media (min-width: 761px) {
+      .shorts-grid { max-width: 780px; margin: 0 auto; gap: 16px; }
+      .shorts-title { justify-content: center; }
+    }
 
     /* ── press ── */
     .press-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
@@ -269,7 +285,7 @@
     @media (max-width: 760px) {
       .hero { grid-template-columns: 1fr; gap: 18px; padding: 24px 0 24px; justify-items: start; }
       .hero-photo { width: 116px; height: 116px; }
-      .press-grid, .video-grid, .pdf-grid { grid-template-columns: 1fr; }
+      .press-grid, .pdf-grid { grid-template-columns: 1fr; }
       .pdf-panel { padding: 26px 20px; border-radius: 20px; }
       .diag-cta { grid-template-columns: 1fr; padding: 20px; }
       .tools-cta { grid-template-columns: 1fr; padding: 20px; margin-bottom: 34px; }
@@ -298,8 +314,15 @@
       .card { padding: 22px 20px; }
       .pdf-card { padding: 22px 20px; }
       .contact-card { padding: 22px 20px; }
-      .shorts-line { gap: 8px 16px; }
-      .shorts-line .sub-link { margin-left: 0; }
+      .shorts-band { margin-top: 22px; padding-top: 20px; }
+      .shorts-title { gap: 8px; margin-bottom: 12px; font-size: 16.5px; }
+      .shorts-pill { padding: 3px 7px; font-size: 10px; }
+      .shorts-card { border-radius: 10px; }
+      .shorts-badge { top: 6px; left: 6px; padding: 3px 5px; font-size: 8.5px; letter-spacing: 0.05em; }
+      .shorts-play { width: 34px; height: 34px; font-size: 12px; }
+      .shorts-cap { bottom: 8px; padding: 0 8px; font-size: 12px; line-height: 1.32; -webkit-line-clamp: 2; }
+      .shorts-foot { margin-top: 14px; }
+      .shorts-foot .btn { width: 100%; padding: 12px 20px; font-size: 14.5px; }
       .hero .bio { font-size: 14.5px; line-height: 1.65; }
       .cta .btn-navy { flex: 1 1 100%; }
       .cta .btn-outline { flex: 1 1 calc(50% - 5px); }
@@ -664,6 +687,15 @@
       </div>
       <div class="video-grid">
         <div>
+          <div class="video-embed video-facade" data-video="G-w-4_u_3ww" data-title="50歲初期退休後再就業面試：決定性淘汰的一句話與合格回答公式｜韓國 就職20年招募主管 Kim Yeon-ku">
+            <button type="button" class="video-play" aria-label="播放影片: 50歲初期退休後再就業面試：決定性淘汰的一句話與合格回答公式｜韓國 就職20年招募主管 Kim Yeon-ku">
+              <img src="https://i.ytimg.com/vi/G-w-4_u_3ww/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
+              <span class="play-icon" aria-hidden="true">&#9654;</span>
+            </button>
+          </div>
+          <p class="video-cap"><a href="https://www.youtube.com/watch?v=G-w-4_u_3ww" target="_blank" rel="noopener">【求職】50歲初期退休後再就業面試：決定性淘汰的一句話與合格回答公式｜韓國 就職20年招募主管 Kim Yeon-ku</a></p>
+        </div>
+        <div>
           <div class="video-embed video-facade" data-video="QIH56aPZkLg" data-title="20年招募主管如何3秒看穿 AI 寫的履歷">
             <button type="button" class="video-play" aria-label="播放影片: 20年招募主管如何3秒看穿 AI 寫的履歷">
               <img src="https://i.ytimg.com/vi/QIH56aPZkLg/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
@@ -683,13 +715,33 @@
         </div>
       </div>
       <p class="cc-line"><span class="cc-badge">CC</span> <strong>播放器內建字幕：</strong> English / 日本語 / 繁體中文 — 請在 YouTube 影片設定中開啟字幕（CC）。</p>
-      <p class="shorts-line">
-        <span>短片</span>
-        <a href="https://www.youtube.com/shorts/OMNIBiK-y5Q" target="_blank" rel="noopener">AI 履歷3行總結 →</a>
-        <a href="https://www.youtube.com/shorts/dXPK2G3UDw4" target="_blank" rel="noopener">退休後崩壞的3件事 →</a>
-        <a href="https://www.youtube.com/shorts/y_V3hhc7L50" target="_blank" rel="noopener">4050 面試，一句話立刻淘汰 →</a>
-        <a class="sub-link" href="https://www.youtube.com/@kimyeonku?sub_confirmation=1" target="_blank" rel="noopener">訂閱頻道 →</a>
-      </p>
+      <div class="shorts-band">
+        <h3 class="shorts-title"><span class="shorts-pill" aria-hidden="true">SHORTS</span>短影音 · 1分鐘掌握核心</h3>
+        <div class="shorts-grid">
+          <a class="shorts-card" href="https://www.youtube.com/shorts/y_V3hhc7L50" target="_blank" rel="noopener" aria-label="播放短影音: 4050 面試，一句話立刻淘汰" title="4050 面試，一句話立刻淘汰">
+            <img src="https://i.ytimg.com/vi/y_V3hhc7L50/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
+            <span class="shorts-shade" aria-hidden="true"></span>
+            <span class="shorts-badge">SHORTS</span>
+            <span class="shorts-play" aria-hidden="true">&#9654;</span>
+            <span class="shorts-cap">4050 面試，一句話立刻淘汰</span>
+          </a>
+          <a class="shorts-card" href="https://www.youtube.com/shorts/dXPK2G3UDw4" target="_blank" rel="noopener" aria-label="播放短影音: 退休後崩壞的3件事" title="退休後崩壞的3件事">
+            <img src="https://i.ytimg.com/vi/dXPK2G3UDw4/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
+            <span class="shorts-shade" aria-hidden="true"></span>
+            <span class="shorts-badge">SHORTS</span>
+            <span class="shorts-play" aria-hidden="true">&#9654;</span>
+            <span class="shorts-cap">退休後崩壞的3件事</span>
+          </a>
+          <a class="shorts-card" href="https://www.youtube.com/shorts/OMNIBiK-y5Q" target="_blank" rel="noopener" aria-label="播放短影音: AI 履歷3行總結" title="AI 履歷3行總結">
+            <img src="https://i.ytimg.com/vi/OMNIBiK-y5Q/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
+            <span class="shorts-shade" aria-hidden="true"></span>
+            <span class="shorts-badge">SHORTS</span>
+            <span class="shorts-play" aria-hidden="true">&#9654;</span>
+            <span class="shorts-cap">AI 履歷3行總結</span>
+          </a>
+        </div>
+        <p class="shorts-foot"><a class="btn btn-navy" href="https://www.youtube.com/@kimyeonku?sub_confirmation=1" target="_blank" rel="noopener">訂閱頻道 →</a></p>
+      </div>
     </section>
 
     <!-- 04 Press -->
