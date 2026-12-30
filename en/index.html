@@ -3,11 +3,14 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Yeonku Kim | Author of Job! That's Easy &amp; Retirement! That's Easy</title>
-  <meta name="description" content="Official English site of Yeonku Kim — author of Job! That's Easy and Retirement! That's Easy, Adjunct Professor and 20+ years HR &amp; recruiting veteran. Free one-page English PDF checklists for career and retirement, featured videos with English, 日本語 and 繁體中文 subtitles." />
+  <title>Yeonku Kim | Job! That's Easy &amp; Retirement! That's Easy Author</title>
+  <meta name="description" content="Official site of Yeonku Kim — author of Job! That's Easy &amp; Retirement! That's Easy, 20+ years in HR &amp; recruiting. Free English one-page PDF checklists." />
   <meta name="keywords" content="Yeonku Kim, 김연구, Job That's Easy, Retirement That's Easy, career resume checklist, retirement first year checklist, AI resume, HR recruiting veteran, KoreaTech" />
   <meta name="theme-color" content="#FAF9F6" />
   <link rel="canonical" href="https://kimyeonku-blip.github.io/en/" />
+  <link rel="icon" href="../favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png" />
   <link rel="alternate" hreflang="ko" href="https://kimyeonku-blip.github.io/" />
   <link rel="alternate" hreflang="en" href="https://kimyeonku-blip.github.io/en/" />
   <link rel="alternate" hreflang="ja" href="https://kimyeonku-blip.github.io/ja/" />
@@ -17,8 +20,8 @@
   <link rel="alternate" hreflang="fr" href="https://kimyeonku-blip.github.io/fr/" />
   <link rel="alternate" hreflang="de" href="https://kimyeonku-blip.github.io/de/" />
   <link rel="alternate" hreflang="x-default" href="https://kimyeonku-blip.github.io/en/" />
-  <meta property="og:title" content="Yeonku Kim | Author of Job! That's Easy &amp; Retirement! That's Easy" />
-  <meta property="og:description" content="20+ years HR &amp; recruiting veteran, Adjunct Professor and author. Free one-page English PDF checklists and featured videos — English, 日本語 and 繁體中文 subtitles." />
+  <meta property="og:title" content="Yeonku Kim | Job! That's Easy &amp; Retirement! That's Easy Author" />
+  <meta property="og:description" content="Official site of Yeonku Kim — author of Job! That's Easy &amp; Retirement! That's Easy, 20+ years in HR &amp; recruiting. Free English one-page PDF checklists." />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="en_US" />
   <meta property="og:locale:alternate" content="ko_KR" />
@@ -30,8 +33,10 @@
   <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:alt" content="Yeonku Kim · That's Easy Series — Job! That's Easy, Retirement! That's Easy" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Yeonku Kim | Author of Job! That's Easy &amp; Retirement! That's Easy" />
-  <meta name="twitter:description" content="20+ years HR &amp; recruiting veteran and author. Free one-page English PDF checklists and featured videos with English, 日本語 and 繁體中文 subtitles." />
+  <meta name="twitter:site" content="@yeonku_kim" />
+  <meta name="twitter:creator" content="@yeonku_kim" />
+  <meta name="twitter:title" content="Yeonku Kim | Job! That's Easy &amp; Retirement! That's Easy Author" />
+  <meta name="twitter:description" content="Official site of Yeonku Kim — author of Job! That's Easy &amp; Retirement! That's Easy, 20+ years in HR &amp; recruiting. Free English one-page PDF checklists." />
   <meta name="twitter:image" content="https://kimyeonku-blip.github.io/assets/og-card-1200x630.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -110,6 +115,7 @@
     .hero { display: grid; grid-template-columns: 216px 1fr; gap: 48px; align-items: center; padding: 68px 0 60px; }
     .hero-photo { width: 216px; height: 216px; border-radius: 50%; overflow: hidden; border: 5px solid #fff; box-shadow: 0 0 0 1px var(--line), 0 22px 44px -22px rgba(24, 24, 27, 0.45); background: #D6D3CE; }
     .hero-photo img { width: 100%; height: 100%; object-fit: cover; }
+    .hero-photo picture { display: block; width: 100%; height: 100%; }
     .eyebrow { display: flex; align-items: center; gap: 10px; margin: 0 0 14px; color: var(--gold); font-size: 13.5px; font-weight: 700; letter-spacing: 0.03em; text-transform: uppercase; }
     .eyebrow::before { content: ""; width: 3px; height: 15px; background: var(--gold); border-radius: 2px; }
     .hero h1 { margin: 0; font-family: var(--serif); font-size: clamp(42px, 6vw, 62px); line-height: 1.05; font-weight: 900; letter-spacing: -0.02em; color: var(--navy); }
@@ -123,6 +129,8 @@
     .btn-navy:hover { background: #0F172A; border-color: #0F172A; }
     .btn-outline { background: #fff; color: var(--navy); border-color: var(--navy); }
     .btn-outline:hover { background: var(--navy); color: #fff; }
+    .btn-gold { background: var(--gold); color: #fff; border-color: var(--gold); }
+    .btn-gold:hover { background: #8A3F07; border-color: #8A3F07; }
 
     /* ── section basics ── */
     section[id] { scroll-margin-top: 74px; }
@@ -191,6 +199,19 @@
     .video-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
     .video-embed { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 14px; background: #0F172A; border: 1px solid var(--line); }
     .video-embed iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+    .video-facade .video-play { position: absolute; top: 0; left: 0; width: 100%; height: 100%; padding: 0; border: 0; background: #0F172A; cursor: pointer; display: block; overflow: hidden; }
+    .video-facade .video-play img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0.86; transition: opacity 0.15s; }
+    .video-facade .video-play:hover img, .video-facade .video-play:focus-visible img { opacity: 1; }
+    .video-facade .play-icon { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 70px; height: 48px; border-radius: 14px; background: rgba(15, 23, 42, 0.86); color: #fff; font-size: 19px; line-height: 1; display: flex; align-items: center; justify-content: center; transition: background 0.15s; }
+    .video-facade .video-play:hover .play-icon, .video-facade .video-play:focus-visible .play-icon { background: var(--gold); }
+    /* ── Substack 12-page summary CTA ── */
+    .substack-box { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 22px; margin-top: 18px; padding: 20px 24px; border-radius: 16px; background: #FFF8EE; border: 1px solid #F0DFC4; }
+    .substack-box .substack-kicker { margin: 0 0 4px; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; color: var(--gold); }
+    .substack-box h3 { margin: 0; font-size: 18px; font-weight: 800; letter-spacing: -0.02em; color: var(--navy); line-height: 1.4; }
+    .substack-box p { margin: 4px 0 0; font-size: 13.5px; color: var(--muted); line-height: 1.65; }
+    .substack-box .substack-copy { flex: 1 1 320px; min-width: 0; }
+    .substack-box .btn { flex: 0 0 auto; }
+    @media (max-width: 620px) { .substack-box { padding: 18px 18px; } .substack-box .btn { width: 100%; } }
     .video-cap { margin: 12px 0 0; font-size: 14.5px; font-weight: 600; color: var(--ink); line-height: 1.55; }
     .video-cap a { color: var(--navy); text-decoration: none; border-bottom: 1px solid var(--soft-line); }
     .video-cap a:hover { color: var(--gold); border-color: var(--gold); }
@@ -240,8 +261,8 @@
       .book-grid { grid-template-columns: 1fr; }
     }
     @media (max-width: 760px) {
-      .hero { grid-template-columns: 1fr; gap: 26px; padding: 44px 0 40px; justify-items: start; }
-      .hero-photo { width: 148px; height: 148px; }
+      .hero { grid-template-columns: 1fr; gap: 18px; padding: 24px 0 24px; justify-items: start; }
+      .hero-photo { width: 116px; height: 116px; }
       .press-grid, .video-grid, .pdf-grid { grid-template-columns: 1fr; }
       .pdf-panel { padding: 26px 20px; border-radius: 20px; }
       .diag-cta { grid-template-columns: 1fr; padding: 20px; }
@@ -280,90 +301,147 @@
     }
   </style>
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebPage",
-        "@id": "https://kimyeonku-blip.github.io/en/#webpage",
-        "url": "https://kimyeonku-blip.github.io/en/",
-        "name": "Yeonku Kim | Author of Job! That's Easy & Retirement! That's Easy",
-        "description": "Official English site of Yeonku Kim — author, Adjunct Professor, 20+ years HR & recruiting veteran. Free one-page English PDF checklists and featured videos with English, 日本語 and 繁體中文 subtitles.",
-        "inLanguage": "en",
-        "isPartOf": { "@id": "https://kimyeonku-blip.github.io/#website" },
-        "about": { "@id": "https://kimyeonku-blip.github.io/en/#person" },
-        "primaryImageOfPage": "https://kimyeonku-blip.github.io/assets/author-profile.png"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://kimyeonku-blip.github.io/en/#webpage",
+      "url": "https://kimyeonku-blip.github.io/en/",
+      "name": "Yeonku Kim | Job! That's Easy & Retirement! That's Easy Author",
+      "description": "Official site of Yeonku Kim — author of Job! That's Easy & Retirement! That's Easy, 20+ years in HR & recruiting. Free English one-page PDF checklists.",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@id": "https://kimyeonku-blip.github.io/#website"
       },
-      {
-        "@type": "Person",
-        "@id": "https://kimyeonku-blip.github.io/en/#person",
-        "name": "Yeonku Kim",
-        "alternateName": ["김연구", "Yeonku Kim (김연구)"],
-        "jobTitle": "Author, Adjunct Professor",
-        "description": "Author of Job! That's Easy and Retirement! That's Easy. Ph.D. Candidate in Human Resource Management (KoreaTech), MBA (Inha University), 20+ years HR & recruiting veteran, Advisory Member of the Mid-career & Senior Employment Council.",
-        "url": "https://kimyeonku-blip.github.io/en/",
-        "email": "ejlove09@naver.com",
-        "knowsLanguage": ["ko", "en"],
-        "alumniOf": [
-          { "@type": "CollegeOrUniversity", "name": "Korea University of Technology and Education (KoreaTech)" },
-          { "@type": "CollegeOrUniversity", "name": "Inha University" }
-        ],
-        "memberOf": {
-          "@type": "Organization",
-          "name": "Mid-career & Senior Employment Council",
-          "roleName": "Advisory Member"
+      "about": {
+        "@id": "https://kimyeonku-blip.github.io/en/#person"
+      },
+      "primaryImageOfPage": "https://kimyeonku-blip.github.io/assets/author-profile.png"
+    },
+    {
+      "@type": "Person",
+      "@id": "https://kimyeonku-blip.github.io/en/#person",
+      "name": "Yeonku Kim",
+      "alternateName": [
+        "김연구",
+        "Yeonku Kim (김연구)"
+      ],
+      "jobTitle": "Author, Adjunct Professor",
+      "description": "Author of Job! That's Easy and Retirement! That's Easy. Ph.D. Candidate in Human Resource Management (KoreaTech), MBA (Inha University), 20+ years HR & recruiting veteran, Advisory Member of the Mid-career & Senior Employment Council.",
+      "url": "https://kimyeonku-blip.github.io/en/",
+      "email": "ejlove09@naver.com",
+      "knowsLanguage": [
+        "ko",
+        "en"
+      ],
+      "alumniOf": [
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Korea University of Technology and Education (KoreaTech)"
         },
-        "sameAs": [
-          "https://www.youtube.com/@kimyeonku",
-          "https://blog.naver.com/rick0907",
-          "https://kimyeonku-blip.github.io/",
-          "https://cheonanseniortimes.kr/news/view.php?no=941",
-          "https://senioredupro.com/%ED%87%B4%EC%A7%81-%ED%9B%84-%EC%B2%AB-1%EB%85%84-3%EA%B0%80%EC%A7%80-%EC%9D%80%ED%87%B4%EC%A0%84%EB%9E%B5/",
-          "https://www.seniortimes.kr/news/articleView.html?idxno=3012358",
-          "https://www.sisaenews.com/news/articleView.html?idxno=12318",
-          "https://www.linkedin.com/in/yeonku-kim",
-          "https://yeonkukim.substack.com/",
-          "https://note.com/ejlove09"
-        ]
+        {
+          "@type": "CollegeOrUniversity",
+          "name": "Inha University"
+        }
+      ],
+      "memberOf": {
+        "@type": "Organization",
+        "name": "Mid-career & Senior Employment Council",
+        "roleName": "Advisory Member"
       },
-      {
-        "@type": "Book",
-        "@id": "https://kimyeonku-blip.github.io/en/#book-job",
-        "name": "Job! That's Easy",
-        "alternateName": "취업! 그까이꺼",
-        "description": "The Complete Guide to Getting Hired in the AI Era — a hands-on playbook for resumes, interviews and career moves.",
-        "bookEdition": "Korean edition",
-        "author": { "@id": "https://kimyeonku-blip.github.io/en/#person" },
-        "publisher": { "@type": "Organization", "name": "Simpleet" },
-        "isbn": "9791169297301",
-        "numberOfPages": 454,
-        "inLanguage": "ko",
-        "url": "https://product.kyobobook.co.kr/detail/S000216066241",
-        "workExample": [
-          { "@type": "Book", "bookFormat": "https://schema.org/Paperback", "isbn": "9791169297301" },
-          { "@type": "Book", "bookFormat": "https://schema.org/EBook", "isbn": "9791169297165" }
-        ]
-      },
-      {
-        "@type": "Book",
-        "@id": "https://kimyeonku-blip.github.io/en/#book-retirement",
-        "name": "Retirement! That's Easy",
-        "alternateName": "은퇴! 그까이꺼",
-        "description": "A Retirement Strategy That Doesn't Fail — a roadmap for the first year after retirement: relationships, routines and second-act income.",
-        "bookEdition": "Korean edition",
-        "author": { "@id": "https://kimyeonku-blip.github.io/en/#person" },
-        "publisher": { "@type": "Organization", "name": "Simpleet" },
-        "isbn": "9791169297622",
-        "numberOfPages": 336,
-        "inLanguage": "ko",
-        "url": "https://product.kyobobook.co.kr/detail/S000216186377",
-        "workExample": [
-          { "@type": "Book", "bookFormat": "https://schema.org/Paperback", "isbn": "9791169297622" },
-          { "@type": "Book", "bookFormat": "https://schema.org/EBook", "isbn": "9791169297639" }
-        ]
+      "sameAs": [
+        "https://www.youtube.com/@kimyeonku",
+        "https://blog.naver.com/rick0907",
+        "https://www.aladin.co.kr/author/wauthor_overview.aspx?AuthorSearch=%4010155779",
+        "https://kimyeonku-blip.github.io/",
+        "https://x.com/yeonku_kim",
+        "https://ameblo.jp/ejlove09/",
+        "https://medium.com/@kimyeonku",
+        "https://www.linkedin.com/in/yeonku-kim",
+        "https://yeonkukim.substack.com/",
+        "https://note.com/ejlove09",
+        "https://www.sisaenews.com/news/articleView.html?idxno=12318",
+        "https://www.seniortimes.kr/news/articleView.html?idxno=3012358",
+        "https://cheonanseniortimes.kr/news/view.php?no=941",
+        "https://senioredupro.com/%ED%87%B4%EC%A7%81-%ED%9B%84-%EC%B2%AB-1%EB%85%84-3%EA%B0%80%EC%A7%80-%EC%9D%80%ED%87%B4%EC%A0%84%EB%9E%B5/"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://kimyeonku-blip.github.io/#website",
+      "name": "김연구 작가 공식 홈페이지",
+      "alternateName": "그까이꺼 시리즈",
+      "url": "https://kimyeonku-blip.github.io/",
+      "inLanguage": "ko",
+      "publisher": {
+        "@id": "https://kimyeonku-blip.github.io/en/#person"
       }
-    ]
-  }
+    },
+    {
+      "@type": "Book",
+      "@id": "https://kimyeonku-blip.github.io/en/#book-job",
+      "name": "Job! That's Easy",
+      "alternateName": "취업! 그까이꺼",
+      "description": "The Complete Guide to Getting Hired in the AI Era — a hands-on playbook for resumes, interviews and career moves.",
+      "bookEdition": "Korean edition",
+      "author": {
+        "@id": "https://kimyeonku-blip.github.io/en/#person"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Simpleet"
+      },
+      "isbn": "9791169297301",
+      "numberOfPages": 454,
+      "inLanguage": "ko",
+      "url": "https://product.kyobobook.co.kr/detail/S000216066241",
+      "workExample": [
+        {
+          "@type": "Book",
+          "bookFormat": "https://schema.org/Paperback",
+          "isbn": "9791169297301"
+        },
+        {
+          "@type": "Book",
+          "bookFormat": "https://schema.org/EBook",
+          "isbn": "9791169297165"
+        }
+      ]
+    },
+    {
+      "@type": "Book",
+      "@id": "https://kimyeonku-blip.github.io/en/#book-retirement",
+      "name": "Retirement! That's Easy",
+      "alternateName": "은퇴! 그까이꺼",
+      "description": "A Retirement Strategy That Doesn't Fail — a roadmap for the first year after retirement: relationships, routines and second-act income.",
+      "bookEdition": "Korean edition",
+      "author": {
+        "@id": "https://kimyeonku-blip.github.io/en/#person"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Simpleet"
+      },
+      "isbn": "9791169297622",
+      "numberOfPages": 336,
+      "inLanguage": "ko",
+      "url": "https://product.kyobobook.co.kr/detail/S000216186377",
+      "workExample": [
+        {
+          "@type": "Book",
+          "bookFormat": "https://schema.org/Paperback",
+          "isbn": "9791169297622"
+        },
+        {
+          "@type": "Book",
+          "bookFormat": "https://schema.org/EBook",
+          "isbn": "9791169297639"
+        }
+      ]
+    }
+  ]
+}
   </script>
   <script data-goatcounter="https://kimyeonku.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
@@ -408,7 +486,10 @@
     <!-- Hero -->
     <section class="hero" aria-label="About the author">
       <div class="hero-photo">
-        <img src="../assets/author-profile.png" alt="Portrait of author Yeonku Kim" width="400" height="400" />
+        <picture>
+          <source srcset="../assets/author-profile.webp" type="image/webp" />
+          <img src="../assets/author-profile.png" alt="Portrait of author Yeonku Kim" width="400" height="400" fetchpriority="high" />
+        </picture>
       </div>
       <div class="hero-copy">
         <p class="eyebrow">Official Author Site · That's Easy Series</p>
@@ -419,9 +500,9 @@
           Adjunct Professor · Advisory Member, Mid-career &amp; Senior Employment Council
         </p>
         <div class="cta">
-          <a class="btn btn-navy" href="https://www.youtube.com/@kimyeonku" target="_blank" rel="noopener">Watch on YouTube</a>
-          <a class="btn btn-outline" href="#free-pdf">Free PDF Checklists</a>
-          <a class="btn btn-outline" href="../">Korean Home</a>
+          <a class="btn btn-navy" href="#free-pdf">Free PDF Checklists</a>
+          <a class="btn btn-outline" href="https://yeonkukim.substack.com/" target="_blank" rel="noopener">Substack · Free 12-Page PDF</a>
+          <a class="btn btn-outline" href="https://www.youtube.com/@kimyeonku" target="_blank" rel="noopener">Watch on YouTube</a>
         </div>
       </div>
     </section>
@@ -523,6 +604,14 @@
             <span class="pdf-meta">1 page · A4 · PDF</span>
           </div>
         </div>
+        <div class="substack-box">
+          <div class="substack-copy">
+            <p class="substack-kicker">SUBSTACK NEWSLETTER · FREE</p>
+            <h3>Free 12-page English summary (PDF)</h3>
+            <p>Subscribe to <strong>Hiring &amp; Life After 50</strong> on Substack and the subscriber welcome email sends you the 12-page English summary of both books.</p>
+          </div>
+          <a class="btn btn-gold" href="https://yeonkukim.substack.com/" target="_blank" rel="noopener">Subscribe on Substack →</a>
+        </div>
         <div class="diag-cta">
           <div>
             <p class="diag-kicker">1-MINUTE SELF-CHECK · NEW</p>
@@ -546,14 +635,20 @@
       </div>
       <div class="video-grid">
         <div>
-          <div class="video-embed">
-            <iframe src="https://www.youtube-nocookie.com/embed/QIH56aPZkLg" title="How a 20-year recruiter filters out AI-written resumes in 3 seconds" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          <div class="video-embed video-facade" data-video="QIH56aPZkLg" data-title="How a 20-year recruiter filters out AI-written resumes in 3 seconds">
+            <button type="button" class="video-play" aria-label="Play video: How a 20-year recruiter filters out AI-written resumes in 3 seconds">
+              <img src="https://i.ytimg.com/vi/QIH56aPZkLg/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
+              <span class="play-icon" aria-hidden="true">&#9654;</span>
+            </button>
           </div>
           <p class="video-cap"><a href="https://www.youtube.com/watch?v=QIH56aPZkLg" target="_blank" rel="noopener">[Career] How a 20-year recruiter filters out AI-written resumes in 3 seconds</a></p>
         </div>
         <div>
-          <div class="video-embed">
-            <iframe src="https://www.youtube-nocookie.com/embed/JdJaGWdSDeA" title="First year after retirement in your 50s: 3 things that break before your money" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+          <div class="video-embed video-facade" data-video="JdJaGWdSDeA" data-title="First year after retirement in your 50s: 3 things that break before your money">
+            <button type="button" class="video-play" aria-label="Play video: First year after retirement in your 50s: 3 things that break before your money">
+              <img src="https://i.ytimg.com/vi/JdJaGWdSDeA/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
+              <span class="play-icon" aria-hidden="true">&#9654;</span>
+            </button>
           </div>
           <p class="video-cap"><a href="https://www.youtube.com/watch?v=JdJaGWdSDeA" target="_blank" rel="noopener">[Retirement] First year after retirement in your 50s: 3 things that break before your money</a></p>
         </div>
@@ -584,6 +679,16 @@
           <h3>[Expert Column] Why companies now pick the person who verifies AI's answers over the person who uses AI well</h3>
           <p class="press-desc">Employers are shifting from ‘can you use AI?’ to ‘can you verify AI's answers?’ — setting the criteria, asking what candidates corrected, and the basics job seekers should build.</p>
           <p class="press-more">Read the column →</p>
+        </a>
+        <a class="card press-card" href="https://www.seniortimes.kr/news/articleView.html?idxno=3012358" target="_blank" rel="noopener">
+          <span class="press-top">
+            <span class="badge badge-gold">Senior Times</span>
+            <span class="badge">Front Page · Top Story #1</span>
+            <span class="press-date">2026-12-29 · Column by Yeonku Kim</span>
+          </span>
+          <h3>You can put down the business card after retirement — but don’t erase your career: 3 redesign principles people in their 50s miss</h3>
+          <p class="press-desc">How to rewrite your career through the problems you have solved rather than your job title, the three-layer second-act income structure, and a redesigned daily timetable — three principles for the second act.</p>
+          <p class="press-more">Read the article →</p>
         </a>
         <a class="card press-card" href="https://cheonanseniortimes.kr/news/view.php?no=941" target="_blank" rel="noopener">
           <span class="press-top">
@@ -625,6 +730,12 @@
       <p class="footer-brand">Yeonku Kim · That's Easy Series</p>
       <p class="footer-links">
         <a href="https://www.youtube.com/@kimyeonku" target="_blank" rel="noopener">YouTube @kimyeonku</a>
+        · <a href="https://yeonkukim.substack.com/" target="_blank" rel="noopener">Substack</a>
+        · <a href="https://medium.com/@kimyeonku" target="_blank" rel="noopener">Medium</a>
+        · <a href="https://www.linkedin.com/in/yeonku-kim" target="_blank" rel="noopener">LinkedIn</a>
+        · <a href="https://x.com/yeonku_kim" target="_blank" rel="noopener">X @yeonku_kim</a>
+        · <a href="https://ameblo.jp/ejlove09/" target="_blank" rel="noopener">Ameba</a>
+        · <a href="https://note.com/ejlove09" target="_blank" rel="noopener">note</a>
         · <a href="https://blog.naver.com/rick0907" target="_blank" rel="noopener">Naver Blog</a>
         · <a href="../">Korean Home (한국어)</a>
         · <a href="mailto:ejlove09@naver.com">Email</a>
@@ -667,6 +778,34 @@
         closeLang(d);
       });
       document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeLang(null); });
+    })();
+  </script>
+
+  <script>
+    /* P7: YouTube 클릭 재생 facade — 클릭 전에는 iframe·3rd-party 요청 0건, 클릭 시에만 nocookie iframe 주입 */
+    (function () {
+      var facades = document.querySelectorAll('.video-facade');
+      for (var i = 0; i < facades.length; i++) {
+        (function (box) {
+          var btn = box.querySelector('.video-play');
+          if (!btn) return;
+          btn.addEventListener('click', function () {
+            var id = box.getAttribute('data-video');
+            var title = box.getAttribute('data-title') || 'YouTube video';
+            var f = document.createElement('iframe');
+            f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1';
+            f.title = title;
+            f.setAttribute('allow', 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture');
+            f.setAttribute('allowfullscreen', '');
+            f.setAttribute('loading', 'eager');
+            box.innerHTML = '';
+            box.appendChild(f);
+            if (window.goatcounter && typeof window.goatcounter.count === 'function') {
+              window.goatcounter.count({ path: 'yt-play-' + id, title: 'YouTube play: ' + id, event: true });
+            }
+          });
+        })(facades[i]);
+      }
     })();
   </script>
 </body>
