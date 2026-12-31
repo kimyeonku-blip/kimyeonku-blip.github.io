@@ -331,6 +331,43 @@
       .kit-btn { font-size: 14.5px; padding: 13px 14px; }
     }
 
+
+    /* ── B2C 실무팩 4종 ── */
+    .b2c-head { margin-bottom: 22px; }
+    .b2c-head .kicker { margin: 0 0 8px; }
+    .b2c-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    .b2c-card { position: relative; display: flex; flex-direction: column; gap: 10px; padding: 26px 26px 24px; border-radius: 22px; background: var(--card); border: 1px solid var(--line); box-shadow: 0 1px 2px rgba(24, 24, 27, 0.03); text-decoration: none; color: var(--ink); overflow: hidden; transition: transform 0.15s, box-shadow 0.15s, border-color 0.15s; }
+    .b2c-card:hover { transform: translateY(-2px); box-shadow: 0 22px 44px -28px rgba(15, 23, 42, 0.45); border-color: #D8D2C4; }
+    .b2c-card.is-bundle { background: var(--navy); border-color: var(--navy); color: #fff; box-shadow: 0 30px 60px -38px rgba(15, 23, 42, 0.8); }
+    .b2c-card.is-bundle::before { content: ""; position: absolute; top: -120px; right: -90px; width: 280px; height: 280px; border-radius: 50%; background: radial-gradient(circle, rgba(217, 119, 6, 0.26) 0%, rgba(217, 119, 6, 0) 68%); pointer-events: none; }
+    .b2c-top { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+    .b2c-tag { font-size: 11.5px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); line-height: 1.4; }
+    .is-bundle .b2c-tag { color: #F5C98A; }
+    .b2c-save { display: inline-flex; align-items: center; padding: 5px 12px; border-radius: 999px; background: #B45309; color: #fff; font-size: 12.5px; font-weight: 800; letter-spacing: 0.01em; white-space: nowrap; box-shadow: 0 10px 20px -12px rgba(0, 0, 0, 0.65); }
+    .b2c-card h3 { position: relative; margin: 0; font-size: 20px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.35; color: var(--navy); }
+    .is-bundle h3 { color: #fff; }
+    .b2c-desc { position: relative; margin: 0; font-size: 14px; line-height: 1.6; color: var(--muted); flex: 1 1 auto; }
+    .is-bundle .b2c-desc { color: #D6DCE6; }
+    .b2c-edition { position: relative; align-self: flex-start; display: inline-flex; align-items: center; padding: 3px 10px; border-radius: 999px; background: #E9EEF5; color: var(--navy); font-size: 11px; font-weight: 700; letter-spacing: 0.01em; line-height: 1.5; }
+    .is-bundle .b2c-edition { background: rgba(255, 255, 255, 0.12); color: #D6DCE6; }
+    .b2c-foot { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 4px; }
+    .b2c-pricebox { display: flex; flex-direction: column; line-height: 1.2; }
+    .b2c-was { font-size: 12.5px; font-weight: 700; color: var(--muted); text-decoration: line-through; }
+    .is-bundle .b2c-was { color: #CBD5E1; }
+    .b2c-price { font-size: 22px; font-weight: 800; letter-spacing: -0.02em; color: var(--navy); }
+    .is-bundle .b2c-price { color: #fff; }
+    .b2c-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 10px 18px; border-radius: 12px; background: #B45309; color: #fff; font-size: 14.5px; font-weight: 800; white-space: nowrap; box-shadow: 0 10px 22px -14px rgba(0, 0, 0, 0.6); }
+    .b2c-card.is-bundle .b2c-btn { background: #F5C98A; color: #1E293B; box-shadow: none; }
+    @media (max-width: 760px) {
+      .b2c-grid { grid-template-columns: 1fr; gap: 14px; }
+      .b2c-card { padding: 22px 20px 20px; border-radius: 18px; }
+      .b2c-card h3 { font-size: 18.5px; }
+    }
+    @media (max-width: 400px) {
+      .b2c-foot { flex-wrap: wrap; }
+      .b2c-btn { width: 100%; }
+    }
+
     /* ── responsive ── */
     @media (max-width: 900px) {
       .book-grid { grid-template-columns: 1fr; }
@@ -729,6 +766,74 @@
           </div>
         </div>
         <p class="kit-trust">20 年以上招聘實務 · 韓國僱傭勞動部長官表彰作者</p>
+      </div>
+    </section>
+    <!-- B2C 실무팩 4종 (번들 + 3종) -->
+    <section class="sec" id="b2c-packs" aria-labelledby="b2c-title">
+      <div class="b2c-head">
+        <p class="kicker">B2C 實務包 · NEW</p>
+        <h2 id="b2c-title">職涯與退休實務包 3 種 + 全能組合包</h2>
+        <p class="lead">購買後即時下載 ZIP · 13 份實務檔案（PDF、DOCX、XLSX）</p>
+      </div>
+      <div class="b2c-grid">
+        <a class="b2c-card is-bundle" href="https://kimyeon6.gumroad.com/l/all-in-one-career-retirement-bundle" target="_blank" rel="noopener">
+          <div class="b2c-top">
+            <span class="b2c-tag">BEST VALUE · 全能組合</span>
+            <span class="b2c-save">省 33%</span>
+          </div>
+          <h3>三合一全能組合包</h3>
+          <p class="b2c-desc">面試與薪資談判包 + 退休前90天規劃表 + AI自傳改寫工作簿 — 13 份實務檔案一次擁有。</p>
+          <span class="b2c-edition">English Edition</span>
+          <div class="b2c-foot">
+            <span class="b2c-pricebox">
+              <span class="b2c-was">$36</span>
+              <span class="b2c-price">$24</span>
+            </span>
+            <span class="b2c-btn">購買組合包 →</span>
+          </div>
+        </a>
+        <a class="b2c-card" href="https://kimyeon6.gumroad.com/l/mid-career-interview-salary-defense-pack" target="_blank" rel="noopener">
+          <div class="b2c-top">
+            <span class="b2c-tag">第1號 · 面試與薪資</span>
+          </div>
+          <h3>中年轉職面試與薪資談判防禦包</h3>
+          <p class="b2c-desc">淘汰回答30例變合格回答 · 薪資談判腳本12情境 · 自動計算 Excel — 5 份。</p>
+          <span class="b2c-edition">English Edition</span>
+          <div class="b2c-foot">
+            <span class="b2c-pricebox">
+              <span class="b2c-price">$15</span>
+            </span>
+            <span class="b2c-btn">立即購買 →</span>
+          </div>
+        </a>
+        <a class="b2c-card" href="https://kimyeon6.gumroad.com/l/90-day-retirement-year-one-planner" target="_blank" rel="noopener">
+          <div class="b2c-top">
+            <span class="b2c-tag">第2號 · 退休準備</span>
+          </div>
+          <h3>退休前90天與第一年生存規劃表</h3>
+          <p class="b2c-desc">D-90 至 D+365 檢查清單 · 週計畫表 · 固定支出可撐月數計算 — 4 份。</p>
+          <span class="b2c-edition">English Edition</span>
+          <div class="b2c-foot">
+            <span class="b2c-pricebox">
+              <span class="b2c-price">$12</span>
+            </span>
+            <span class="b2c-btn">立即購買 →</span>
+          </div>
+        </a>
+        <a class="b2c-card" href="https://kimyeon6.gumroad.com/l/ai-cover-letter-rewriting-workbook" target="_blank" rel="noopener">
+          <div class="b2c-top">
+            <span class="b2c-tag">第3號 · AI 自傳</span>
+          </div>
+          <h3>AI 自傳「合格句子」改寫工作簿</h3>
+          <p class="b2c-desc">25 組 Before/After 句型 · 15 個 AI 驗證提示 · 1 頁應徵動機設計 — 4 份。</p>
+          <span class="b2c-edition">English Edition</span>
+          <div class="b2c-foot">
+            <span class="b2c-pricebox">
+              <span class="b2c-price">$9</span>
+            </span>
+            <span class="b2c-btn">立即購買 →</span>
+          </div>
+        </a>
       </div>
     </section>
 
