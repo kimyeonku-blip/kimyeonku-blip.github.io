@@ -341,6 +341,43 @@
       .kit-btn { font-size: 14.5px; padding: 13px 14px; }
     }
 
+
+    /* ── B2C 실무팩 4종 ── */
+    .b2c-head { margin-bottom: 22px; }
+    .b2c-head .kicker { margin: 0 0 8px; }
+    .b2c-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+    .b2c-card { position: relative; display: flex; flex-direction: column; gap: 10px; padding: 26px 26px 24px; border-radius: 22px; background: var(--card); border: 1px solid var(--line); box-shadow: 0 1px 2px rgba(24, 24, 27, 0.03); text-decoration: none; color: var(--ink); overflow: hidden; transition: transform 0.15s, box-shadow 0.15s, border-color 0.15s; }
+    .b2c-card:hover { transform: translateY(-2px); box-shadow: 0 22px 44px -28px rgba(15, 23, 42, 0.45); border-color: #D8D2C4; }
+    .b2c-card.is-bundle { background: var(--navy); border-color: var(--navy); color: #fff; box-shadow: 0 30px 60px -38px rgba(15, 23, 42, 0.8); }
+    .b2c-card.is-bundle::before { content: ""; position: absolute; top: -120px; right: -90px; width: 280px; height: 280px; border-radius: 50%; background: radial-gradient(circle, rgba(217, 119, 6, 0.26) 0%, rgba(217, 119, 6, 0) 68%); pointer-events: none; }
+    .b2c-top { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+    .b2c-tag { font-size: 11.5px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); line-height: 1.4; }
+    .is-bundle .b2c-tag { color: #F5C98A; }
+    .b2c-save { display: inline-flex; align-items: center; padding: 5px 12px; border-radius: 999px; background: #B45309; color: #fff; font-size: 12.5px; font-weight: 800; letter-spacing: 0.01em; white-space: nowrap; box-shadow: 0 10px 20px -12px rgba(0, 0, 0, 0.65); }
+    .b2c-card h3 { position: relative; margin: 0; font-size: 20px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.35; color: var(--navy); }
+    .is-bundle h3 { color: #fff; }
+    .b2c-desc { position: relative; margin: 0; font-size: 14px; line-height: 1.6; color: var(--muted); flex: 1 1 auto; }
+    .is-bundle .b2c-desc { color: #D6DCE6; }
+    .b2c-edition { position: relative; align-self: flex-start; display: inline-flex; align-items: center; padding: 3px 10px; border-radius: 999px; background: #E9EEF5; color: var(--navy); font-size: 11px; font-weight: 700; letter-spacing: 0.01em; line-height: 1.5; }
+    .is-bundle .b2c-edition { background: rgba(255, 255, 255, 0.12); color: #D6DCE6; }
+    .b2c-foot { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 4px; }
+    .b2c-pricebox { display: flex; flex-direction: column; line-height: 1.2; }
+    .b2c-was { font-size: 12.5px; font-weight: 700; color: var(--muted); text-decoration: line-through; }
+    .is-bundle .b2c-was { color: #CBD5E1; }
+    .b2c-price { font-size: 22px; font-weight: 800; letter-spacing: -0.02em; color: var(--navy); }
+    .is-bundle .b2c-price { color: #fff; }
+    .b2c-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 10px 18px; border-radius: 12px; background: #B45309; color: #fff; font-size: 14.5px; font-weight: 800; white-space: nowrap; box-shadow: 0 10px 22px -14px rgba(0, 0, 0, 0.6); }
+    .b2c-card.is-bundle .b2c-btn { background: #F5C98A; color: #1E293B; box-shadow: none; }
+    @media (max-width: 760px) {
+      .b2c-grid { grid-template-columns: 1fr; gap: 14px; }
+      .b2c-card { padding: 22px 20px 20px; border-radius: 18px; }
+      .b2c-card h3 { font-size: 18.5px; }
+    }
+    @media (max-width: 400px) {
+      .b2c-foot { flex-wrap: wrap; }
+      .b2c-btn { width: 100%; }
+    }
+
     /* ── 반응형 ── */
     @media (max-width: 900px) {
       .book-grid { grid-template-columns: 1fr; }
@@ -694,6 +731,70 @@
           </div>
         </div>
         <p class="kit-trust">20년+ 채용 실무 · 고용노동부 장관 표창 저자</p>
+      </div>
+    </section>
+    <!-- B2C 실무팩 4종 (번들 + 3종) -->
+    <section class="sec" id="b2c-packs" aria-labelledby="b2c-title">
+      <div class="b2c-head">
+        <p class="kicker">B2C 실무팩 · NEW</p>
+        <h2 id="b2c-title">취업·면접·퇴직·자소서 — B2C 실무팩 3종 + 올인원 번들</h2>
+        <p class="lead">구매 즉시 ZIP 다운로드 · 실무 파일 13개(PDF · DOCX · XLSX) · 개별 구매 46,000원 → 번들 29,000원</p>
+      </div>
+      <div class="b2c-grid">
+        <a class="b2c-card is-bundle" href="https://litt.ly/ejlove09/sale/LC6m9cX" target="_blank" rel="noopener">
+          <div class="b2c-top">
+            <span class="b2c-tag">BEST VALUE · 올인원 번들</span>
+            <span class="b2c-save">37% 할인</span>
+          </div>
+          <h3>실무팩 3종 올인원 번들</h3>
+          <p class="b2c-desc">면접·연봉 방어팩 + 퇴직 90일 플래너 + AI 자소서 리라이팅 — 실무 파일 13개를 한 번에.</p>
+          <div class="b2c-foot">
+            <span class="b2c-pricebox">
+              <span class="b2c-was">46,000원</span>
+              <span class="b2c-price">29,000원</span>
+            </span>
+            <span class="b2c-btn">번들 구매하기 →</span>
+          </div>
+        </a>
+        <a class="b2c-card" href="https://litt.ly/ejlove09/sale/ZraVIQp" target="_blank" rel="noopener">
+          <div class="b2c-top">
+            <span class="b2c-tag">1호 · 면접·연봉</span>
+          </div>
+          <h3>4050 재취업 면접·연봉 협상 방어팩</h3>
+          <p class="b2c-desc">탈락 답변 30선 · 연봉 협상 스크립트 12상황 · 자동 계산 엑셀 — 5개 파일.</p>
+          <div class="b2c-foot">
+            <span class="b2c-pricebox">
+              <span class="b2c-price">19,000원</span>
+            </span>
+            <span class="b2c-btn">구매하기 →</span>
+          </div>
+        </a>
+        <a class="b2c-card" href="https://litt.ly/ejlove09/sale/rKb1wpP" target="_blank" rel="noopener">
+          <div class="b2c-top">
+            <span class="b2c-tag">2호 · 퇴직 준비</span>
+          </div>
+          <h3>퇴직 전 90일·첫 1년 생존 플래너</h3>
+          <p class="b2c-desc">D-90~D+365 체크리스트 · 주간 플래너 · 고정비 생존기간 계산기 — 4개 파일.</p>
+          <div class="b2c-foot">
+            <span class="b2c-pricebox">
+              <span class="b2c-price">15,000원</span>
+            </span>
+            <span class="b2c-btn">구매하기 →</span>
+          </div>
+        </a>
+        <a class="b2c-card" href="https://litt.ly/ejlove09/sale/33rUrPD" target="_blank" rel="noopener">
+          <div class="b2c-top">
+            <span class="b2c-tag">3호 · AI 자소서</span>
+          </div>
+          <h3>AI 자소서 ‘합격 문장’ 리라이팅 워크북</h3>
+          <p class="b2c-desc">리라이팅 25패턴 · 검증 프롬프트 15선 · 1장 지원동기 설계도 — 4개 파일.</p>
+          <div class="b2c-foot">
+            <span class="b2c-pricebox">
+              <span class="b2c-price">12,000원</span>
+            </span>
+            <span class="b2c-btn">구매하기 →</span>
+          </div>
+        </a>
       </div>
     </section>
 
