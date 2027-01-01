@@ -262,7 +262,7 @@
     }
 
     /* ── press ── */
-    .press-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .press-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
     .press-card { display: flex; flex-direction: column; gap: 10px; text-decoration: none; transition: transform 0.18s, box-shadow 0.18s, border-color 0.18s; }
     .press-card:hover { transform: translateY(-2px); border-color: #CBD5E1; box-shadow: 0 16px 32px -22px rgba(24, 24, 27, 0.35); }
     .press-top { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
@@ -371,6 +371,7 @@
     /* ── responsive ── */
     @media (max-width: 900px) {
       .book-grid { grid-template-columns: 1fr; }
+      .press-grid { grid-template-columns: 1fr; }
     }
     @media (max-width: 760px) {
       .hero { grid-template-columns: 1fr; gap: 18px; padding: 24px 0 24px; justify-items: start; }
@@ -424,7 +425,47 @@
     }
     .book-card h3 { font-size: 20px; }
 
+
+    /* ── 접기/펼치기 (Progressive Disclosure) ── */
+    .sec-title-row { display: flex; align-items: center; gap: 8px 14px; flex-wrap: wrap; }
+    .sec-title-row h2 { margin: 0; }
+    .disc-count { display: inline-flex; align-items: center; padding: 5px 13px; border-radius: 999px; background: #E9EEF5; border: 1px solid #CFDAEA; color: var(--navy); font-size: 12.5px; font-weight: 800; line-height: 1.45; letter-spacing: 0.01em; white-space: nowrap; }
+    .disc-count b { color: var(--gold); font-weight: 800; }
+    .disc-wrap { position: relative; }
+    .disc-wrap.is-collapsed { overflow: hidden; }
+    .disc-fade { display: none; position: absolute; left: 0; right: 0; bottom: 0; height: 96px; pointer-events: none; background: linear-gradient(180deg, rgba(250, 249, 246, 0) 0%, rgba(250, 249, 246, 0.55) 50%, rgba(250, 249, 246, 0.97) 100%); }
+    .disc-wrap.is-collapsed .disc-fade { display: block; }
+    .disc-actions { display: flex; justify-content: center; margin: 22px 0 0; }
+    .disc-actions[hidden], .disc-btn[hidden], .disc-panel[hidden] { display: none; }
+    .disc-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 12px 28px; border-radius: 999px; border: 2px solid var(--navy); background: var(--navy); color: #fff; font-family: inherit; font-size: 15.5px; font-weight: 800; letter-spacing: -0.01em; line-height: 1.3; text-align: center; cursor: pointer; -webkit-appearance: none; appearance: none; box-shadow: 0 14px 26px -14px rgba(15, 23, 42, 0.65), 0 2px 4px rgba(15, 23, 42, 0.12); transition: background 0.15s, color 0.15s, border-color 0.15s, box-shadow 0.15s, transform 0.15s; }
+    .disc-btn:hover { background: #0F172A; border-color: #0F172A; transform: translateY(-1px); box-shadow: 0 18px 30px -14px rgba(15, 23, 42, 0.7); }
+    .disc-btn:active { transform: translateY(0); }
+    .disc-btn .disc-extra { color: #F5C98A; font-weight: 800; }
+    .disc-btn .disc-arrow { font-size: 12px; line-height: 1; }
+    .disc-btn[aria-expanded="true"] { background: #fff; color: var(--navy); border-color: var(--navy); box-shadow: 0 2px 6px rgba(15, 23, 42, 0.10); }
+    .disc-btn[aria-expanded="true"] .disc-extra { color: var(--gold); }
+    .disc-btn[aria-expanded="true"]:hover { background: var(--soft); transform: translateY(-1px); }
+    .disc-detail { margin: 20px 0 0; }
+    .disc-detail .disc-actions { margin-top: 0; justify-content: flex-start; }
+    .disc-panel { margin-top: 14px; padding: 18px 20px; border: 1px solid var(--soft-line); border-radius: 14px; background: #fff; }
+    .disc-panel-label { margin: 0 0 6px; font-size: 12px; font-weight: 800; letter-spacing: 0.06em; color: var(--gold); }
+    .disc-panel-label + .disc-list { margin-top: 0; }
+    .disc-panel-label:not(:first-child) { margin-top: 16px; }
+    .disc-list { margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.65; color: var(--muted); }
+    .disc-list li { margin: 3px 0; }
+    .disc-biblio { list-style: none; margin: 0; padding: 0; font-size: 13.5px; line-height: 1.65; color: var(--muted); }
+    .disc-biblio li { margin: 6px 0 0; overflow-wrap: anywhere; }
+    .disc-biblio li:first-child { margin-top: 0; }
+    .disc-biblio strong { color: var(--navy); font-weight: 800; }
+    .disc-biblio .isbn { display: block; margin-top: 1px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.5px; color: var(--muted); }
+    @media (max-width: 760px) {
+      .disc-btn { width: 100%; max-width: 360px; padding: 12px 18px; font-size: 15px; }
+      .disc-detail .disc-actions { justify-content: center; }
+      .disc-panel { padding: 16px; }
+    }
   </style>
+  <noscript><style>.disc-panel[hidden]{display:block !important}.disc-actions{display:none !important}.disc-wrap{overflow:visible !important}.disc-fade{display:none !important}.disc-wrap .disc-body{max-height:none !important}</style></noscript>
+
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -649,17 +690,33 @@
         <p class="bio">
           韓国技術教育大学（KoreaTech）人的資源管理 博士課程<br />
           仁荷大学 経営大学院（MBA）<br />
-          兼任教授<br />
-          元・中高年雇用協議会 諮問委員<br />
-          元・官民シニア雇用協議会 専門委員<br />
-          元・新中年適合職務雇用協議会 専門委員<br />
-          元・中高年就職希望センター 外部講師
+          兼任教授
         </p>
         <p class="awards"><strong>受賞：</strong>雇用労働部長官表彰 · 中小企業中央会会長表彰 · 天安市長表彰（2回）</p>
         <div class="cta">
           <a class="btn btn-navy" href="#free-pdf">無料PDFチェックリスト</a>
           <a class="btn btn-outline" href="https://yeonkukim.substack.com/" target="_blank" rel="noopener">Substack・無料12ページ要約PDF</a>
           <a class="btn btn-outline" href="https://www.youtube.com/@kimyeonku" target="_blank" rel="noopener">YouTubeで見る</a>
+        </div>
+
+        <div class="disc-detail">
+          <div class="disc-actions">
+            <button type="button" class="disc-btn" data-disc-toggle aria-expanded="false" aria-controls="author-detail" data-more="詳細な経歴・書籍情報を見る" data-less="閉じる">詳細な経歴・書籍情報を見る <span class="disc-arrow" aria-hidden="true">&#9662;</span></button>
+          </div>
+          <div class="disc-panel" id="author-detail" hidden>
+            <p class="disc-panel-label">主な経歴</p>
+            <ul class="disc-list">
+              <li>元・中高年雇用協議会 諮問委員</li>
+              <li>元・官民シニア雇用協議会 専門委員</li>
+              <li>元・新中年適合職務雇用協議会 専門委員</li>
+              <li>元・中高年就職希望センター 外部講師</li>
+            </ul>
+            <p class="disc-panel-label">書籍書誌情報</p>
+            <ul class="disc-biblio">
+              <li><strong>『就職！大したことない』 (취업! 그까이꺼)</strong><span class="isbn">ISBN 9791169297301（紙書籍）· 9791169297165（電子書籍）</span></li>
+              <li><strong>『退職！大したことない』 (은퇴! 그까이꺼)</strong><span class="isbn">ISBN 9791169297622（紙書籍）· 9791169297639（電子書籍）</span></li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
@@ -706,7 +763,7 @@
             <p class="book-tag">キャリア編</p>
             <h3>『就職！大したことない』<span class="ko-title" lang="ko">취업! 그까이꺼</span></h3>
             <p class="book-sub">AI時代の就職 完全攻略ガイド</p>
-            <p class="book-meta">シンプレット（Simpleet）· 454ページ · 韓国語版 · 紙書籍 ₩20,000 / 電子書籍 ₩13,000<br />ISBN 9791169297301（紙書籍）· 9791169297165（電子書籍）</p>
+            <p class="book-meta">シンプレット（Simpleet）· 454ページ · 韓国語版 · 紙書籍 ₩20,000 / 電子書籍 ₩13,000</p>
             <p class="book-desc">資格や経歴を並べるのではなく、自分ならではの強みと仕事の価値を結びつける、履歴書・面接・転職の実践戦略ガイド。</p>
             <p class="book-ebook"><strong>海外の読者向け電子書籍 →</strong> RIDI または 教保 eBook でデジタル版を購入し、すぐに読み始められます。</p>
             <div class="stores">
@@ -723,7 +780,7 @@
             <p class="book-tag">退職編</p>
             <h3>『退職！大したことない』<span class="ko-title" lang="ko">은퇴! 그까이꺼</span></h3>
             <p class="book-sub">失敗しない退職戦略</p>
-            <p class="book-meta">シンプレット（Simpleet）· 336ページ · 韓国語版 · 紙書籍 ₩17,000 / 電子書籍 ₩12,000<br />ISBN 9791169297622（紙書籍）· 9791169297639（電子書籍）</p>
+            <p class="book-meta">シンプレット（Simpleet）· 336ページ · 韓国語版 · 紙書籍 ₩17,000 / 電子書籍 ₩12,000</p>
             <p class="book-desc">50代のプレ退職者と30〜40代のFIRE志向に向けた、「退職後1年目の設計」と人間関係・ルーティン・セカンドキャリア収入のロードマップ。</p>
             <p class="book-ebook"><strong>海外の読者向け電子書籍 →</strong> RIDI または 教保 eBook でデジタル版を購入し、すぐに読み始められます。</p>
             <div class="stores">
@@ -890,72 +947,83 @@
     <section class="sec" id="videos" aria-labelledby="videos-title">
       <div class="sec-head">
         <p class="kicker">03 — YouTube</p>
-        <h2 id="videos-title">注目の動画（韓国語）</h2>
+        <div class="sec-title-row">
+          <h2 id="videos-title">注目の動画（韓国語）</h2>
+          <span class="disc-count" id="videos-count">全<b>7</b>本のうち代表<b>3</b>本</span>
+        </div>
         <p class="lead">@kimyeonku チャンネルのフル尺動画。20年以上の人材・採用経験を、キャリアと退職に役立つ実践的な知見にまとめています。</p>
       </div>
-      <div class="video-grid">
-        <div>
-          <div class="video-embed video-facade" data-video="G-w-4_u_3ww" data-title="50代 退職・再就職面接で落ちる「決定的な一言」と合格の回答公式｜韓国 就職20年 キム・ヨンク">
-            <button type="button" class="video-play" aria-label="動画を再生: 50代 退職・再就職面接で落ちる「決定的な一言」と合格の回答公式｜韓国 就職20年 キム・ヨンク">
-              <img src="https://i.ytimg.com/vi/G-w-4_u_3ww/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
-              <span class="play-icon" aria-hidden="true">&#9654;</span>
-            </button>
+      <div class="disc-wrap" data-disc="video" data-state="closed" data-peek="96">
+        <div class="disc-body" id="video-list">
+        <div class="video-grid">
+          <div data-keep>
+            <div class="video-embed video-facade" data-video="G-w-4_u_3ww" data-title="50代 退職・再就職面接で落ちる「決定的な一言」と合格の回答公式｜韓国 就職20年 キム・ヨンク">
+              <button type="button" class="video-play" aria-label="動画を再生: 50代 退職・再就職面接で落ちる「決定的な一言」と合格の回答公式｜韓国 就職20年 キム・ヨンク">
+                <img src="https://i.ytimg.com/vi/G-w-4_u_3ww/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
+                <span class="play-icon" aria-hidden="true">&#9654;</span>
+              </button>
+            </div>
+            <p class="video-cap"><a href="https://www.youtube.com/watch?v=G-w-4_u_3ww" target="_blank" rel="noopener">【就職】50代 退職・再就職面接で落ちる「決定的な一言」と合格の回答公式｜韓国 就職20年 キム・ヨンク</a></p>
           </div>
-          <p class="video-cap"><a href="https://www.youtube.com/watch?v=G-w-4_u_3ww" target="_blank" rel="noopener">【就職】50代 退職・再就職面接で落ちる「決定的な一言」と合格の回答公式｜韓国 就職20年 キム・ヨンク</a></p>
-        </div>
-        <div>
-          <div class="video-embed video-facade" data-video="QIH56aPZkLg" data-title="採用歴20年の担当者が、AIが書いた履歴書を3秒で見抜く方法">
-            <button type="button" class="video-play" aria-label="動画を再生: 採用歴20年の担当者が、AIが書いた履歴書を3秒で見抜く方法">
-              <img src="https://i.ytimg.com/vi/QIH56aPZkLg/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
-              <span class="play-icon" aria-hidden="true">&#9654;</span>
-            </button>
+          <div data-keep>
+            <div class="video-embed video-facade" data-video="QIH56aPZkLg" data-title="採用歴20年の担当者が、AIが書いた履歴書を3秒で見抜く方法">
+              <button type="button" class="video-play" aria-label="動画を再生: 採用歴20年の担当者が、AIが書いた履歴書を3秒で見抜く方法">
+                <img src="https://i.ytimg.com/vi/QIH56aPZkLg/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
+                <span class="play-icon" aria-hidden="true">&#9654;</span>
+              </button>
+            </div>
+            <p class="video-cap"><a href="https://www.youtube.com/watch?v=QIH56aPZkLg" target="_blank" rel="noopener">【就職】採用歴20年の担当者が AI が書いた履歴書を3秒で見抜く方法</a></p>
           </div>
-          <p class="video-cap"><a href="https://www.youtube.com/watch?v=QIH56aPZkLg" target="_blank" rel="noopener">【就職】採用歴20年の担当者が AI が書いた履歴書を3秒で見抜く方法</a></p>
-        </div>
-        <div>
-          <div class="video-embed video-facade" data-video="JdJaGWdSDeA" data-title="50代の退職後1年目、お金よりも先に崩れる3つのこと">
-            <button type="button" class="video-play" aria-label="動画を再生: 50代の退職後1年目、お金よりも先に崩れる3つのこと">
-              <img src="https://i.ytimg.com/vi/JdJaGWdSDeA/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
-              <span class="play-icon" aria-hidden="true">&#9654;</span>
-            </button>
+          <div data-keep>
+            <div class="video-embed video-facade" data-video="JdJaGWdSDeA" data-title="50代の退職後1年目、お金よりも先に崩れる3つのこと">
+              <button type="button" class="video-play" aria-label="動画を再生: 50代の退職後1年目、お金よりも先に崩れる3つのこと">
+                <img src="https://i.ytimg.com/vi/JdJaGWdSDeA/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
+                <span class="play-icon" aria-hidden="true">&#9654;</span>
+              </button>
+            </div>
+            <p class="video-cap"><a href="https://www.youtube.com/watch?v=JdJaGWdSDeA" target="_blank" rel="noopener">【退職】50代の退職後1年目、お金よりも先に崩れる3つのこと</a></p>
           </div>
-          <p class="video-cap"><a href="https://www.youtube.com/watch?v=JdJaGWdSDeA" target="_blank" rel="noopener">【退職】50代の退職後1年目、お金よりも先に崩れる3つのこと</a></p>
         </div>
+        <p class="cc-line"><span class="cc-badge">CC</span> <strong>プレーヤーで字幕を利用可能：</strong> English / 日本語 / 繁體中文 — YouTube の動画設定で字幕（CC）をオンにしてください。</p>
+        <div class="shorts-band disc-extra-item">
+          <h3 class="shorts-title"><span class="shorts-pill" aria-hidden="true">SHORTS</span>ショート · 1分で要点</h3>
+          <div class="shorts-grid">
+            <a class="shorts-card" href="https://www.youtube.com/shorts/AWB0bCh-b6E" target="_blank" rel="noopener" aria-label="ショートを再生: 転職の希望年収「社内規定」と言うと損" title="転職の希望年収「社内規定」と言うと損">
+              <img src="https://i.ytimg.com/vi/AWB0bCh-b6E/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
+              <span class="shorts-shade" aria-hidden="true"></span>
+              <span class="shorts-badge">SHORTS</span>
+              <span class="shorts-play" aria-hidden="true">&#9654;</span>
+              <span class="shorts-cap">転職の希望年収「社内規定」と言うと損</span>
+            </a>
+            <a class="shorts-card" href="https://www.youtube.com/shorts/y_V3hhc7L50" target="_blank" rel="noopener" aria-label="ショートを再生: 4050 面接、この一言で即不採用" title="4050 面接、この一言で即不採用">
+              <img src="https://i.ytimg.com/vi/y_V3hhc7L50/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
+              <span class="shorts-shade" aria-hidden="true"></span>
+              <span class="shorts-badge">SHORTS</span>
+              <span class="shorts-play" aria-hidden="true">&#9654;</span>
+              <span class="shorts-cap">4050 面接、この一言で即不採用</span>
+            </a>
+            <a class="shorts-card" href="https://www.youtube.com/shorts/dXPK2G3UDw4" target="_blank" rel="noopener" aria-label="ショートを再生: 退職後に崩れる3つのこと" title="退職後に崩れる3つのこと">
+              <img src="https://i.ytimg.com/vi/dXPK2G3UDw4/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
+              <span class="shorts-shade" aria-hidden="true"></span>
+              <span class="shorts-badge">SHORTS</span>
+              <span class="shorts-play" aria-hidden="true">&#9654;</span>
+              <span class="shorts-cap">退職後に崩れる3つのこと</span>
+            </a>
+            <a class="shorts-card" href="https://www.youtube.com/shorts/OMNIBiK-y5Q" target="_blank" rel="noopener" aria-label="ショートを再生: AI履歴書を3行で" title="AI履歴書を3行で">
+              <img src="https://i.ytimg.com/vi/OMNIBiK-y5Q/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
+              <span class="shorts-shade" aria-hidden="true"></span>
+              <span class="shorts-badge">SHORTS</span>
+              <span class="shorts-play" aria-hidden="true">&#9654;</span>
+              <span class="shorts-cap">AI履歴書を3行で</span>
+            </a>
+          </div>
+          <p class="shorts-foot"><a class="btn btn-navy" href="https://www.youtube.com/@kimyeonku?sub_confirmation=1" target="_blank" rel="noopener">チャンネル登録 →</a></p>
+        </div>
+        </div>
+        <div class="disc-fade" aria-hidden="true"></div>
       </div>
-      <p class="cc-line"><span class="cc-badge">CC</span> <strong>プレーヤーで字幕を利用可能：</strong> English / 日本語 / 繁體中文 — YouTube の動画設定で字幕（CC）をオンにしてください。</p>
-      <div class="shorts-band">
-        <h3 class="shorts-title"><span class="shorts-pill" aria-hidden="true">SHORTS</span>ショート · 1分で要点</h3>
-        <div class="shorts-grid">
-          <a class="shorts-card" href="https://www.youtube.com/shorts/AWB0bCh-b6E" target="_blank" rel="noopener" aria-label="ショートを再生: 転職の希望年収「社内規定」と言うと損" title="転職の希望年収「社内規定」と言うと損">
-            <img src="https://i.ytimg.com/vi/AWB0bCh-b6E/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
-            <span class="shorts-shade" aria-hidden="true"></span>
-            <span class="shorts-badge">SHORTS</span>
-            <span class="shorts-play" aria-hidden="true">&#9654;</span>
-            <span class="shorts-cap">転職の希望年収「社内規定」と言うと損</span>
-          </a>
-          <a class="shorts-card" href="https://www.youtube.com/shorts/y_V3hhc7L50" target="_blank" rel="noopener" aria-label="ショートを再生: 4050 面接、この一言で即不採用" title="4050 面接、この一言で即不採用">
-            <img src="https://i.ytimg.com/vi/y_V3hhc7L50/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
-            <span class="shorts-shade" aria-hidden="true"></span>
-            <span class="shorts-badge">SHORTS</span>
-            <span class="shorts-play" aria-hidden="true">&#9654;</span>
-            <span class="shorts-cap">4050 面接、この一言で即不採用</span>
-          </a>
-          <a class="shorts-card" href="https://www.youtube.com/shorts/dXPK2G3UDw4" target="_blank" rel="noopener" aria-label="ショートを再生: 退職後に崩れる3つのこと" title="退職後に崩れる3つのこと">
-            <img src="https://i.ytimg.com/vi/dXPK2G3UDw4/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
-            <span class="shorts-shade" aria-hidden="true"></span>
-            <span class="shorts-badge">SHORTS</span>
-            <span class="shorts-play" aria-hidden="true">&#9654;</span>
-            <span class="shorts-cap">退職後に崩れる3つのこと</span>
-          </a>
-          <a class="shorts-card" href="https://www.youtube.com/shorts/OMNIBiK-y5Q" target="_blank" rel="noopener" aria-label="ショートを再生: AI履歴書を3行で" title="AI履歴書を3行で">
-            <img src="https://i.ytimg.com/vi/OMNIBiK-y5Q/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
-            <span class="shorts-shade" aria-hidden="true"></span>
-            <span class="shorts-badge">SHORTS</span>
-            <span class="shorts-play" aria-hidden="true">&#9654;</span>
-            <span class="shorts-cap">AI履歴書を3行で</span>
-          </a>
-        </div>
-        <p class="shorts-foot"><a class="btn btn-navy" href="https://www.youtube.com/@kimyeonku?sub_confirmation=1" target="_blank" rel="noopener">チャンネル登録 →</a></p>
+      <div class="disc-actions" hidden>
+        <button type="button" class="disc-btn" data-disc-btn="video" aria-expanded="false" aria-controls="video-list" data-more="全7本の動画を見る" data-extra="(+4本)" data-less="閉じる">全7本の動画を見る <span class="disc-extra">(+4本)</span> <span class="disc-arrow" aria-hidden="true">&#9662;</span></button>
       </div>
     </section>
 
@@ -963,57 +1031,66 @@
     <section class="sec" id="press" aria-labelledby="press-title">
       <div class="sec-head">
         <p class="kicker">04 — メディア</p>
-        <h2 id="press-title">メディア掲載・寄稿</h2>
+        <div class="sec-title-row">
+          <h2 id="press-title">メディア掲載・寄稿</h2>
+          <span class="disc-count" id="press-count">全<b>5</b>件のうち最新<b>3</b>件</span>
+        </div>
         <p class="lead">韓国メディアに掲載された記事と寄稿の一部です。</p>
       </div>
-      <div class="press-grid">
-        <a class="card press-card" href="https://yehavha.com/column/kim-yeonku-verifiable-career-record-ai-cover-letter" target="_blank" rel="noopener">
-          <span class="press-top">
-            <span class="badge badge-gold">YEHAVHA NEWS</span>
-            <span class="badge">NEXUS COLUMN</span>
-            <span class="press-date">2026-12-30 · キム・ヨンク コラム</span>
-          </span>
-          <h3>AIが書いた『完璧な自己PR書』の時代、20年の採用担当者が中高年の応募者から本当に確かめること</h3>
-          <p class="press-desc">AIが文章を代わりに書く時代ほど、採用の重みは「言葉」から「記録」へ移る — 固有名詞・数字・失敗の段落、3つの枠で整理する問題解決の記録、AIを整える道具にだけ使う30分の点検まで解説。</p>
-          <p class="press-more">コラムを読む →</p>
-        </a>
-        <a class="card press-card" href="https://www.sisaenews.com/news/articleView.html?idxno=12318" target="_blank" rel="noopener">
-          <span class="press-top">
-            <span class="badge badge-gold">Sisa Economy News</span>
-            <span class="press-date">2026-12-29 · 専門家コラム</span>
-          </span>
-          <h3>[専門家コラム] AIをうまく使う人より『AIの答えを検証できる人』が先に選ばれる理由</h3>
-          <p class="press-desc">企業が求める力は「AIを使えるか」から「AIの答えを検証できるか」へ移っています — 基準を立てる力、「何を直したか」を問う面接、求職者と大学が備えるべき基礎力まで解説しました。</p>
-          <p class="press-more">コラムを読む →</p>
-        </a>
-        <a class="card press-card" href="https://www.seniortimes.kr/news/articleView.html?idxno=3012358" target="_blank" rel="noopener">
-          <span class="press-top">
-            <span class="badge badge-gold">Senior Times</span>
-            <span class="badge">一面トップ記事</span>
-            <span class="press-date">2026-12-29 · キム・ヨンク寄稿</span>
-          </span>
-          <h3>退職後「名刺」は手放しても「キャリア」まで消すな — 50代が見落とす再設計の3原則</h3>
-          <p class="press-desc">肩書きではなく「解決した問題」でキャリアを書き直す方法、第二の収入の3層構造、一日の時間割の再設計まで — 中高年のセカンドステージの3原則を解説。</p>
-          <p class="press-more">記事を読む →</p>
-        </a>
-        <a class="card press-card" href="https://cheonanseniortimes.kr/news/view.php?no=941" target="_blank" rel="noopener">
-          <span class="press-top">
-            <span class="badge">Cheonan Senior Times</span>
-            <span class="press-date">2026-12-27 · おすすめ図書</span>
-          </span>
-          <h3>著者キム・ヨンク · 大したことないシリーズ（おすすめ図書）</h3>
-          <p class="press-desc">『就職！大したことない』『退職！大したことない』の2冊がおすすめ図書として紹介されました。</p>
-          <p class="press-more">記事を読む →</p>
-        </a>
-        <a class="card press-card" href="https://senioredupro.com/%ED%87%B4%EC%A7%81-%ED%9B%84-%EC%B2%AB-1%EB%85%84-3%EA%B0%80%EC%A7%80-%EC%9D%80%ED%87%B4%EC%A0%84%EB%9E%B5/" target="_blank" rel="noopener">
-          <span class="press-top">
-            <span class="badge badge-gold">Senior Edu Pro</span>
-            <span class="press-date">2026-12-28 · コラム寄稿</span>
-          </span>
-          <h3>退職後1年目、預金口座より先に整えたい3つのこと</h3>
-          <p class="press-desc">退職後1年目を守る3つの基準 — 毎日の生活の構造、人間関係、セカンドキャリアの収入。</p>
-          <p class="press-more">コラムを読む →</p>
-        </a>
+      <div class="disc-wrap" data-disc="press" data-state="closed" data-peek="96">
+        <div class="disc-body press-grid" id="press-list">
+          <a class="card press-card" data-keep href="https://yehavha.com/column/kim-yeonku-verifiable-career-record-ai-cover-letter" target="_blank" rel="noopener">
+            <span class="press-top">
+              <span class="badge badge-gold">YEHAVHA NEWS</span>
+              <span class="badge">NEXUS COLUMN</span>
+              <span class="press-date">2026-12-30 · キム・ヨンク コラム</span>
+            </span>
+            <h3>AIが書いた『完璧な自己PR書』の時代、20年の採用担当者が中高年の応募者から本当に確かめること</h3>
+            <p class="press-desc">AIが文章を代わりに書く時代ほど、採用の重みは「言葉」から「記録」へ移る — 固有名詞・数字・失敗の段落、3つの枠で整理する問題解決の記録、AIを整える道具にだけ使う30分の点検まで解説。</p>
+            <p class="press-more">コラムを読む →</p>
+          </a>
+          <a class="card press-card" data-keep href="https://www.sisaenews.com/news/articleView.html?idxno=12318" target="_blank" rel="noopener">
+            <span class="press-top">
+              <span class="badge badge-gold">Sisa Economy News</span>
+              <span class="press-date">2026-12-29 · 専門家コラム</span>
+            </span>
+            <h3>[専門家コラム] AIをうまく使う人より『AIの答えを検証できる人』が先に選ばれる理由</h3>
+            <p class="press-desc">企業が求める力は「AIを使えるか」から「AIの答えを検証できるか」へ移っています — 基準を立てる力、「何を直したか」を問う面接、求職者と大学が備えるべき基礎力まで解説しました。</p>
+            <p class="press-more">コラムを読む →</p>
+          </a>
+          <a class="card press-card" data-keep href="https://www.seniortimes.kr/news/articleView.html?idxno=3012358" target="_blank" rel="noopener">
+            <span class="press-top">
+              <span class="badge badge-gold">Senior Times</span>
+              <span class="badge">一面トップ記事</span>
+              <span class="press-date">2026-12-29 · キム・ヨンク寄稿</span>
+            </span>
+            <h3>退職後「名刺」は手放しても「キャリア」まで消すな — 50代が見落とす再設計の3原則</h3>
+            <p class="press-desc">肩書きではなく「解決した問題」でキャリアを書き直す方法、第二の収入の3層構造、一日の時間割の再設計まで — 中高年のセカンドステージの3原則を解説。</p>
+            <p class="press-more">記事を読む →</p>
+          </a>
+          <a class="card press-card disc-extra-item" href="https://senioredupro.com/%ED%87%B4%EC%A7%81-%ED%9B%84-%EC%B2%AB-1%EB%85%84-3%EA%B0%80%EC%A7%80-%EC%9D%80%ED%87%B4%EC%A0%84%EB%9E%B5/" target="_blank" rel="noopener">
+            <span class="press-top">
+              <span class="badge badge-gold">Senior Edu Pro</span>
+              <span class="press-date">2026-12-28 · コラム寄稿</span>
+            </span>
+            <h3>退職後1年目、預金口座より先に整えたい3つのこと</h3>
+            <p class="press-desc">退職後1年目を守る3つの基準 — 毎日の生活の構造、人間関係、セカンドキャリアの収入。</p>
+            <p class="press-more">コラムを読む →</p>
+          </a>
+          <a class="card press-card disc-extra-item" href="https://cheonanseniortimes.kr/news/view.php?no=941" target="_blank" rel="noopener">
+            <span class="press-top">
+              <span class="badge">Cheonan Senior Times</span>
+              <span class="press-date">2026-12-27 · おすすめ図書</span>
+            </span>
+            <h3>著者キム・ヨンク · 大したことないシリーズ（おすすめ図書）</h3>
+            <p class="press-desc">『就職！大したことない』『退職！大したことない』の2冊がおすすめ図書として紹介されました。</p>
+            <p class="press-more">記事を読む →</p>
+          </a>
+        </div>
+        <div class="disc-fade" aria-hidden="true"></div>
+      </div>
+      <div class="disc-actions" hidden>
+        <button type="button" class="disc-btn" data-disc-btn="press" aria-expanded="false" aria-controls="press-list" data-more="全5件を見る" data-extra="(+2件)" data-less="閉じる">全5件を見る <span class="disc-extra">(+2件)</span> <span class="disc-arrow" aria-hidden="true">&#9662;</span></button>
       </div>
     </section>
 
@@ -1160,6 +1237,131 @@
         bar.hidden = true;
       });
       bar.hidden = false;
+    })();
+  </script>
+  <script>
+    /* Progressive disclosure: 기본 3개 노출 + 페이드 + 펼치기/접기. JS가 없으면 전체 노출. */
+    (function () {
+      var PEEK_DEFAULT = 96;
+
+      function renderButton(btn, expanded) {
+        var label = expanded ? btn.getAttribute('data-less') : btn.getAttribute('data-more');
+        var extra = expanded ? '' : (btn.getAttribute('data-extra') || '');
+        if (label === null) return;
+        while (btn.firstChild) btn.removeChild(btn.firstChild);
+        btn.appendChild(document.createTextNode(label + ' '));
+        if (extra) {
+          var sp = document.createElement('span');
+          sp.className = 'disc-extra';
+          sp.textContent = extra;
+          btn.appendChild(sp);
+          btn.appendChild(document.createTextNode(' '));
+        }
+        var ar = document.createElement('span');
+        ar.className = 'disc-arrow';
+        ar.setAttribute('aria-hidden', 'true');
+        ar.textContent = expanded ? '\u25B4' : '\u25BE';
+        btn.appendChild(ar);
+      }
+
+      function toggleLinks(el, disabled) {
+        var links = (el.matches && el.matches('a,button')) ? [el] : Array.prototype.slice.call(el.querySelectorAll('a,button'));
+        for (var i = 0; i < links.length; i++) {
+          if (disabled) links[i].setAttribute('tabindex', '-1');
+          else links[i].removeAttribute('tabindex');
+        }
+      }
+
+      function setExtras(wrap, collapsed) {
+        var extras = wrap.querySelectorAll('.disc-extra-item');
+        for (var i = 0; i < extras.length; i++) {
+          var el = extras[i];
+          if ('inert' in el) el.inert = collapsed;
+          toggleLinks(el, collapsed);
+          if (collapsed) el.setAttribute('aria-hidden', 'true');
+          else el.removeAttribute('aria-hidden');
+        }
+      }
+
+      function measure(wrap) {
+        var keep = wrap.querySelectorAll('[data-keep]');
+        var wr = wrap.getBoundingClientRect();
+        var max = 0;
+        for (var i = 0; i < keep.length; i++) {
+          var b = keep[i].getBoundingClientRect().bottom - wr.top;
+          if (b > max) max = b;
+        }
+        var peek = parseInt(wrap.getAttribute('data-peek'), 10);
+        if (isNaN(peek)) peek = PEEK_DEFAULT;
+        return Math.ceil(max + peek);
+      }
+
+      function applyWrap(wrap) {
+        var body = wrap.querySelector('.disc-body');
+        var btn = document.querySelector('[data-disc-btn="' + wrap.getAttribute('data-disc') + '"]');
+        var collapsed = wrap.getAttribute('data-state') !== 'open';
+        if (collapsed) {
+          wrap.classList.add('is-collapsed');
+          if (body) body.style.maxHeight = measure(wrap) + 'px';
+        } else {
+          wrap.classList.remove('is-collapsed');
+          if (body) body.style.maxHeight = 'none';
+        }
+        setExtras(wrap, collapsed);
+        if (btn) {
+          if (btn.parentNode && btn.parentNode.hasAttribute('hidden')) btn.parentNode.removeAttribute('hidden');
+          btn.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
+          renderButton(btn, !collapsed);
+        }
+      }
+
+      var wraps = Array.prototype.slice.call(document.querySelectorAll('[data-disc]'));
+      var i;
+      for (i = 0; i < wraps.length; i++) {
+        (function (wrap) {
+          applyWrap(wrap);
+          var btn = document.querySelector('[data-disc-btn="' + wrap.getAttribute('data-disc') + '"]');
+          if (!btn) return;
+          btn.addEventListener('click', function () {
+            var wasOpen = wrap.getAttribute('data-state') === 'open';
+            wrap.setAttribute('data-state', wasOpen ? 'closed' : 'open');
+            applyWrap(wrap);
+            if (wasOpen) {
+              var top = wrap.getBoundingClientRect().top;
+              if (top < 70) window.scrollBy(0, top - 110);
+            }
+          });
+        })(wraps[i]);
+      }
+
+      var dbtns = Array.prototype.slice.call(document.querySelectorAll('[data-disc-toggle]'));
+      for (i = 0; i < dbtns.length; i++) {
+        (function (btn) {
+          var panel = document.getElementById(btn.getAttribute('aria-controls'));
+          if (!panel) return;
+          btn.addEventListener('click', function () {
+            var open = btn.getAttribute('aria-expanded') === 'true';
+            panel.hidden = open;
+            btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+            renderButton(btn, !open);
+          });
+        })(dbtns[i]);
+      }
+
+      function refresh() {
+        for (var j = 0; j < wraps.length; j++) {
+          if (wraps[j].getAttribute('data-state') !== 'open') applyWrap(wraps[j]);
+        }
+      }
+      var timer = null;
+      window.addEventListener('resize', function () {
+        if (timer) clearTimeout(timer);
+        timer = setTimeout(refresh, 120);
+      });
+      window.addEventListener('load', refresh);
+      if (document.fonts && document.fonts.ready && document.fonts.ready.then) {
+        document.fonts.ready.then(refresh);
+      }
     })();
   </script>
 </body>
