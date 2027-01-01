@@ -273,7 +273,7 @@
     }
 
     /* ── press ── */
-    .press-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .press-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
     .press-card { display: flex; flex-direction: column; gap: 10px; text-decoration: none; transition: transform 0.18s, box-shadow 0.18s, border-color 0.18s; }
     .press-card:hover { transform: translateY(-2px); border-color: #CBD5E1; box-shadow: 0 16px 32px -22px rgba(24, 24, 27, 0.35); }
     .press-top { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
@@ -382,6 +382,7 @@
     /* ── responsive ── */
     @media (max-width: 900px) {
       .book-grid { grid-template-columns: 1fr; }
+      .press-grid { grid-template-columns: 1fr; }
     }
     @media (max-width: 760px) {
       .hero { grid-template-columns: 1fr; gap: 18px; padding: 24px 0 24px; justify-items: start; }
@@ -437,7 +438,47 @@
       .tools-links { grid-template-columns: 1fr; }
       .tools-cta h2 { font-size: 17.5px; }
     }
+
+    /* ── 접기/펼치기 (Progressive Disclosure) ── */
+    .sec-title-row { display: flex; align-items: center; gap: 8px 14px; flex-wrap: wrap; }
+    .sec-title-row h2 { margin: 0; }
+    .disc-count { display: inline-flex; align-items: center; padding: 5px 13px; border-radius: 999px; background: #E9EEF5; border: 1px solid #CFDAEA; color: var(--navy); font-size: 12.5px; font-weight: 800; line-height: 1.45; letter-spacing: 0.01em; white-space: nowrap; }
+    .disc-count b { color: var(--gold); font-weight: 800; }
+    .disc-wrap { position: relative; }
+    .disc-wrap.is-collapsed { overflow: hidden; }
+    .disc-fade { display: none; position: absolute; left: 0; right: 0; bottom: 0; height: 96px; pointer-events: none; background: linear-gradient(180deg, rgba(250, 249, 246, 0) 0%, rgba(250, 249, 246, 0.55) 50%, rgba(250, 249, 246, 0.97) 100%); }
+    .disc-wrap.is-collapsed .disc-fade { display: block; }
+    .disc-actions { display: flex; justify-content: center; margin: 22px 0 0; }
+    .disc-actions[hidden], .disc-btn[hidden], .disc-panel[hidden] { display: none; }
+    .disc-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 12px 28px; border-radius: 999px; border: 2px solid var(--navy); background: var(--navy); color: #fff; font-family: inherit; font-size: 15.5px; font-weight: 800; letter-spacing: -0.01em; line-height: 1.3; text-align: center; cursor: pointer; -webkit-appearance: none; appearance: none; box-shadow: 0 14px 26px -14px rgba(15, 23, 42, 0.65), 0 2px 4px rgba(15, 23, 42, 0.12); transition: background 0.15s, color 0.15s, border-color 0.15s, box-shadow 0.15s, transform 0.15s; }
+    .disc-btn:hover { background: #0F172A; border-color: #0F172A; transform: translateY(-1px); box-shadow: 0 18px 30px -14px rgba(15, 23, 42, 0.7); }
+    .disc-btn:active { transform: translateY(0); }
+    .disc-btn .disc-extra { color: #F5C98A; font-weight: 800; }
+    .disc-btn .disc-arrow { font-size: 12px; line-height: 1; }
+    .disc-btn[aria-expanded="true"] { background: #fff; color: var(--navy); border-color: var(--navy); box-shadow: 0 2px 6px rgba(15, 23, 42, 0.10); }
+    .disc-btn[aria-expanded="true"] .disc-extra { color: var(--gold); }
+    .disc-btn[aria-expanded="true"]:hover { background: var(--soft); transform: translateY(-1px); }
+    .disc-detail { margin: 20px 0 0; }
+    .disc-detail .disc-actions { margin-top: 0; justify-content: flex-start; }
+    .disc-panel { margin-top: 14px; padding: 18px 20px; border: 1px solid var(--soft-line); border-radius: 14px; background: #fff; }
+    .disc-panel-label { margin: 0 0 6px; font-size: 12px; font-weight: 800; letter-spacing: 0.06em; color: var(--gold); }
+    .disc-panel-label + .disc-list { margin-top: 0; }
+    .disc-panel-label:not(:first-child) { margin-top: 16px; }
+    .disc-list { margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.65; color: var(--muted); }
+    .disc-list li { margin: 3px 0; }
+    .disc-biblio { list-style: none; margin: 0; padding: 0; font-size: 13.5px; line-height: 1.65; color: var(--muted); }
+    .disc-biblio li { margin: 6px 0 0; overflow-wrap: anywhere; }
+    .disc-biblio li:first-child { margin-top: 0; }
+    .disc-biblio strong { color: var(--navy); font-weight: 800; }
+    .disc-biblio .isbn { display: block; margin-top: 1px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.5px; color: var(--muted); }
+    @media (max-width: 760px) {
+      .disc-btn { width: 100%; max-width: 360px; padding: 12px 18px; font-size: 15px; }
+      .disc-detail .disc-actions { justify-content: center; }
+      .disc-panel { padding: 16px; }
+    }
   </style>
+  <noscript><style>.disc-panel[hidden]{display:block !important}.disc-actions{display:none !important}.disc-wrap{overflow:visible !important}.disc-fade{display:none !important}.disc-wrap .disc-body{max-height:none !important}</style></noscript>
+
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -699,17 +740,33 @@
         <p class="bio">
           Ph.D. Candidate in Human Resource Management (KoreaTech)<br />
           MBA, Inha University<br />
-          Adjunct Professor<br />
-          Former Advisory Member, Middle-Aged Employment Council<br />
-          Former Advisory Member, Public-Private Senior Employment Council<br />
-          Former Advisory Member, New Middle-Aged Suitable Jobs Council<br />
-          Former Guest Lecturer, Middle-Aged Job Hope Center
+          Adjunct Professor
         </p>
         <p class="awards"><strong>Awards:</strong> Minister of Employment and Labor Commendation · KBIZ (KFME) President's Commendation · Mayor of Cheonan Commendation (2×)</p>
         <div class="cta">
           <a class="btn btn-navy" href="#free-pdf">Free PDF Checklists</a>
           <a class="btn btn-outline" href="https://yeonkukim.substack.com/" target="_blank" rel="noopener">Substack · Free 12-Page PDF</a>
           <a class="btn btn-outline" href="https://www.youtube.com/@kimyeonku" target="_blank" rel="noopener">Watch on YouTube</a>
+        </div>
+
+        <div class="disc-detail">
+          <div class="disc-actions">
+            <button type="button" class="disc-btn" data-disc-toggle aria-expanded="false" aria-controls="author-detail" data-more="View full career &amp; book details" data-less="Show less">View full career &amp; book details <span class="disc-arrow" aria-hidden="true">&#9662;</span></button>
+          </div>
+          <div class="disc-panel" id="author-detail" hidden>
+            <p class="disc-panel-label">Career details</p>
+            <ul class="disc-list">
+              <li>Former Advisory Member, Middle-Aged Employment Council</li>
+              <li>Former Advisory Member, Public-Private Senior Employment Council</li>
+              <li>Former Advisory Member, New Middle-Aged Suitable Jobs Council</li>
+              <li>Former Guest Lecturer, Middle-Aged Job Hope Center</li>
+            </ul>
+            <p class="disc-panel-label">Book bibliographic details</p>
+            <ul class="disc-biblio">
+              <li><strong>Job! That&#x27;s Easy (취업! 그까이꺼)</strong><span class="isbn">ISBN 9791169297301 (paperback) · 9791169297165 (eBook)</span></li>
+              <li><strong>Retirement! That&#x27;s Easy (은퇴! 그까이꺼)</strong><span class="isbn">ISBN 9791169297622 (paperback) · 9791169297639 (eBook)</span></li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
@@ -756,7 +813,7 @@
             <p class="book-tag">Career Edition</p>
             <h3>Job! That's Easy<span class="ko-title" lang="ko">취업! 그까이꺼</span></h3>
             <p class="book-sub">The Complete Guide to Getting Hired in the AI Era</p>
-            <p class="book-meta">Simpleet · 454 pages · Korean edition · Paperback ₩20,000 / eBook ₩13,000<br />ISBN 9791169297301 (paperback) · 9791169297165 (eBook)</p>
+            <p class="book-meta">Simpleet · 454 pages · Korean edition · Paperback ₩20,000 / eBook ₩13,000</p>
             <p class="book-desc">A hands-on playbook for resumes, interviews and career moves — connecting your own strengths and job value instead of listing credentials.</p>
             <p class="book-ebook"><strong>eBook for global readers →</strong> Buy the digital edition on RIDI or Kyobo eBook and start reading immediately.</p>
             <div class="stores">
@@ -773,7 +830,7 @@
             <p class="book-tag">Retirement Edition</p>
             <h3>Retirement! That's Easy<span class="ko-title" lang="ko">은퇴! 그까이꺼</span></h3>
             <p class="book-sub">A Retirement Strategy That Doesn't Fail</p>
-            <p class="book-meta">Simpleet · 336 pages · Korean edition · Paperback ₩17,000 / eBook ₩12,000<br />ISBN 9791169297622 (paperback) · 9791169297639 (eBook)</p>
+            <p class="book-meta">Simpleet · 336 pages · Korean edition · Paperback ₩17,000 / eBook ₩12,000</p>
             <p class="book-desc">A roadmap for the first year after retirement — relationships, routines and second-act income — for pre-retirees in their 50s and 30–40s FIRE seekers.</p>
             <p class="book-ebook"><strong>eBook for global readers →</strong> Buy the digital edition on RIDI or Kyobo eBook and start reading immediately.</p>
             <div class="stores">
@@ -953,72 +1010,83 @@
     <section class="sec" id="videos" aria-labelledby="videos-title">
       <div class="sec-head">
         <p class="kicker">03 — YouTube</p>
-        <h2 id="videos-title">Featured Korean Videos</h2>
+        <div class="sec-title-row">
+          <h2 id="videos-title">Featured Korean Videos</h2>
+          <span class="disc-count" id="videos-count"><b>3</b> picks of <b>7</b> videos</span>
+        </div>
         <p class="lead">Full-length videos from the @kimyeonku channel — 20 years of HR and recruiting experience translated into practical guidance for careers and retirement.</p>
       </div>
-      <div class="video-grid">
-        <div>
-          <div class="video-embed video-facade" data-video="G-w-4_u_3ww" data-title="One sentence that ends a job interview after 50 in Korea | 20-year recruiter Kim Yeon-ku">
-            <button type="button" class="video-play" aria-label="Play video: One sentence that ends a job interview after 50 in Korea | 20-year recruiter Kim Yeon-ku">
-              <img src="https://i.ytimg.com/vi/G-w-4_u_3ww/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
-              <span class="play-icon" aria-hidden="true">&#9654;</span>
-            </button>
+      <div class="disc-wrap" data-disc="video" data-state="closed" data-peek="96">
+        <div class="disc-body" id="video-list">
+        <div class="video-grid">
+          <div data-keep>
+            <div class="video-embed video-facade" data-video="G-w-4_u_3ww" data-title="One sentence that ends a job interview after 50 in Korea | 20-year recruiter Kim Yeon-ku">
+              <button type="button" class="video-play" aria-label="Play video: One sentence that ends a job interview after 50 in Korea | 20-year recruiter Kim Yeon-ku">
+                <img src="https://i.ytimg.com/vi/G-w-4_u_3ww/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
+                <span class="play-icon" aria-hidden="true">&#9654;</span>
+              </button>
+            </div>
+            <p class="video-cap"><a href="https://www.youtube.com/watch?v=G-w-4_u_3ww" target="_blank" rel="noopener">[Career] One sentence that ends a job interview after 50 in Korea | 20-year recruiter Kim Yeon-ku</a></p>
           </div>
-          <p class="video-cap"><a href="https://www.youtube.com/watch?v=G-w-4_u_3ww" target="_blank" rel="noopener">[Career] One sentence that ends a job interview after 50 in Korea | 20-year recruiter Kim Yeon-ku</a></p>
-        </div>
-        <div>
-          <div class="video-embed video-facade" data-video="QIH56aPZkLg" data-title="How a 20-year recruiter filters out AI-written resumes in 3 seconds">
-            <button type="button" class="video-play" aria-label="Play video: How a 20-year recruiter filters out AI-written resumes in 3 seconds">
-              <img src="https://i.ytimg.com/vi/QIH56aPZkLg/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
-              <span class="play-icon" aria-hidden="true">&#9654;</span>
-            </button>
+          <div data-keep>
+            <div class="video-embed video-facade" data-video="QIH56aPZkLg" data-title="How a 20-year recruiter filters out AI-written resumes in 3 seconds">
+              <button type="button" class="video-play" aria-label="Play video: How a 20-year recruiter filters out AI-written resumes in 3 seconds">
+                <img src="https://i.ytimg.com/vi/QIH56aPZkLg/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
+                <span class="play-icon" aria-hidden="true">&#9654;</span>
+              </button>
+            </div>
+            <p class="video-cap"><a href="https://www.youtube.com/watch?v=QIH56aPZkLg" target="_blank" rel="noopener">[Career] How a 20-year recruiter filters out AI-written resumes in 3 seconds</a></p>
           </div>
-          <p class="video-cap"><a href="https://www.youtube.com/watch?v=QIH56aPZkLg" target="_blank" rel="noopener">[Career] How a 20-year recruiter filters out AI-written resumes in 3 seconds</a></p>
-        </div>
-        <div>
-          <div class="video-embed video-facade" data-video="JdJaGWdSDeA" data-title="First year after retirement in your 50s: 3 things that break before your money">
-            <button type="button" class="video-play" aria-label="Play video: First year after retirement in your 50s: 3 things that break before your money">
-              <img src="https://i.ytimg.com/vi/JdJaGWdSDeA/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
-              <span class="play-icon" aria-hidden="true">&#9654;</span>
-            </button>
+          <div data-keep>
+            <div class="video-embed video-facade" data-video="JdJaGWdSDeA" data-title="First year after retirement in your 50s: 3 things that break before your money">
+              <button type="button" class="video-play" aria-label="Play video: First year after retirement in your 50s: 3 things that break before your money">
+                <img src="https://i.ytimg.com/vi/JdJaGWdSDeA/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
+                <span class="play-icon" aria-hidden="true">&#9654;</span>
+              </button>
+            </div>
+            <p class="video-cap"><a href="https://www.youtube.com/watch?v=JdJaGWdSDeA" target="_blank" rel="noopener">[Retirement] First year after retirement in your 50s: 3 things that break before your money</a></p>
           </div>
-          <p class="video-cap"><a href="https://www.youtube.com/watch?v=JdJaGWdSDeA" target="_blank" rel="noopener">[Retirement] First year after retirement in your 50s: 3 things that break before your money</a></p>
         </div>
+        <p class="cc-line"><span class="cc-badge">CC</span> <strong>Subtitles available in the player:</strong> English / 日本語 / 繁體中文 — turn on closed captions (CC) in YouTube video settings.</p>
+        <div class="shorts-band disc-extra-item">
+          <h3 class="shorts-title"><span class="shorts-pill" aria-hidden="true">SHORTS</span>Shorts · 1-minute essentials</h3>
+          <div class="shorts-grid">
+            <a class="shorts-card" href="https://www.youtube.com/shorts/AWB0bCh-b6E" target="_blank" rel="noopener" aria-label="Play Short: Salary talk: &quot;I&#x27;ll follow company policy&quot;" title="Salary talk: &quot;I&#x27;ll follow company policy&quot;">
+              <img src="https://i.ytimg.com/vi/AWB0bCh-b6E/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
+              <span class="shorts-shade" aria-hidden="true"></span>
+              <span class="shorts-badge">SHORTS</span>
+              <span class="shorts-play" aria-hidden="true">&#9654;</span>
+              <span class="shorts-cap">Salary talk: "I'll follow company policy"</span>
+            </a>
+            <a class="shorts-card" href="https://www.youtube.com/shorts/y_V3hhc7L50" target="_blank" rel="noopener" aria-label="Play Short: 4050 interview: one sentence, instant reject" title="4050 interview: one sentence, instant reject">
+              <img src="https://i.ytimg.com/vi/y_V3hhc7L50/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
+              <span class="shorts-shade" aria-hidden="true"></span>
+              <span class="shorts-badge">SHORTS</span>
+              <span class="shorts-play" aria-hidden="true">&#9654;</span>
+              <span class="shorts-cap">4050 interview: one sentence, instant reject</span>
+            </a>
+            <a class="shorts-card" href="https://www.youtube.com/shorts/dXPK2G3UDw4" target="_blank" rel="noopener" aria-label="Play Short: 3 things that break after retirement" title="3 things that break after retirement">
+              <img src="https://i.ytimg.com/vi/dXPK2G3UDw4/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
+              <span class="shorts-shade" aria-hidden="true"></span>
+              <span class="shorts-badge">SHORTS</span>
+              <span class="shorts-play" aria-hidden="true">&#9654;</span>
+              <span class="shorts-cap">3 things that break after retirement</span>
+            </a>
+            <a class="shorts-card" href="https://www.youtube.com/shorts/OMNIBiK-y5Q" target="_blank" rel="noopener" aria-label="Play Short: AI resume in 3 lines" title="AI resume in 3 lines">
+              <img src="https://i.ytimg.com/vi/OMNIBiK-y5Q/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
+              <span class="shorts-shade" aria-hidden="true"></span>
+              <span class="shorts-badge">SHORTS</span>
+              <span class="shorts-play" aria-hidden="true">&#9654;</span>
+              <span class="shorts-cap">AI resume in 3 lines</span>
+            </a>
+          </div>
+          <p class="shorts-foot"><a class="btn btn-navy" href="https://www.youtube.com/@kimyeonku?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube →</a></p>
+        </div>
+        </div>
+        <div class="disc-fade" aria-hidden="true"></div>
       </div>
-      <p class="cc-line"><span class="cc-badge">CC</span> <strong>Subtitles available in the player:</strong> English / 日本語 / 繁體中文 — turn on closed captions (CC) in YouTube video settings.</p>
-      <div class="shorts-band">
-        <h3 class="shorts-title"><span class="shorts-pill" aria-hidden="true">SHORTS</span>Shorts · 1-minute essentials</h3>
-        <div class="shorts-grid">
-          <a class="shorts-card" href="https://www.youtube.com/shorts/AWB0bCh-b6E" target="_blank" rel="noopener" aria-label="Play Short: Salary talk: &quot;I&#x27;ll follow company policy&quot;" title="Salary talk: &quot;I&#x27;ll follow company policy&quot;">
-            <img src="https://i.ytimg.com/vi/AWB0bCh-b6E/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
-            <span class="shorts-shade" aria-hidden="true"></span>
-            <span class="shorts-badge">SHORTS</span>
-            <span class="shorts-play" aria-hidden="true">&#9654;</span>
-            <span class="shorts-cap">Salary talk: "I'll follow company policy"</span>
-          </a>
-          <a class="shorts-card" href="https://www.youtube.com/shorts/y_V3hhc7L50" target="_blank" rel="noopener" aria-label="Play Short: 4050 interview: one sentence, instant reject" title="4050 interview: one sentence, instant reject">
-            <img src="https://i.ytimg.com/vi/y_V3hhc7L50/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
-            <span class="shorts-shade" aria-hidden="true"></span>
-            <span class="shorts-badge">SHORTS</span>
-            <span class="shorts-play" aria-hidden="true">&#9654;</span>
-            <span class="shorts-cap">4050 interview: one sentence, instant reject</span>
-          </a>
-          <a class="shorts-card" href="https://www.youtube.com/shorts/dXPK2G3UDw4" target="_blank" rel="noopener" aria-label="Play Short: 3 things that break after retirement" title="3 things that break after retirement">
-            <img src="https://i.ytimg.com/vi/dXPK2G3UDw4/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
-            <span class="shorts-shade" aria-hidden="true"></span>
-            <span class="shorts-badge">SHORTS</span>
-            <span class="shorts-play" aria-hidden="true">&#9654;</span>
-            <span class="shorts-cap">3 things that break after retirement</span>
-          </a>
-          <a class="shorts-card" href="https://www.youtube.com/shorts/OMNIBiK-y5Q" target="_blank" rel="noopener" aria-label="Play Short: AI resume in 3 lines" title="AI resume in 3 lines">
-            <img src="https://i.ytimg.com/vi/OMNIBiK-y5Q/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
-            <span class="shorts-shade" aria-hidden="true"></span>
-            <span class="shorts-badge">SHORTS</span>
-            <span class="shorts-play" aria-hidden="true">&#9654;</span>
-            <span class="shorts-cap">AI resume in 3 lines</span>
-          </a>
-        </div>
-        <p class="shorts-foot"><a class="btn btn-navy" href="https://www.youtube.com/@kimyeonku?sub_confirmation=1" target="_blank" rel="noopener">Subscribe on YouTube →</a></p>
+      <div class="disc-actions" hidden>
+        <button type="button" class="disc-btn" data-disc-btn="video" aria-expanded="false" aria-controls="video-list" data-more="View all 7 videos" data-extra="(+4)" data-less="Show less">View all 7 videos <span class="disc-extra">(+4)</span> <span class="disc-arrow" aria-hidden="true">&#9662;</span></button>
       </div>
     </section>
 
@@ -1026,57 +1094,66 @@
     <section class="sec" id="press" aria-labelledby="press-title">
       <div class="sec-head">
         <p class="kicker">04 — Press</p>
-        <h2 id="press-title">Press &amp; Features</h2>
+        <div class="sec-title-row">
+          <h2 id="press-title">Press &amp; Features</h2>
+          <span class="disc-count" id="press-count">Showing latest <b>3</b> of <b>5</b></span>
+        </div>
         <p class="lead">Selected coverage and an opinion column in Korean media.</p>
       </div>
-      <div class="press-grid">
-        <a class="card press-card" href="https://yehavha.com/column/kim-yeonku-verifiable-career-record-ai-cover-letter" target="_blank" rel="noopener">
-          <span class="press-top">
-            <span class="badge badge-gold">YEHAVHA NEWS</span>
-            <span class="badge">NEXUS COLUMN</span>
-            <span class="press-date">2026-12-30 · Column by Yeonku Kim</span>
-          </span>
-          <h3>The era of the AI-written ‘perfect’ cover letter: what a 20-year hiring manager really checks in midlife applicants</h3>
-          <p class="press-desc">The more AI writes the sentences, the more hiring weight shifts from words to records — proper nouns, numbers and a paragraph on failure, a three-box record of problems solved, and a 30-minute routine that uses AI only to polish.</p>
-          <p class="press-more">Read the column →</p>
-        </a>
-        <a class="card press-card" href="https://www.sisaenews.com/news/articleView.html?idxno=12318" target="_blank" rel="noopener">
-          <span class="press-top">
-            <span class="badge badge-gold">Sisa Economy News</span>
-            <span class="press-date">2026-12-29 · Expert Column</span>
-          </span>
-          <h3>[Expert Column] Why companies now pick the person who verifies AI's answers over the person who uses AI well</h3>
-          <p class="press-desc">Employers are shifting from ‘can you use AI?’ to ‘can you verify AI's answers?’ — setting the criteria, asking what candidates corrected, and the basics job seekers should build.</p>
-          <p class="press-more">Read the column →</p>
-        </a>
-        <a class="card press-card" href="https://www.seniortimes.kr/news/articleView.html?idxno=3012358" target="_blank" rel="noopener">
-          <span class="press-top">
-            <span class="badge badge-gold">Senior Times</span>
-            <span class="badge">Front Page · Top Story #1</span>
-            <span class="press-date">2026-12-29 · Column by Yeonku Kim</span>
-          </span>
-          <h3>You can put down the business card after retirement — but don’t erase your career: 3 redesign principles people in their 50s miss</h3>
-          <p class="press-desc">How to rewrite your career through the problems you have solved rather than your job title, the three-layer second-act income structure, and a redesigned daily timetable — three principles for the second act.</p>
-          <p class="press-more">Read the article →</p>
-        </a>
-        <a class="card press-card" href="https://cheonanseniortimes.kr/news/view.php?no=941" target="_blank" rel="noopener">
-          <span class="press-top">
-            <span class="badge">Cheonan Senior Times</span>
-            <span class="press-date">2026-12-27 · Recommended Books</span>
-          </span>
-          <h3>Author Yeonku Kim · That's Easy Series (Recommended Books)</h3>
-          <p class="press-desc">Both <em>Job! That's Easy</em> and <em>Retirement! That's Easy</em> were introduced as recommended titles.</p>
-          <p class="press-more">Read the article →</p>
-        </a>
-        <a class="card press-card" href="https://senioredupro.com/%ED%87%B4%EC%A7%81-%ED%9B%84-%EC%B2%AB-1%EB%85%84-3%EA%B0%80%EC%A7%80-%EC%9D%80%ED%87%B4%EC%A0%84%EB%9E%B5/" target="_blank" rel="noopener">
-          <span class="press-top">
-            <span class="badge badge-gold">Senior Edu Pro</span>
-            <span class="press-date">2026-12-28 · Opinion Column</span>
-          </span>
-          <h3>The first year after retirement: 3 things to look after before your bank account</h3>
-          <p class="press-desc">The three criteria that protect your first year after retirement — daily structure, relationships and second-act income.</p>
-          <p class="press-more">Read the column →</p>
-        </a>
+      <div class="disc-wrap" data-disc="press" data-state="closed" data-peek="96">
+        <div class="disc-body press-grid" id="press-list">
+          <a class="card press-card" data-keep href="https://yehavha.com/column/kim-yeonku-verifiable-career-record-ai-cover-letter" target="_blank" rel="noopener">
+            <span class="press-top">
+              <span class="badge badge-gold">YEHAVHA NEWS</span>
+              <span class="badge">NEXUS COLUMN</span>
+              <span class="press-date">2026-12-30 · Column by Yeonku Kim</span>
+            </span>
+            <h3>The era of the AI-written ‘perfect’ cover letter: what a 20-year hiring manager really checks in midlife applicants</h3>
+            <p class="press-desc">The more AI writes the sentences, the more hiring weight shifts from words to records — proper nouns, numbers and a paragraph on failure, a three-box record of problems solved, and a 30-minute routine that uses AI only to polish.</p>
+            <p class="press-more">Read the column →</p>
+          </a>
+          <a class="card press-card" data-keep href="https://www.sisaenews.com/news/articleView.html?idxno=12318" target="_blank" rel="noopener">
+            <span class="press-top">
+              <span class="badge badge-gold">Sisa Economy News</span>
+              <span class="press-date">2026-12-29 · Expert Column</span>
+            </span>
+            <h3>[Expert Column] Why companies now pick the person who verifies AI's answers over the person who uses AI well</h3>
+            <p class="press-desc">Employers are shifting from ‘can you use AI?’ to ‘can you verify AI's answers?’ — setting the criteria, asking what candidates corrected, and the basics job seekers should build.</p>
+            <p class="press-more">Read the column →</p>
+          </a>
+          <a class="card press-card" data-keep href="https://www.seniortimes.kr/news/articleView.html?idxno=3012358" target="_blank" rel="noopener">
+            <span class="press-top">
+              <span class="badge badge-gold">Senior Times</span>
+              <span class="badge">Front Page · Top Story #1</span>
+              <span class="press-date">2026-12-29 · Column by Yeonku Kim</span>
+            </span>
+            <h3>You can put down the business card after retirement — but don’t erase your career: 3 redesign principles people in their 50s miss</h3>
+            <p class="press-desc">How to rewrite your career through the problems you have solved rather than your job title, the three-layer second-act income structure, and a redesigned daily timetable — three principles for the second act.</p>
+            <p class="press-more">Read the article →</p>
+          </a>
+          <a class="card press-card disc-extra-item" href="https://senioredupro.com/%ED%87%B4%EC%A7%81-%ED%9B%84-%EC%B2%AB-1%EB%85%84-3%EA%B0%80%EC%A7%80-%EC%9D%80%ED%87%B4%EC%A0%84%EB%9E%B5/" target="_blank" rel="noopener">
+            <span class="press-top">
+              <span class="badge badge-gold">Senior Edu Pro</span>
+              <span class="press-date">2026-12-28 · Opinion Column</span>
+            </span>
+            <h3>The first year after retirement: 3 things to look after before your bank account</h3>
+            <p class="press-desc">The three criteria that protect your first year after retirement — daily structure, relationships and second-act income.</p>
+            <p class="press-more">Read the column →</p>
+          </a>
+          <a class="card press-card disc-extra-item" href="https://cheonanseniortimes.kr/news/view.php?no=941" target="_blank" rel="noopener">
+            <span class="press-top">
+              <span class="badge">Cheonan Senior Times</span>
+              <span class="press-date">2026-12-27 · Recommended Books</span>
+            </span>
+            <h3>Author Yeonku Kim · That's Easy Series (Recommended Books)</h3>
+            <p class="press-desc">Both <em>Job! That's Easy</em> and <em>Retirement! That's Easy</em> were introduced as recommended titles.</p>
+            <p class="press-more">Read the article →</p>
+          </a>
+        </div>
+        <div class="disc-fade" aria-hidden="true"></div>
+      </div>
+      <div class="disc-actions" hidden>
+        <button type="button" class="disc-btn" data-disc-btn="press" aria-expanded="false" aria-controls="press-list" data-more="View all 5 articles" data-extra="(+2)" data-less="Show less">View all 5 articles <span class="disc-extra">(+2)</span> <span class="disc-arrow" aria-hidden="true">&#9662;</span></button>
       </div>
     </section>
 
@@ -1223,6 +1300,131 @@
         bar.hidden = true;
       });
       bar.hidden = false;
+    })();
+  </script>
+  <script>
+    /* Progressive disclosure: 기본 3개 노출 + 페이드 + 펼치기/접기. JS가 없으면 전체 노출. */
+    (function () {
+      var PEEK_DEFAULT = 96;
+
+      function renderButton(btn, expanded) {
+        var label = expanded ? btn.getAttribute('data-less') : btn.getAttribute('data-more');
+        var extra = expanded ? '' : (btn.getAttribute('data-extra') || '');
+        if (label === null) return;
+        while (btn.firstChild) btn.removeChild(btn.firstChild);
+        btn.appendChild(document.createTextNode(label + ' '));
+        if (extra) {
+          var sp = document.createElement('span');
+          sp.className = 'disc-extra';
+          sp.textContent = extra;
+          btn.appendChild(sp);
+          btn.appendChild(document.createTextNode(' '));
+        }
+        var ar = document.createElement('span');
+        ar.className = 'disc-arrow';
+        ar.setAttribute('aria-hidden', 'true');
+        ar.textContent = expanded ? '\u25B4' : '\u25BE';
+        btn.appendChild(ar);
+      }
+
+      function toggleLinks(el, disabled) {
+        var links = (el.matches && el.matches('a,button')) ? [el] : Array.prototype.slice.call(el.querySelectorAll('a,button'));
+        for (var i = 0; i < links.length; i++) {
+          if (disabled) links[i].setAttribute('tabindex', '-1');
+          else links[i].removeAttribute('tabindex');
+        }
+      }
+
+      function setExtras(wrap, collapsed) {
+        var extras = wrap.querySelectorAll('.disc-extra-item');
+        for (var i = 0; i < extras.length; i++) {
+          var el = extras[i];
+          if ('inert' in el) el.inert = collapsed;
+          toggleLinks(el, collapsed);
+          if (collapsed) el.setAttribute('aria-hidden', 'true');
+          else el.removeAttribute('aria-hidden');
+        }
+      }
+
+      function measure(wrap) {
+        var keep = wrap.querySelectorAll('[data-keep]');
+        var wr = wrap.getBoundingClientRect();
+        var max = 0;
+        for (var i = 0; i < keep.length; i++) {
+          var b = keep[i].getBoundingClientRect().bottom - wr.top;
+          if (b > max) max = b;
+        }
+        var peek = parseInt(wrap.getAttribute('data-peek'), 10);
+        if (isNaN(peek)) peek = PEEK_DEFAULT;
+        return Math.ceil(max + peek);
+      }
+
+      function applyWrap(wrap) {
+        var body = wrap.querySelector('.disc-body');
+        var btn = document.querySelector('[data-disc-btn="' + wrap.getAttribute('data-disc') + '"]');
+        var collapsed = wrap.getAttribute('data-state') !== 'open';
+        if (collapsed) {
+          wrap.classList.add('is-collapsed');
+          if (body) body.style.maxHeight = measure(wrap) + 'px';
+        } else {
+          wrap.classList.remove('is-collapsed');
+          if (body) body.style.maxHeight = 'none';
+        }
+        setExtras(wrap, collapsed);
+        if (btn) {
+          if (btn.parentNode && btn.parentNode.hasAttribute('hidden')) btn.parentNode.removeAttribute('hidden');
+          btn.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
+          renderButton(btn, !collapsed);
+        }
+      }
+
+      var wraps = Array.prototype.slice.call(document.querySelectorAll('[data-disc]'));
+      var i;
+      for (i = 0; i < wraps.length; i++) {
+        (function (wrap) {
+          applyWrap(wrap);
+          var btn = document.querySelector('[data-disc-btn="' + wrap.getAttribute('data-disc') + '"]');
+          if (!btn) return;
+          btn.addEventListener('click', function () {
+            var wasOpen = wrap.getAttribute('data-state') === 'open';
+            wrap.setAttribute('data-state', wasOpen ? 'closed' : 'open');
+            applyWrap(wrap);
+            if (wasOpen) {
+              var top = wrap.getBoundingClientRect().top;
+              if (top < 70) window.scrollBy(0, top - 110);
+            }
+          });
+        })(wraps[i]);
+      }
+
+      var dbtns = Array.prototype.slice.call(document.querySelectorAll('[data-disc-toggle]'));
+      for (i = 0; i < dbtns.length; i++) {
+        (function (btn) {
+          var panel = document.getElementById(btn.getAttribute('aria-controls'));
+          if (!panel) return;
+          btn.addEventListener('click', function () {
+            var open = btn.getAttribute('aria-expanded') === 'true';
+            panel.hidden = open;
+            btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+            renderButton(btn, !open);
+          });
+        })(dbtns[i]);
+      }
+
+      function refresh() {
+        for (var j = 0; j < wraps.length; j++) {
+          if (wraps[j].getAttribute('data-state') !== 'open') applyWrap(wraps[j]);
+        }
+      }
+      var timer = null;
+      window.addEventListener('resize', function () {
+        if (timer) clearTimeout(timer);
+        timer = setTimeout(refresh, 120);
+      });
+      window.addEventListener('load', refresh);
+      if (document.fonts && document.fonts.ready && document.fonts.ready.then) {
+        document.fonts.ready.then(refresh);
+      }
     })();
   </script>
 </body>
