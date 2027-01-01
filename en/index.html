@@ -181,6 +181,23 @@
     .store small { font-size: 10.5px; font-weight: 500; color: var(--muted); }
     .store:hover { background: #fff; border-color: var(--navy); }
 
+    /* ── Amazon Kindle (KDP #1 Live 2026-12-31 · ASIN B0HYL6SDJX) ── */
+    .amazon-badge-row { margin: 22px 0 0; }
+    .amazon-badge { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; padding: 7px 15px; border-radius: 999px; background: #FBF1E4; border: 1px solid #E7C892; color: #7C3E06; font-size: 13px; font-weight: 700; line-height: 1.45; text-decoration: none; transition: background 0.15s, border-color 0.15s; }
+    .amazon-badge b { color: var(--gold); font-weight: 800; letter-spacing: 0.02em; }
+    .amazon-badge em { font-style: normal; color: var(--navy); font-weight: 800; }
+    .amazon-badge:hover { background: #fff; border-color: var(--gold); }
+    .kdp-block { margin-top: 26px; }
+    .kdp-kicker { margin: 0 0 10px; font-size: 12px; font-weight: 800; letter-spacing: 0.1em; color: var(--gold); text-transform: uppercase; }
+    .kdp-card { grid-template-columns: 230px 1fr; gap: 28px; align-items: center; border-left: 4px solid var(--gold); background: #FBF7EF; }
+    .book-cover.kdp-cover { width: 100%; aspect-ratio: 5 / 8; object-fit: cover; }
+    .kdp-card .book-desc { max-width: 68ch; }
+    .stores-kdp { grid-template-columns: minmax(0, 220px); }
+    .store-amazon { background: var(--navy); color: #fff; border-color: var(--navy); }
+    .store-amazon small { color: #F5C98A; }
+    .store-amazon:hover { background: var(--gold); border-color: var(--gold); }
+    .store-amazon:hover small { color: var(--navy); }
+
     /* ── free pdf ── */
     .pdf-panel { background: var(--soft); border: 1px solid var(--soft-line); border-radius: 24px; padding: 40px; }
     .pdf-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
@@ -397,6 +414,10 @@
       .book-card { grid-template-columns: 1fr; gap: 18px; padding: 20px; }
       .book-cover { width: 168px; margin: 0 auto; }
       .book-body { text-align: left; }
+      .amazon-badge-row { margin-top: 16px; }
+      .amazon-badge { border-radius: 14px; font-size: 12.5px; padding: 8px 13px; }
+      .kdp-card { gap: 18px; padding: 20px; }
+      .kdp-card .book-desc { max-width: none; }
       .card { padding: 22px 20px; }
       .pdf-card { padding: 22px 20px; }
       .contact-card { padding: 22px 20px; }
@@ -499,7 +520,8 @@
         "https://www.sisaenews.com/news/articleView.html?idxno=12318",
         "https://www.seniortimes.kr/news/articleView.html?idxno=3012358",
         "https://cheonanseniortimes.kr/news/view.php?no=941",
-        "https://senioredupro.com/%ED%87%B4%EC%A7%81-%ED%9B%84-%EC%B2%AB-1%EB%85%84-3%EA%B0%80%EC%A7%80-%EC%9D%80%ED%87%B4%EC%A0%84%EB%9E%B5/"
+        "https://senioredupro.com/%ED%87%B4%EC%A7%81-%ED%9B%84-%EC%B2%AB-1%EB%85%84-3%EA%B0%80%EC%A7%80-%EC%9D%80%ED%87%B4%EC%A0%84%EB%9E%B5/",
+        "https://www.amazon.com/dp/B0HYL6SDJX"
       ]
     },
     {
@@ -574,6 +596,38 @@
           "isbn": "9791169297639"
         }
       ]
+    },
+    {
+      "@type": "Book",
+      "@id": "https://kimyeonku-blip.github.io/en/#book-ai-era-hiring",
+      "name": "AI-Era Hiring: The Verification Playbook",
+      "subtitle": "How Candidates Prove Judgment — and Why Employers Are Done Rewarding Polished Drafts",
+      "description": "A short, practical field guide for both sides of the hiring table: verification, work-sample design, interview questions and scripts, a five-criterion rubric, a 15-item checklist and a 10-day plan for turning judgment into career capital.",
+      "author": {
+        "@id": "https://kimyeonku-blip.github.io/en/#person"
+      },
+      "bookFormat": "https://schema.org/EBook",
+      "inLanguage": "en",
+      "numberOfPages": 72,
+      "datePublished": "2026-12-31",
+      "asin": "B0HYL6SDJX",
+      "url": "https://www.amazon.com/dp/B0HYL6SDJX",
+      "sameAs": "https://www.amazon.com/dp/B0HYL6SDJX",
+      "offers": {
+        "@type": "Offer",
+        "price": "2.99",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "url": "https://www.amazon.com/dp/B0HYL6SDJX"
+      },
+      "workExample": [
+        {
+          "@type": "Book",
+          "bookFormat": "https://schema.org/EBook",
+          "asin": "B0HYL6SDJX",
+          "url": "https://www.amazon.com/dp/B0HYL6SDJX"
+        }
+      ]
     }
   ]
 }
@@ -624,6 +678,11 @@
   </header>
 
   <main id="main" class="wrap">
+
+    <!-- Available on Amazon Kindle badge (KDP #1 Live · ASIN B0HYL6SDJX) -->
+    <div class="amazon-badge-row">
+      <a class="amazon-badge" href="https://www.amazon.com/dp/B0HYL6SDJX" target="_blank" rel="noopener"><b>Available on Amazon Kindle</b> <em>AI-Era Hiring: The Verification Playbook</em> · $2.99 →</a>
+    </div>
 
     <!-- Hero -->
     <section class="hero" aria-label="About the author">
@@ -686,7 +745,7 @@
 
       <div class="intl">
         <span class="globe" aria-hidden="true">🌐</span>
-        <p><strong>For international readers —</strong> both books are written in Korean. <strong>eBook editions</strong> can be purchased and read right away worldwide through <strong>RIDI</strong> and <strong>Kyobo eBook</strong>; paperback editions are available through Kyobo and YES24 (shipping within Korea). The two free one-page <strong>English PDF checklists</strong> below summarize the core frameworks at no cost.</p>
+        <p><strong>For international readers —</strong> both books are written in Korean. <strong>eBook editions</strong> can be purchased and read right away worldwide through <strong>RIDI</strong> and <strong>Kyobo eBook</strong>; paperback editions are available through Kyobo and YES24 (shipping within Korea). The two free one-page <strong>English PDF checklists</strong> below summarize the core frameworks at no cost. <strong>New:</strong> Yeonku Kim&rsquo;s English original <em>AI-Era Hiring: The Verification Playbook</em> is available now on <strong>Amazon Kindle</strong> ($2.99) &mdash; see the card below.</p>
       </div>
 
       <div class="book-grid">
@@ -725,6 +784,24 @@
           </div>
         </article>
 
+      </div>
+
+      <!-- KDP #1 English Original (Live · ASIN B0HYL6SDJX) -->
+      <div class="kdp-block" id="amazon-kindle">
+        <p class="kdp-kicker">New · English Original · The Verification &amp; Transition Series · Book 1</p>
+        <article class="card book-card kdp-card">
+          <img class="book-cover kdp-cover" src="../assets/kdp-cover-1600x2560.jpg" alt="Cover of AI-Era Hiring: The Verification Playbook" width="1600" height="2560" loading="lazy" />
+          <div class="book-body">
+            <p class="book-tag">Amazon Kindle · $2.99</p>
+            <h3>AI-Era Hiring: The Verification Playbook</h3>
+            <p class="book-sub">How Candidates Prove Judgment — and Why Employers Are Done Rewarding Polished Drafts</p>
+            <p class="book-meta">Yeonku Kim · Kindle eBook · 72 pages · English<br />Published December 31, 2026 · ASIN B0HYL6SDJX</p>
+            <p class="book-desc">AI can write the draft. It cannot sign it. A short, practical field guide for both sides of the hiring table: a 60–90 minute work sample with a deliberate flaw, four interview questions that separate candidates who verify from candidates who forward, a five-criterion rubric, the five layers of verification, and a 15-minute habit with a 15-item checklist.</p>
+            <div class="stores stores-kdp">
+              <a class="store store-amazon" href="https://www.amazon.com/dp/B0HYL6SDJX" target="_blank" rel="noopener">Amazon Kindle ↗<small>$2.99 · View on Amazon</small></a>
+            </div>
+          </div>
+        </article>
       </div>
     </section>
 
