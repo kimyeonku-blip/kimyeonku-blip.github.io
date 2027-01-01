@@ -262,7 +262,7 @@
     }
 
     /* ── press ── */
-    .press-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+    .press-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
     .press-card { display: flex; flex-direction: column; gap: 10px; text-decoration: none; transition: transform 0.18s, box-shadow 0.18s, border-color 0.18s; }
     .press-card:hover { transform: translateY(-2px); border-color: #CBD5E1; box-shadow: 0 16px 32px -22px rgba(24, 24, 27, 0.35); }
     .press-top { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
@@ -371,6 +371,7 @@
     /* ── responsive ── */
     @media (max-width: 900px) {
       .book-grid { grid-template-columns: 1fr; }
+      .press-grid { grid-template-columns: 1fr; }
     }
     @media (max-width: 760px) {
       .hero { grid-template-columns: 1fr; gap: 18px; padding: 24px 0 24px; justify-items: start; }
@@ -422,7 +423,49 @@
       .tools-links { grid-template-columns: 1fr; }
       .tools-cta h2 { font-size: 17.5px; }
     }
+
+    /* ── 접기/펼치기 (Progressive Disclosure) ── */
+    .sec-title-row { display: flex; align-items: center; gap: 8px 14px; flex-wrap: wrap; }
+    .sec-title-row h2 { margin: 0; }
+    .disc-count { display: inline-flex; align-items: center; padding: 5px 13px; border-radius: 999px; background: #E9EEF5; border: 1px solid #CFDAEA; color: var(--navy); font-size: 12.5px; font-weight: 800; line-height: 1.45; letter-spacing: 0.01em; white-space: nowrap; }
+    .disc-count b { color: var(--gold); font-weight: 800; }
+    .disc-wrap { position: relative; }
+    .disc-wrap.is-collapsed { overflow: hidden; }
+    .disc-fade { display: none; position: absolute; left: 0; right: 0; bottom: 0; height: 96px; pointer-events: none; background: linear-gradient(180deg, rgba(250, 249, 246, 0) 0%, rgba(250, 249, 246, 0.55) 50%, rgba(250, 249, 246, 0.97) 100%); }
+    .disc-wrap.is-collapsed .disc-fade { display: block; }
+    .posts-card .disc-fade { background: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.55) 50%, rgba(255, 255, 255, 0.97) 100%); }
+    .posts-card .disc-actions { margin: 18px 0 16px; }
+    .disc-actions { display: flex; justify-content: center; margin: 22px 0 0; }
+    .disc-actions[hidden], .disc-btn[hidden], .disc-panel[hidden] { display: none; }
+    .disc-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 12px 28px; border-radius: 999px; border: 2px solid var(--navy); background: var(--navy); color: #fff; font-family: inherit; font-size: 15.5px; font-weight: 800; letter-spacing: -0.01em; line-height: 1.3; text-align: center; cursor: pointer; -webkit-appearance: none; appearance: none; box-shadow: 0 14px 26px -14px rgba(15, 23, 42, 0.65), 0 2px 4px rgba(15, 23, 42, 0.12); transition: background 0.15s, color 0.15s, border-color 0.15s, box-shadow 0.15s, transform 0.15s; }
+    .disc-btn:hover { background: #0F172A; border-color: #0F172A; transform: translateY(-1px); box-shadow: 0 18px 30px -14px rgba(15, 23, 42, 0.7); }
+    .disc-btn:active { transform: translateY(0); }
+    .disc-btn .disc-extra { color: #F5C98A; font-weight: 800; }
+    .disc-btn .disc-arrow { font-size: 12px; line-height: 1; }
+    .disc-btn[aria-expanded="true"] { background: #fff; color: var(--navy); border-color: var(--navy); box-shadow: 0 2px 6px rgba(15, 23, 42, 0.10); }
+    .disc-btn[aria-expanded="true"] .disc-extra { color: var(--gold); }
+    .disc-btn[aria-expanded="true"]:hover { background: var(--soft); transform: translateY(-1px); }
+    .disc-detail { margin: 20px 0 0; }
+    .disc-detail .disc-actions { margin-top: 0; justify-content: flex-start; }
+    .disc-panel { margin-top: 14px; padding: 18px 20px; border: 1px solid var(--soft-line); border-radius: 14px; background: #fff; }
+    .disc-panel-label { margin: 0 0 6px; font-size: 12px; font-weight: 800; letter-spacing: 0.06em; color: var(--gold); }
+    .disc-panel-label + .disc-list { margin-top: 0; }
+    .disc-panel-label:not(:first-child) { margin-top: 16px; }
+    .disc-list { margin: 0; padding-left: 18px; font-size: 14px; line-height: 1.65; color: var(--muted); }
+    .disc-list li { margin: 3px 0; }
+    .disc-biblio { list-style: none; margin: 0; padding: 0; font-size: 13.5px; line-height: 1.65; color: var(--muted); }
+    .disc-biblio li { margin: 6px 0 0; overflow-wrap: anywhere; }
+    .disc-biblio li:first-child { margin-top: 0; }
+    .disc-biblio strong { color: var(--navy); font-weight: 800; }
+    .disc-biblio .isbn { display: block; margin-top: 1px; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.5px; color: var(--muted); }
+    @media (max-width: 760px) {
+      .disc-btn { width: 100%; max-width: 360px; padding: 12px 18px; font-size: 15px; }
+      .disc-detail .disc-actions { justify-content: center; }
+      .disc-panel { padding: 16px; }
+    }
   </style>
+  <noscript><style>.disc-panel[hidden]{display:block !important}.disc-actions{display:none !important}.disc-wrap{overflow:visible !important}.disc-fade{display:none !important}.disc-wrap .disc-body{max-height:none !important}</style></noscript>
+
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -646,17 +689,33 @@
         <p class="bio">
           韓國技術教育大學（KoreaTech）人力資源管理博士課程<br />
           仁荷大學 經營研究所（MBA）<br />
-          兼任教授<br />
-          前）中高齡就業協議會 顧問委員<br />
-          前）官民壯年就業協議會 專業委員<br />
-          前）新中年適合職務就業協議會 專業委員<br />
-          前）中高齡就業希望中心 外部講師
+          兼任教授
         </p>
         <p class="awards"><strong>獲獎：</strong>韓國僱傭勞動部長官表彰 · 中小企業中央會會長表彰 · 天安市長表彰（2次）</p>
         <div class="cta">
           <a class="btn btn-navy" href="#free-pdf">免費 PDF 檢查表</a>
           <a class="btn btn-outline" href="https://yeonkukim.substack.com/" target="_blank" rel="noopener">Substack・免費 12 頁摘要 PDF</a>
           <a class="btn btn-outline" href="https://www.youtube.com/@kimyeonku" target="_blank" rel="noopener">在 YouTube 觀看</a>
+        </div>
+
+        <div class="disc-detail">
+          <div class="disc-actions">
+            <button type="button" class="disc-btn" data-disc-toggle aria-expanded="false" aria-controls="author-detail" data-more="查看詳細經歷與書籍資訊" data-less="收合">查看詳細經歷與書籍資訊 <span class="disc-arrow" aria-hidden="true">&#9662;</span></button>
+          </div>
+          <div class="disc-panel" id="author-detail" hidden>
+            <p class="disc-panel-label">主要經歷</p>
+            <ul class="disc-list">
+              <li>前）中高齡就業協議會 顧問委員</li>
+              <li>前）官民壯年就業協議會 專業委員</li>
+              <li>前）新中年適合職務就業協議會 專業委員</li>
+              <li>前）中高齡就業希望中心 外部講師</li>
+            </ul>
+            <p class="disc-panel-label">書籍出版資訊</p>
+            <ul class="disc-biblio">
+              <li><strong>《就業！沒什麼大不了》 (취업! 그까이꺼)</strong><span class="isbn">ISBN 9791169297301（紙本）· 9791169297165（電子書）</span></li>
+              <li><strong>《退休！沒什麼大不了》 (은퇴! 그까이꺼)</strong><span class="isbn">ISBN 9791169297622（紙本）· 9791169297639（電子書）</span></li>
+            </ul>
+          </div>
         </div>
       </div>
     </section>
@@ -703,7 +762,7 @@
             <p class="book-tag">職涯篇</p>
             <h3>《就業！沒什麼大不了》<span class="ko-title" lang="ko">취업! 그까이꺼</span></h3>
             <p class="book-sub">AI 時代求職完全攻略指南</p>
-            <p class="book-meta">Simpleet（심플릿）· 454頁 · 韓文版 · 紙本 ₩20,000 / 電子書 ₩13,000<br />ISBN 9791169297301（紙本）· 9791169297165（電子書）</p>
+            <p class="book-meta">Simpleet（심플릿）· 454頁 · 韓文版 · 紙本 ₩20,000 / 電子書 ₩13,000</p>
             <p class="book-desc">不靠條列資歷，而是把自身強項與職務價值連結起來的履歷、面試與轉職實戰策略書。</p>
             <p class="book-ebook"><strong>海外讀者電子書 →</strong> 在 RIDI 或教保 eBook 購買數位版，即可立即閱讀。</p>
             <div class="stores">
@@ -720,7 +779,7 @@
             <p class="book-tag">退休篇</p>
             <h3>《退休！沒什麼大不了》<span class="ko-title" lang="ko">은퇴! 그까이꺼</span></h3>
             <p class="book-sub">不會失敗的退休策略</p>
-            <p class="book-meta">Simpleet（심플릿）· 336頁 · 韓文版 · 紙本 ₩17,000 / 電子書 ₩12,000<br />ISBN 9791169297622（紙本）· 9791169297639（電子書）</p>
+            <p class="book-meta">Simpleet（심플릿）· 336頁 · 韓文版 · 紙本 ₩17,000 / 電子書 ₩12,000</p>
             <p class="book-desc">為50歲預備退休者與30–40歲 FIRE 族設計的「退休後第一年規劃」，以及關係、日常節奏與第二人生收入路線圖。</p>
             <p class="book-ebook"><strong>海外讀者電子書 →</strong> 在 RIDI 或教保 eBook 購買數位版，即可立即閱讀。</p>
             <div class="stores">
@@ -887,72 +946,83 @@
     <section class="sec" id="videos" aria-labelledby="videos-title">
       <div class="sec-head">
         <p class="kicker">03 — YouTube</p>
-        <h2 id="videos-title">精選影片（韓文）</h2>
+        <div class="sec-title-row">
+          <h2 id="videos-title">精選影片（韓文）</h2>
+          <span class="disc-count" id="videos-count">共 <b>7</b> 部 · 顯示代表 <b>3</b> 部</span>
+        </div>
         <p class="lead">@kimyeonku 頻道的完整長片 — 把20年人力資源與招募經驗，轉化為職涯與退休的實用指引。</p>
       </div>
-      <div class="video-grid">
-        <div>
-          <div class="video-embed video-facade" data-video="G-w-4_u_3ww" data-title="50歲初期退休後再就業面試：決定性淘汰的一句話與合格回答公式｜韓國 就職20年招募主管 Kim Yeon-ku">
-            <button type="button" class="video-play" aria-label="播放影片: 50歲初期退休後再就業面試：決定性淘汰的一句話與合格回答公式｜韓國 就職20年招募主管 Kim Yeon-ku">
-              <img src="https://i.ytimg.com/vi/G-w-4_u_3ww/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
-              <span class="play-icon" aria-hidden="true">&#9654;</span>
-            </button>
+      <div class="disc-wrap" data-disc="video" data-state="closed" data-peek="96">
+        <div class="disc-body" id="video-list">
+        <div class="video-grid">
+          <div data-keep>
+            <div class="video-embed video-facade" data-video="G-w-4_u_3ww" data-title="50歲初期退休後再就業面試：決定性淘汰的一句話與合格回答公式｜韓國 就職20年招募主管 Kim Yeon-ku">
+              <button type="button" class="video-play" aria-label="播放影片: 50歲初期退休後再就業面試：決定性淘汰的一句話與合格回答公式｜韓國 就職20年招募主管 Kim Yeon-ku">
+                <img src="https://i.ytimg.com/vi/G-w-4_u_3ww/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
+                <span class="play-icon" aria-hidden="true">&#9654;</span>
+              </button>
+            </div>
+            <p class="video-cap"><a href="https://www.youtube.com/watch?v=G-w-4_u_3ww" target="_blank" rel="noopener">【求職】50歲初期退休後再就業面試：決定性淘汰的一句話與合格回答公式｜韓國 就職20年招募主管 Kim Yeon-ku</a></p>
           </div>
-          <p class="video-cap"><a href="https://www.youtube.com/watch?v=G-w-4_u_3ww" target="_blank" rel="noopener">【求職】50歲初期退休後再就業面試：決定性淘汰的一句話與合格回答公式｜韓國 就職20年招募主管 Kim Yeon-ku</a></p>
-        </div>
-        <div>
-          <div class="video-embed video-facade" data-video="QIH56aPZkLg" data-title="20年招募主管如何3秒看穿 AI 寫的履歷">
-            <button type="button" class="video-play" aria-label="播放影片: 20年招募主管如何3秒看穿 AI 寫的履歷">
-              <img src="https://i.ytimg.com/vi/QIH56aPZkLg/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
-              <span class="play-icon" aria-hidden="true">&#9654;</span>
-            </button>
+          <div data-keep>
+            <div class="video-embed video-facade" data-video="QIH56aPZkLg" data-title="20年招募主管如何3秒看穿 AI 寫的履歷">
+              <button type="button" class="video-play" aria-label="播放影片: 20年招募主管如何3秒看穿 AI 寫的履歷">
+                <img src="https://i.ytimg.com/vi/QIH56aPZkLg/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
+                <span class="play-icon" aria-hidden="true">&#9654;</span>
+              </button>
+            </div>
+            <p class="video-cap"><a href="https://www.youtube.com/watch?v=QIH56aPZkLg" target="_blank" rel="noopener">【求職】20年招募主管如何3秒看穿 AI 寫的履歷</a></p>
           </div>
-          <p class="video-cap"><a href="https://www.youtube.com/watch?v=QIH56aPZkLg" target="_blank" rel="noopener">【求職】20年招募主管如何3秒看穿 AI 寫的履歷</a></p>
-        </div>
-        <div>
-          <div class="video-embed video-facade" data-video="JdJaGWdSDeA" data-title="50歲退休後第一年，比錢更先崩壞的3件事">
-            <button type="button" class="video-play" aria-label="播放影片: 50歲退休後第一年，比錢更先崩壞的3件事">
-              <img src="https://i.ytimg.com/vi/JdJaGWdSDeA/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
-              <span class="play-icon" aria-hidden="true">&#9654;</span>
-            </button>
+          <div data-keep>
+            <div class="video-embed video-facade" data-video="JdJaGWdSDeA" data-title="50歲退休後第一年，比錢更先崩壞的3件事">
+              <button type="button" class="video-play" aria-label="播放影片: 50歲退休後第一年，比錢更先崩壞的3件事">
+                <img src="https://i.ytimg.com/vi/JdJaGWdSDeA/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
+                <span class="play-icon" aria-hidden="true">&#9654;</span>
+              </button>
+            </div>
+            <p class="video-cap"><a href="https://www.youtube.com/watch?v=JdJaGWdSDeA" target="_blank" rel="noopener">【退休】50歲退休後第一年，比錢更先崩壞的3件事</a></p>
           </div>
-          <p class="video-cap"><a href="https://www.youtube.com/watch?v=JdJaGWdSDeA" target="_blank" rel="noopener">【退休】50歲退休後第一年，比錢更先崩壞的3件事</a></p>
         </div>
+        <p class="cc-line"><span class="cc-badge">CC</span> <strong>播放器內建字幕：</strong> English / 日本語 / 繁體中文 — 請在 YouTube 影片設定中開啟字幕（CC）。</p>
+        <div class="shorts-band disc-extra-item">
+          <h3 class="shorts-title"><span class="shorts-pill" aria-hidden="true">SHORTS</span>短影音 · 1分鐘掌握核心</h3>
+          <div class="shorts-grid">
+            <a class="shorts-card" href="https://www.youtube.com/shorts/AWB0bCh-b6E" target="_blank" rel="noopener" aria-label="播放短影音: 轉職談年薪，說「依公司規定」就吃虧" title="轉職談年薪，說「依公司規定」就吃虧">
+              <img src="https://i.ytimg.com/vi/AWB0bCh-b6E/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
+              <span class="shorts-shade" aria-hidden="true"></span>
+              <span class="shorts-badge">SHORTS</span>
+              <span class="shorts-play" aria-hidden="true">&#9654;</span>
+              <span class="shorts-cap">轉職談年薪，說「依公司規定」就吃虧</span>
+            </a>
+            <a class="shorts-card" href="https://www.youtube.com/shorts/y_V3hhc7L50" target="_blank" rel="noopener" aria-label="播放短影音: 4050 面試，一句話立刻淘汰" title="4050 面試，一句話立刻淘汰">
+              <img src="https://i.ytimg.com/vi/y_V3hhc7L50/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
+              <span class="shorts-shade" aria-hidden="true"></span>
+              <span class="shorts-badge">SHORTS</span>
+              <span class="shorts-play" aria-hidden="true">&#9654;</span>
+              <span class="shorts-cap">4050 面試，一句話立刻淘汰</span>
+            </a>
+            <a class="shorts-card" href="https://www.youtube.com/shorts/dXPK2G3UDw4" target="_blank" rel="noopener" aria-label="播放短影音: 退休後崩壞的3件事" title="退休後崩壞的3件事">
+              <img src="https://i.ytimg.com/vi/dXPK2G3UDw4/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
+              <span class="shorts-shade" aria-hidden="true"></span>
+              <span class="shorts-badge">SHORTS</span>
+              <span class="shorts-play" aria-hidden="true">&#9654;</span>
+              <span class="shorts-cap">退休後崩壞的3件事</span>
+            </a>
+            <a class="shorts-card" href="https://www.youtube.com/shorts/OMNIBiK-y5Q" target="_blank" rel="noopener" aria-label="播放短影音: AI 履歷3行總結" title="AI 履歷3行總結">
+              <img src="https://i.ytimg.com/vi/OMNIBiK-y5Q/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
+              <span class="shorts-shade" aria-hidden="true"></span>
+              <span class="shorts-badge">SHORTS</span>
+              <span class="shorts-play" aria-hidden="true">&#9654;</span>
+              <span class="shorts-cap">AI 履歷3行總結</span>
+            </a>
+          </div>
+          <p class="shorts-foot"><a class="btn btn-navy" href="https://www.youtube.com/@kimyeonku?sub_confirmation=1" target="_blank" rel="noopener">訂閱頻道 →</a></p>
+        </div>
+        </div>
+        <div class="disc-fade" aria-hidden="true"></div>
       </div>
-      <p class="cc-line"><span class="cc-badge">CC</span> <strong>播放器內建字幕：</strong> English / 日本語 / 繁體中文 — 請在 YouTube 影片設定中開啟字幕（CC）。</p>
-      <div class="shorts-band">
-        <h3 class="shorts-title"><span class="shorts-pill" aria-hidden="true">SHORTS</span>短影音 · 1分鐘掌握核心</h3>
-        <div class="shorts-grid">
-          <a class="shorts-card" href="https://www.youtube.com/shorts/AWB0bCh-b6E" target="_blank" rel="noopener" aria-label="播放短影音: 轉職談年薪，說「依公司規定」就吃虧" title="轉職談年薪，說「依公司規定」就吃虧">
-            <img src="https://i.ytimg.com/vi/AWB0bCh-b6E/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
-            <span class="shorts-shade" aria-hidden="true"></span>
-            <span class="shorts-badge">SHORTS</span>
-            <span class="shorts-play" aria-hidden="true">&#9654;</span>
-            <span class="shorts-cap">轉職談年薪，說「依公司規定」就吃虧</span>
-          </a>
-          <a class="shorts-card" href="https://www.youtube.com/shorts/y_V3hhc7L50" target="_blank" rel="noopener" aria-label="播放短影音: 4050 面試，一句話立刻淘汰" title="4050 面試，一句話立刻淘汰">
-            <img src="https://i.ytimg.com/vi/y_V3hhc7L50/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
-            <span class="shorts-shade" aria-hidden="true"></span>
-            <span class="shorts-badge">SHORTS</span>
-            <span class="shorts-play" aria-hidden="true">&#9654;</span>
-            <span class="shorts-cap">4050 面試，一句話立刻淘汰</span>
-          </a>
-          <a class="shorts-card" href="https://www.youtube.com/shorts/dXPK2G3UDw4" target="_blank" rel="noopener" aria-label="播放短影音: 退休後崩壞的3件事" title="退休後崩壞的3件事">
-            <img src="https://i.ytimg.com/vi/dXPK2G3UDw4/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
-            <span class="shorts-shade" aria-hidden="true"></span>
-            <span class="shorts-badge">SHORTS</span>
-            <span class="shorts-play" aria-hidden="true">&#9654;</span>
-            <span class="shorts-cap">退休後崩壞的3件事</span>
-          </a>
-          <a class="shorts-card" href="https://www.youtube.com/shorts/OMNIBiK-y5Q" target="_blank" rel="noopener" aria-label="播放短影音: AI 履歷3行總結" title="AI 履歷3行總結">
-            <img src="https://i.ytimg.com/vi/OMNIBiK-y5Q/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
-            <span class="shorts-shade" aria-hidden="true"></span>
-            <span class="shorts-badge">SHORTS</span>
-            <span class="shorts-play" aria-hidden="true">&#9654;</span>
-            <span class="shorts-cap">AI 履歷3行總結</span>
-          </a>
-        </div>
-        <p class="shorts-foot"><a class="btn btn-navy" href="https://www.youtube.com/@kimyeonku?sub_confirmation=1" target="_blank" rel="noopener">訂閱頻道 →</a></p>
+      <div class="disc-actions" hidden>
+        <button type="button" class="disc-btn" data-disc-btn="video" aria-expanded="false" aria-controls="video-list" data-more="查看全部 7 部影片" data-extra="(+4 部)" data-less="收合">查看全部 7 部影片 <span class="disc-extra">(+4 部)</span> <span class="disc-arrow" aria-hidden="true">&#9662;</span></button>
       </div>
     </section>
 
@@ -960,57 +1030,66 @@
     <section class="sec" id="press" aria-labelledby="press-title">
       <div class="sec-head">
         <p class="kicker">04 — 媒體</p>
-        <h2 id="press-title">媒體報導與專欄</h2>
+        <div class="sec-title-row">
+          <h2 id="press-title">媒體報導與專欄</h2>
+          <span class="disc-count" id="press-count">共 <b>5</b> 則 · 顯示最新 <b>3</b> 則</span>
+        </div>
         <p class="lead">韓國媒體精選報導與投書。</p>
       </div>
-      <div class="press-grid">
-        <a class="card press-card" href="https://yehavha.com/column/kim-yeonku-verifiable-career-record-ai-cover-letter" target="_blank" rel="noopener">
-          <span class="press-top">
-            <span class="badge badge-gold">YEHAVHA NEWS</span>
-            <span class="badge">NEXUS COLUMN</span>
-            <span class="press-date">2026-12-30 · Yeonku Kim 專欄</span>
-          </span>
-          <h3>AI 代寫「完美自傳」的時代，20 年招募主管真正在中高齡求職者身上確認的事</h3>
-          <p class="press-desc">AI 代筆句子的時代越是來臨，招募的重心就越從「說法」移到「紀錄」——專有名詞、數字與失敗的段落、用三格整理的問題解決紀錄，以及只把 AI 當整理工具的 30 分鐘檢查法。</p>
-          <p class="press-more">閱讀專欄 →</p>
-        </a>
-        <a class="card press-card" href="https://www.sisaenews.com/news/articleView.html?idxno=12318" target="_blank" rel="noopener">
-          <span class="press-top">
-            <span class="badge badge-gold">Sisa Economy News</span>
-            <span class="press-date">2026-12-29 · 專家專欄</span>
-          </span>
-          <h3>[專家專欄] 為什麼比起善用AI的人，能驗證AI答案的人會先被選中</h3>
-          <p class="press-desc">企業看重的能力正從「會不會用AI」轉向「能不能驗證AI的答案」——建立準則的能力、詢問「修改了什麼」的面試，以及求職者與大學應打好的基本功，一次說清楚。</p>
-          <p class="press-more">閱讀專欄 →</p>
-        </a>
-        <a class="card press-card" href="https://www.seniortimes.kr/news/articleView.html?idxno=3012358" target="_blank" rel="noopener">
-          <span class="press-top">
-            <span class="badge badge-gold">Senior Times</span>
-            <span class="badge">頭版最上方頭條</span>
-            <span class="press-date">2026-12-29 · Yeonku Kim 專欄</span>
-          </span>
-          <h3>退休後「名片」可以放下，「資歷」別一起抹去 — 50 歲族群常忽略的 3 個重設計原則</h3>
-          <p class="press-desc">不是用職稱、而是用「解決過的問題」重寫職涯的方法、第二人生收入的三層結構，以及每日時間表的重新設計 — 中高年第二人生的 3 個原則。</p>
-          <p class="press-more">閱讀文章 →</p>
-        </a>
-        <a class="card press-card" href="https://cheonanseniortimes.kr/news/view.php?no=941" target="_blank" rel="noopener">
-          <span class="press-top">
-            <span class="badge">Cheonan Senior Times</span>
-            <span class="press-date">2026-12-27 · 推薦好書</span>
-          </span>
-          <h3>作家 Yeonku Kim · 沒什麼大不了系列（推薦好書）</h3>
-          <p class="press-desc">《就業！沒什麼大不了》與《退休！沒什麼大不了》兩書獲選為推薦好書。</p>
-          <p class="press-more">閱讀報導 →</p>
-        </a>
-        <a class="card press-card" href="https://senioredupro.com/%ED%87%B4%EC%A7%81-%ED%9B%84-%EC%B2%AB-1%EB%85%84-3%EA%B0%80%EC%A7%80-%EC%9D%80%ED%87%B4%EC%A0%84%EB%9E%B5/" target="_blank" rel="noopener">
-          <span class="press-top">
-            <span class="badge badge-gold">Senior Edu Pro</span>
-            <span class="press-date">2026-12-28 · 專欄投書</span>
-          </span>
-          <h3>退休後第一年，比銀行存款更該先顧好的3件事</h3>
-          <p class="press-desc">守住退休後第一年的三項標準——每日節奏、人際關係與第二人生收入。</p>
-          <p class="press-more">閱讀專欄 →</p>
-        </a>
+      <div class="disc-wrap" data-disc="press" data-state="closed" data-peek="96">
+        <div class="disc-body press-grid" id="press-list">
+          <a class="card press-card" data-keep href="https://yehavha.com/column/kim-yeonku-verifiable-career-record-ai-cover-letter" target="_blank" rel="noopener">
+            <span class="press-top">
+              <span class="badge badge-gold">YEHAVHA NEWS</span>
+              <span class="badge">NEXUS COLUMN</span>
+              <span class="press-date">2026-12-30 · Yeonku Kim 專欄</span>
+            </span>
+            <h3>AI 代寫「完美自傳」的時代，20 年招募主管真正在中高齡求職者身上確認的事</h3>
+            <p class="press-desc">AI 代筆句子的時代越是來臨，招募的重心就越從「說法」移到「紀錄」——專有名詞、數字與失敗的段落、用三格整理的問題解決紀錄，以及只把 AI 當整理工具的 30 分鐘檢查法。</p>
+            <p class="press-more">閱讀專欄 →</p>
+          </a>
+          <a class="card press-card" data-keep href="https://www.sisaenews.com/news/articleView.html?idxno=12318" target="_blank" rel="noopener">
+            <span class="press-top">
+              <span class="badge badge-gold">Sisa Economy News</span>
+              <span class="press-date">2026-12-29 · 專家專欄</span>
+            </span>
+            <h3>[專家專欄] 為什麼比起善用AI的人，能驗證AI答案的人會先被選中</h3>
+            <p class="press-desc">企業看重的能力正從「會不會用AI」轉向「能不能驗證AI的答案」——建立準則的能力、詢問「修改了什麼」的面試，以及求職者與大學應打好的基本功，一次說清楚。</p>
+            <p class="press-more">閱讀專欄 →</p>
+          </a>
+          <a class="card press-card" data-keep href="https://www.seniortimes.kr/news/articleView.html?idxno=3012358" target="_blank" rel="noopener">
+            <span class="press-top">
+              <span class="badge badge-gold">Senior Times</span>
+              <span class="badge">頭版最上方頭條</span>
+              <span class="press-date">2026-12-29 · Yeonku Kim 專欄</span>
+            </span>
+            <h3>退休後「名片」可以放下，「資歷」別一起抹去 — 50 歲族群常忽略的 3 個重設計原則</h3>
+            <p class="press-desc">不是用職稱、而是用「解決過的問題」重寫職涯的方法、第二人生收入的三層結構，以及每日時間表的重新設計 — 中高年第二人生的 3 個原則。</p>
+            <p class="press-more">閱讀文章 →</p>
+          </a>
+          <a class="card press-card disc-extra-item" href="https://senioredupro.com/%ED%87%B4%EC%A7%81-%ED%9B%84-%EC%B2%AB-1%EB%85%84-3%EA%B0%80%EC%A7%80-%EC%9D%80%ED%87%B4%EC%A0%84%EB%9E%B5/" target="_blank" rel="noopener">
+            <span class="press-top">
+              <span class="badge badge-gold">Senior Edu Pro</span>
+              <span class="press-date">2026-12-28 · 專欄投書</span>
+            </span>
+            <h3>退休後第一年，比銀行存款更該先顧好的3件事</h3>
+            <p class="press-desc">守住退休後第一年的三項標準——每日節奏、人際關係與第二人生收入。</p>
+            <p class="press-more">閱讀專欄 →</p>
+          </a>
+          <a class="card press-card disc-extra-item" href="https://cheonanseniortimes.kr/news/view.php?no=941" target="_blank" rel="noopener">
+            <span class="press-top">
+              <span class="badge">Cheonan Senior Times</span>
+              <span class="press-date">2026-12-27 · 推薦好書</span>
+            </span>
+            <h3>作家 Yeonku Kim · 沒什麼大不了系列（推薦好書）</h3>
+            <p class="press-desc">《就業！沒什麼大不了》與《退休！沒什麼大不了》兩書獲選為推薦好書。</p>
+            <p class="press-more">閱讀報導 →</p>
+          </a>
+        </div>
+        <div class="disc-fade" aria-hidden="true"></div>
+      </div>
+      <div class="disc-actions" hidden>
+        <button type="button" class="disc-btn" data-disc-btn="press" aria-expanded="false" aria-controls="press-list" data-more="查看全部 5 則" data-extra="(+2 則)" data-less="收合">查看全部 5 則 <span class="disc-extra">(+2 則)</span> <span class="disc-arrow" aria-hidden="true">&#9662;</span></button>
       </div>
     </section>
 
@@ -1157,6 +1236,171 @@
         bar.hidden = true;
       });
       bar.hidden = false;
+    })();
+  </script>
+  <script>
+    /* Progressive disclosure: 기본 3개 노출 + 페이드 + 펼치기/접기. JS가 없으면 전체 노출. */
+    (function () {
+      var PEEK_DEFAULT = 96;
+
+      function renderButton(btn, expanded) {
+        var label = expanded ? btn.getAttribute('data-less') : btn.getAttribute('data-more');
+        var extra = expanded ? '' : (btn.getAttribute('data-extra') || '');
+        if (label === null) return;
+        while (btn.firstChild) btn.removeChild(btn.firstChild);
+        btn.appendChild(document.createTextNode(label + ' '));
+        if (extra) {
+          var sp = document.createElement('span');
+          sp.className = 'disc-extra';
+          sp.textContent = extra;
+          btn.appendChild(sp);
+          btn.appendChild(document.createTextNode(' '));
+        }
+        var ar = document.createElement('span');
+        ar.className = 'disc-arrow';
+        ar.setAttribute('aria-hidden', 'true');
+        ar.textContent = expanded ? '\u25B4' : '\u25BE';
+        btn.appendChild(ar);
+      }
+
+      function toggleLinks(el, disabled) {
+        var links = (el.matches && el.matches('a,button')) ? [el] : Array.prototype.slice.call(el.querySelectorAll('a,button'));
+        for (var i = 0; i < links.length; i++) {
+          if (disabled) links[i].setAttribute('tabindex', '-1');
+          else links[i].removeAttribute('tabindex');
+        }
+      }
+
+      function setExtras(wrap, collapsed) {
+        var extras = wrap.querySelectorAll('.disc-extra-item');
+        for (var i = 0; i < extras.length; i++) {
+          var el = extras[i];
+          if ('inert' in el) el.inert = collapsed;
+          toggleLinks(el, collapsed);
+          if (collapsed) el.setAttribute('aria-hidden', 'true');
+          else el.removeAttribute('aria-hidden');
+        }
+      }
+
+      function measure(wrap) {
+        var keep = wrap.querySelectorAll('[data-keep]');
+        var wr = wrap.getBoundingClientRect();
+        var max = 0;
+        for (var i = 0; i < keep.length; i++) {
+          var b = keep[i].getBoundingClientRect().bottom - wr.top;
+          if (b > max) max = b;
+        }
+        var peek = parseInt(wrap.getAttribute('data-peek'), 10);
+        if (isNaN(peek)) peek = PEEK_DEFAULT;
+        return Math.ceil(max + peek);
+      }
+
+      function applyWrap(wrap) {
+        var body = wrap.querySelector('.disc-body');
+        var btn = document.querySelector('[data-disc-btn="' + wrap.getAttribute('data-disc') + '"]');
+        var collapsed = wrap.getAttribute('data-state') !== 'open';
+        if (collapsed) {
+          wrap.classList.add('is-collapsed');
+          if (body) body.style.maxHeight = measure(wrap) + 'px';
+        } else {
+          wrap.classList.remove('is-collapsed');
+          if (body) body.style.maxHeight = 'none';
+        }
+        setExtras(wrap, collapsed);
+        if (btn) {
+          if (btn.parentNode && btn.parentNode.hasAttribute('hidden')) btn.parentNode.removeAttribute('hidden');
+          btn.setAttribute('aria-expanded', collapsed ? 'false' : 'true');
+          renderButton(btn, !collapsed);
+        }
+      }
+
+      var wraps = Array.prototype.slice.call(document.querySelectorAll('[data-disc]'));
+      var i;
+      for (i = 0; i < wraps.length; i++) {
+        (function (wrap) {
+          applyWrap(wrap);
+          var btn = document.querySelector('[data-disc-btn="' + wrap.getAttribute('data-disc') + '"]');
+          if (!btn) return;
+          btn.addEventListener('click', function () {
+            var wasOpen = wrap.getAttribute('data-state') === 'open';
+            wrap.setAttribute('data-state', wasOpen ? 'closed' : 'open');
+            applyWrap(wrap);
+            if (wasOpen) {
+              var top = wrap.getBoundingClientRect().top;
+              if (top < 70) window.scrollBy(0, top - 110);
+            }
+          });
+        })(wraps[i]);
+      }
+
+      /* 칼럼 목록(#popular-posts): 트랙 필터 탭과 연동해 보이는 항목 기준 상위 3건만 남기고 나머지는 접기 */
+      var pwrap = document.querySelector('[data-disc="posts"]');
+      if (pwrap) {
+        var pbtn = document.querySelector('[data-disc-btn="posts"]');
+        var pcount = pwrap.getAttribute('data-count-id') ? document.getElementById(pwrap.getAttribute('data-count-id')) : null;
+        var pitems = Array.prototype.slice.call(pwrap.querySelectorAll('.post-item'));
+        var tplCount = pwrap.getAttribute('data-tpl-count') || '';
+        var tplMore = pbtn ? (pbtn.getAttribute('data-tpl-more') || '') : '';
+        var tplExtra = pbtn ? (pbtn.getAttribute('data-tpl-extra') || '') : '';
+        var fillTpl = function (t, n, x) { return t.replace(/\{N\}/g, n).replace(/\{X\}/g, x); };
+        var recalcPosts = function () {
+          var vis = [];
+          var k;
+          for (k = 0; k < pitems.length; k++) { if (!pitems[k].hidden) vis.push(pitems[k]); }
+          var n = vis.length;
+          var x = n > 3 ? n - 3 : 0;
+          for (k = 0; k < pitems.length; k++) {
+            var rank = vis.indexOf(pitems[k]);
+            if (rank > -1 && rank < 3) {
+              pitems[k].setAttribute('data-keep', '');
+              pitems[k].classList.remove('disc-extra-item');
+            } else {
+              pitems[k].removeAttribute('data-keep');
+              pitems[k].classList.add('disc-extra-item');
+            }
+          }
+          if (pcount && tplCount) pcount.innerHTML = fillTpl(tplCount, n, x);
+          if (pbtn) {
+            if (tplMore) pbtn.setAttribute('data-more', fillTpl(tplMore, n, x));
+            if (tplExtra) pbtn.setAttribute('data-extra', fillTpl(tplExtra, n, x));
+            var pact = pbtn.parentNode;
+            if (pact && pact.classList && pact.classList.contains('disc-actions')) pact.hidden = (x <= 0);
+          }
+          applyWrap(pwrap);
+        };
+        recalcPosts();
+        var ptabs = document.querySelectorAll('.tab[data-filter]');
+        for (i = 0; i < ptabs.length; i++) ptabs[i].addEventListener('click', recalcPosts);
+      }
+
+      var dbtns = Array.prototype.slice.call(document.querySelectorAll('[data-disc-toggle]'));
+      for (i = 0; i < dbtns.length; i++) {
+        (function (btn) {
+          var panel = document.getElementById(btn.getAttribute('aria-controls'));
+          if (!panel) return;
+          btn.addEventListener('click', function () {
+            var open = btn.getAttribute('aria-expanded') === 'true';
+            panel.hidden = open;
+            btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+            renderButton(btn, !open);
+          });
+        })(dbtns[i]);
+      }
+
+      function refresh() {
+        for (var j = 0; j < wraps.length; j++) {
+          if (wraps[j].getAttribute('data-state') !== 'open') applyWrap(wraps[j]);
+        }
+      }
+      var timer = null;
+      window.addEventListener('resize', function () {
+        if (timer) clearTimeout(timer);
+        timer = setTimeout(refresh, 120);
+      });
+      window.addEventListener('load', refresh);
+      if (document.fonts && document.fonts.ready && document.fonts.ready.then) {
+        document.fonts.ready.then(refresh);
+      }
     })();
   </script>
 </body>
