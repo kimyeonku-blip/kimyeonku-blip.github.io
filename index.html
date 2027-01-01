@@ -464,6 +464,8 @@
     .disc-wrap.is-collapsed { overflow: hidden; }
     .disc-fade { display: none; position: absolute; left: 0; right: 0; bottom: 0; height: 96px; pointer-events: none; background: linear-gradient(180deg, rgba(250, 249, 246, 0) 0%, rgba(250, 249, 246, 0.55) 50%, rgba(250, 249, 246, 0.97) 100%); }
     .disc-wrap.is-collapsed .disc-fade { display: block; }
+    .posts-card .disc-fade { background: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, rgba(255, 255, 255, 0.55) 50%, rgba(255, 255, 255, 0.97) 100%); }
+    .posts-card .disc-actions { margin: 18px 0 16px; }
     .disc-actions { display: flex; justify-content: center; margin: 22px 0 0; }
     .disc-actions[hidden], .disc-btn[hidden], .disc-panel[hidden] { display: none; }
     .disc-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 12px 28px; border-radius: 999px; border: 2px solid var(--navy); background: var(--navy); color: #fff; font-family: inherit; font-size: 15.5px; font-weight: 800; letter-spacing: -0.01em; line-height: 1.3; text-align: center; cursor: pointer; -webkit-appearance: none; appearance: none; box-shadow: 0 14px 26px -14px rgba(15, 23, 42, 0.65), 0 2px 4px rgba(15, 23, 42, 0.12); transition: background 0.15s, color 0.15s, border-color 0.15s, box-shadow 0.15s, transform 0.15s; }
@@ -1110,7 +1112,10 @@
     <section class="sec" id="popular-posts" aria-labelledby="posts-title">
       <div class="sec-head">
         <p class="kicker">05 — COLUMNS</p>
-        <h2 id="posts-title">최신 칼럼 &amp; 실전 가이드</h2>
+        <div class="sec-title-row">
+          <h2 id="posts-title">최신 칼럼 &amp; 실전 가이드</h2>
+          <span class="disc-count" id="posts-count">총 <b>9</b>건 중 최근 <b>3</b>건</span>
+        </div>
         <p class="lead">직접 쓴 실전 가이드 9편을 취업·은퇴 트랙으로 골라 읽어 보세요.</p>
       </div>
       <div class="posts-card">
@@ -1119,71 +1124,79 @@
           <button class="tab" type="button" data-filter="job" aria-pressed="false">취업<span class="n">6</span></button>
           <button class="tab" type="button" data-filter="retire" aria-pressed="false">은퇴<span class="n">4</span></button>
         </div>
-        <ul class="post-list" id="post-list">
-          <li class="post-item" data-track="job">
-            <a href="./posts/09-ordinary-spec-story-formula.html">
-              <span class="post-meta"><span class="tag">취업! 그까이꺼</span><time datetime="2026-12-31">2026-12-31</time></span>
-              <h3>스펙이 평범해도 최종 합격하는 지원자들의 스토리 공식</h3>
-              <p>‘장면 → 선택 → 변화 → 연결’ 4칸 스토리 공식과 5문장 템플릿, 30분 점검 체크리스트입니다.</p>
-            </a>
-          </li>
-          <li class="post-item" data-track="job">
-            <a href="./posts/08-interview-real-question.html">
-              <span class="post-meta"><span class="tag">취업! 그까이꺼</span><time datetime="2026-12-29">2026-12-29</time></span>
-              <h3>면접관이 “지원동기” 대신 진짜로 확인하는 한 가지</h3>
-              <p>면접관이 지원동기에서 진짜로 보는 ‘문제·경험·첫 행동’ 3칸과 4문장 공식, 3분 체크리스트입니다.</p>
-            </a>
-          </li>
-          <li class="post-item" data-track="retire">
-            <a href="./posts/07-50s-vs-fire-retirement.html">
-              <span class="post-meta"><span class="tag tag-retire">은퇴! 그까이꺼</span><time datetime="2026-12-26">2026-12-26</time></span>
-              <h3>50대 정년 vs 3040 파이어족, 은퇴 설계가 달라지는 핵심 지점 4가지</h3>
-              <p>소득 공백기·건강보험·정체성·제2의 일 4가지 기준을 한눈에 비교합니다.</p>
-            </a>
-          </li>
-          <li class="post-item" data-track="job">
-            <a href="./posts/01-ai-resume-mistakes.html">
-              <span class="post-meta"><span class="tag">취업! 그까이꺼</span><time datetime="2026-12-25">2026-12-25</time></span>
-              <h3>20년 채용담당자가 본 AI 시대 자소서 탈락 공통점 3가지</h3>
-              <p>매끈하지만 기억에 남지 않는 자소서를 피하고, 합격으로 이어지는 경험 정리 기준을 소개합니다.</p>
-            </a>
-          </li>
-          <li class="post-item" data-track="retire">
-            <a href="./posts/02-retirement-first-year.html">
-              <span class="post-meta"><span class="tag tag-retire">은퇴! 그까이꺼</span><time datetime="2026-12-25">2026-12-25</time></span>
-              <h3>퇴직 후 첫 1년에 무너지는 이유와 현실 체크리스트</h3>
-              <p>돈보다 먼저 무너지는 ‘하루의 구조’와 인간관계를 지키는 현실 점검표입니다.</p>
-            </a>
-          </li>
-          <li class="post-item" data-track="retire">
-            <a href="./posts/03-50s-retirement-checklist.html">
-              <span class="post-meta"><span class="tag tag-retire">은퇴! 그까이꺼</span><time datetime="2026-12-25">2026-12-25</time></span>
-              <h3>50대 퇴직 준비 체크리스트 (6개월 전부터 첫 1년까지)</h3>
-              <p>고정비·건강·하루 루틴·인간관계·제2의 일 4영역 점검표입니다.</p>
-            </a>
-          </li>
-          <li class="post-item" data-track="job">
-            <a href="./posts/04-ai-interview-questions.html">
-              <span class="post-meta"><span class="tag">취업! 그까이꺼</span><time datetime="2026-12-25">2026-12-25</time></span>
-              <h3>AI 시대 면접 질문과 합격하는 답변 공식 3가지</h3>
-              <p>꼬리 질문에 강해지는 결론→판단 근거→재현 가능성 3단 구조입니다.</p>
-            </a>
-          </li>
-          <li class="post-item" data-track="retire job">
-            <a href="./posts/05-second-career-after-retirement.html">
-              <span class="post-meta"><span class="tag tag-mix">은퇴 · 취업</span><time datetime="2026-12-25">2026-12-25</time></span>
-              <h3>은퇴 후 재취업·제2의 직업 현실 로드맵 (3단계)</h3>
-              <p>직함을 빼고 문제 해결 능력으로 경력을 번역하는 현실 전략입니다.</p>
-            </a>
-          </li>
-          <li class="post-item" data-track="job">
-            <a href="./posts/06-career-resume-template.html">
-              <span class="post-meta"><span class="tag">취업! 그까이꺼</span><time datetime="2026-12-25">2026-12-25</time></span>
-              <h3>경력기술서 작성법과 성과 수치화 예시</h3>
-              <p>업무 나열을 합격하는 성과 문장으로 바꾸는 공식과 전/후 예시입니다.</p>
-            </a>
-          </li>
-        </ul>
+        <div class="disc-wrap" data-disc="posts" data-state="closed" data-peek="96" data-count-id="posts-count" data-tpl-count="총 &lt;b&gt;{N}&lt;/b&gt;건 중 최근 &lt;b&gt;3&lt;/b&gt;건">
+          <div class="disc-body" id="posts-body">
+            <ul class="post-list" id="post-list">
+              <li class="post-item" data-keep data-track="job">
+                <a href="./posts/09-ordinary-spec-story-formula.html">
+                  <span class="post-meta"><span class="tag">취업! 그까이꺼</span><time datetime="2026-12-31">2026-12-31</time></span>
+                  <h3>스펙이 평범해도 최종 합격하는 지원자들의 스토리 공식</h3>
+                  <p>‘장면 → 선택 → 변화 → 연결’ 4칸 스토리 공식과 5문장 템플릿, 30분 점검 체크리스트입니다.</p>
+                </a>
+              </li>
+              <li class="post-item" data-keep data-track="job">
+                <a href="./posts/08-interview-real-question.html">
+                  <span class="post-meta"><span class="tag">취업! 그까이꺼</span><time datetime="2026-12-29">2026-12-29</time></span>
+                  <h3>면접관이 “지원동기” 대신 진짜로 확인하는 한 가지</h3>
+                  <p>면접관이 지원동기에서 진짜로 보는 ‘문제·경험·첫 행동’ 3칸과 4문장 공식, 3분 체크리스트입니다.</p>
+                </a>
+              </li>
+              <li class="post-item" data-keep data-track="retire">
+                <a href="./posts/07-50s-vs-fire-retirement.html">
+                  <span class="post-meta"><span class="tag tag-retire">은퇴! 그까이꺼</span><time datetime="2026-12-26">2026-12-26</time></span>
+                  <h3>50대 정년 vs 3040 파이어족, 은퇴 설계가 달라지는 핵심 지점 4가지</h3>
+                  <p>소득 공백기·건강보험·정체성·제2의 일 4가지 기준을 한눈에 비교합니다.</p>
+                </a>
+              </li>
+              <li class="post-item disc-extra-item" data-track="job">
+                <a href="./posts/01-ai-resume-mistakes.html">
+                  <span class="post-meta"><span class="tag">취업! 그까이꺼</span><time datetime="2026-12-25">2026-12-25</time></span>
+                  <h3>20년 채용담당자가 본 AI 시대 자소서 탈락 공통점 3가지</h3>
+                  <p>매끈하지만 기억에 남지 않는 자소서를 피하고, 합격으로 이어지는 경험 정리 기준을 소개합니다.</p>
+                </a>
+              </li>
+              <li class="post-item disc-extra-item" data-track="retire">
+                <a href="./posts/02-retirement-first-year.html">
+                  <span class="post-meta"><span class="tag tag-retire">은퇴! 그까이꺼</span><time datetime="2026-12-25">2026-12-25</time></span>
+                  <h3>퇴직 후 첫 1년에 무너지는 이유와 현실 체크리스트</h3>
+                  <p>돈보다 먼저 무너지는 ‘하루의 구조’와 인간관계를 지키는 현실 점검표입니다.</p>
+                </a>
+              </li>
+              <li class="post-item disc-extra-item" data-track="retire">
+                <a href="./posts/03-50s-retirement-checklist.html">
+                  <span class="post-meta"><span class="tag tag-retire">은퇴! 그까이꺼</span><time datetime="2026-12-25">2026-12-25</time></span>
+                  <h3>50대 퇴직 준비 체크리스트 (6개월 전부터 첫 1년까지)</h3>
+                  <p>고정비·건강·하루 루틴·인간관계·제2의 일 4영역 점검표입니다.</p>
+                </a>
+              </li>
+              <li class="post-item disc-extra-item" data-track="job">
+                <a href="./posts/04-ai-interview-questions.html">
+                  <span class="post-meta"><span class="tag">취업! 그까이꺼</span><time datetime="2026-12-25">2026-12-25</time></span>
+                  <h3>AI 시대 면접 질문과 합격하는 답변 공식 3가지</h3>
+                  <p>꼬리 질문에 강해지는 결론→판단 근거→재현 가능성 3단 구조입니다.</p>
+                </a>
+              </li>
+              <li class="post-item disc-extra-item" data-track="retire job">
+                <a href="./posts/05-second-career-after-retirement.html">
+                  <span class="post-meta"><span class="tag tag-mix">은퇴 · 취업</span><time datetime="2026-12-25">2026-12-25</time></span>
+                  <h3>은퇴 후 재취업·제2의 직업 현실 로드맵 (3단계)</h3>
+                  <p>직함을 빼고 문제 해결 능력으로 경력을 번역하는 현실 전략입니다.</p>
+                </a>
+              </li>
+              <li class="post-item disc-extra-item" data-track="job">
+                <a href="./posts/06-career-resume-template.html">
+                  <span class="post-meta"><span class="tag">취업! 그까이꺼</span><time datetime="2026-12-25">2026-12-25</time></span>
+                  <h3>경력기술서 작성법과 성과 수치화 예시</h3>
+                  <p>업무 나열을 합격하는 성과 문장으로 바꾸는 공식과 전/후 예시입니다.</p>
+                </a>
+              </li>
+            </ul>
+          </div>
+          <div class="disc-fade" aria-hidden="true"></div>
+        </div>
+        <div class="disc-actions" hidden>
+          <button type="button" class="disc-btn" data-disc-btn="posts" aria-expanded="false" aria-controls="posts-body" data-more="전체 9건 보기" data-extra="(+6건)" data-less="접기" data-tpl-more="전체 {N}건 보기" data-tpl-extra="(+{X}건)">전체 9건 보기 <span class="disc-extra">(+6건)</span> <span class="disc-arrow" aria-hidden="true">&#9662;</span></button>
+        </div>
       </div>
 
       <details class="library">
@@ -1451,6 +1464,46 @@
             }
           });
         })(wraps[i]);
+      }
+
+      /* 칼럼 목록(#popular-posts): 트랙 필터 탭과 연동해 보이는 항목 기준 상위 3건만 남기고 나머지는 접기 */
+      var pwrap = document.querySelector('[data-disc="posts"]');
+      if (pwrap) {
+        var pbtn = document.querySelector('[data-disc-btn="posts"]');
+        var pcount = pwrap.getAttribute('data-count-id') ? document.getElementById(pwrap.getAttribute('data-count-id')) : null;
+        var pitems = Array.prototype.slice.call(pwrap.querySelectorAll('.post-item'));
+        var tplCount = pwrap.getAttribute('data-tpl-count') || '';
+        var tplMore = pbtn ? (pbtn.getAttribute('data-tpl-more') || '') : '';
+        var tplExtra = pbtn ? (pbtn.getAttribute('data-tpl-extra') || '') : '';
+        var fillTpl = function (t, n, x) { return t.replace(/\{N\}/g, n).replace(/\{X\}/g, x); };
+        var recalcPosts = function () {
+          var vis = [];
+          var k;
+          for (k = 0; k < pitems.length; k++) { if (!pitems[k].hidden) vis.push(pitems[k]); }
+          var n = vis.length;
+          var x = n > 3 ? n - 3 : 0;
+          for (k = 0; k < pitems.length; k++) {
+            var rank = vis.indexOf(pitems[k]);
+            if (rank > -1 && rank < 3) {
+              pitems[k].setAttribute('data-keep', '');
+              pitems[k].classList.remove('disc-extra-item');
+            } else {
+              pitems[k].removeAttribute('data-keep');
+              pitems[k].classList.add('disc-extra-item');
+            }
+          }
+          if (pcount && tplCount) pcount.innerHTML = fillTpl(tplCount, n, x);
+          if (pbtn) {
+            if (tplMore) pbtn.setAttribute('data-more', fillTpl(tplMore, n, x));
+            if (tplExtra) pbtn.setAttribute('data-extra', fillTpl(tplExtra, n, x));
+            var pact = pbtn.parentNode;
+            if (pact && pact.classList && pact.classList.contains('disc-actions')) pact.hidden = (x <= 0);
+          }
+          applyWrap(pwrap);
+        };
+        recalcPosts();
+        var ptabs = document.querySelectorAll('.tab[data-filter]');
+        for (i = 0; i < ptabs.length; i++) ptabs[i].addEventListener('click', recalcPosts);
       }
 
       var dbtns = Array.prototype.slice.call(document.querySelectorAll('[data-disc-toggle]'));
