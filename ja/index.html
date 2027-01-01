@@ -295,79 +295,108 @@
     .footer-links a:hover { color: var(--gold); border-color: var(--gold); }
     .footer-copy { margin: 4px 0 0; font-size: 12.5px; color: var(--muted); }
 
-    /* ── 실무자용 키트 (B2B) ── */
-    .kit-card { position: relative; overflow: hidden; padding: 42px 44px 32px; border-radius: 24px; background: var(--navy); color: #fff; box-shadow: 0 30px 60px -38px rgba(15, 23, 42, 0.8); }
-    .kit-card::before { content: ""; position: absolute; top: -140px; right: -100px; width: 340px; height: 340px; border-radius: 50%; background: radial-gradient(circle, rgba(217, 119, 6, 0.24) 0%, rgba(217, 119, 6, 0) 68%); pointer-events: none; }
-    .kit-grid { position: relative; display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: 22px 40px; align-items: start; }
-    .kit-label { margin: 0 0 10px; color: #F5C98A; font-size: 11.5px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; line-height: 1.4; }
-    .kit-card h2 { margin: 0; color: #fff; font-size: clamp(25px, 3vw, 33px); font-weight: 800; letter-spacing: -0.03em; line-height: 1.25; }
-    .kit-desc { margin: 12px 0 0; color: #fff; font-size: 15.5px; font-weight: 700; line-height: 1.55; }
-    .kit-note { margin: 9px 0 0; color: #D6DCE6; font-size: 13.5px; line-height: 1.65; }
-    .kit-note strong { color: #F5C98A; font-weight: 800; }
-    .kit-prices { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-    .kit-price { display: flex; flex-direction: column; gap: 1px; min-width: 0; padding: 13px 15px; border-radius: 14px; background: rgba(255, 255, 255, 0.07); border: 1px solid rgba(255, 255, 255, 0.18); }
-    .kit-price.is-team { background: rgba(217, 119, 6, 0.16); border-color: rgba(245, 201, 138, 0.6); }
-    .kit-price-name { color: #D6DCE6; font-size: 12.5px; font-weight: 700; line-height: 1.4; }
-    .kit-price-val { color: #fff; font-size: 22px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.3; }
-    .kit-price-sub { color: #CBD5E1; font-size: 11.5px; font-weight: 600; line-height: 1.4; }
-    .kit-edition { margin: 8px 0 0; color: #CBD5E1; font-size: 11.5px; font-weight: 600; line-height: 1.5; }
-    .kit-actions { display: grid; gap: 9px; margin-top: 14px; }
-    .kit-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 13px 20px; border-radius: 14px; font-size: 15.5px; font-weight: 800; line-height: 1.3; text-align: center; text-decoration: none; transition: background 0.15s, color 0.15s, border-color 0.15s, transform 0.15s; }
-    .kit-btn:active { transform: translateY(1px); }
-    .kit-btn-primary { background: #B45309; color: #fff; border: 1px solid #B45309; box-shadow: 0 12px 24px -14px rgba(0, 0, 0, 0.7); }
-    .kit-btn-primary:hover { background: #92400E; border-color: #92400E; }
-    .kit-btn-ghost { background: transparent; color: #fff; border: 1.5px solid rgba(255, 255, 255, 0.62); }
-    .kit-btn-ghost:hover { background: #fff; color: var(--navy); border-color: #fff; }
-    .kit-trust { position: relative; margin: 22px 0 0; padding-top: 14px; border-top: 1px solid rgba(255, 255, 255, 0.18); color: #CBD5E1; font-size: 12.5px; font-weight: 600; line-height: 1.55; }
+    /* ── 실무 자료실 (Library · 대표 카드 2개) ── */
+    #b2c-packs, #kit { scroll-margin-top: 74px; }
+    .lib-head .kicker { margin: 0 0 8px; }
+    .lib-head h2 { font-family: var(--serif); font-weight: 800; }
+    .lib-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; align-items: start; }
+    .lib-card { position: relative; display: flex; flex-direction: column; gap: 12px; min-width: 0; padding: 34px 32px 28px; border-radius: 20px; background: var(--card); border: 1px solid var(--line); box-shadow: 0 1px 2px rgba(24, 24, 27, 0.03); }
+    .lib-card::before { content: ""; position: absolute; left: 32px; right: 32px; top: 0; height: 3px; border-radius: 0 0 3px 3px; background: var(--navy); }
+    .lib-card-hr::before { background: var(--gold); }
+    .lib-label { margin: 0; font-size: 12px; font-weight: 800; letter-spacing: 0.09em; text-transform: uppercase; color: var(--gold); line-height: 1.5; }
+    .lib-card h3 { margin: 0; font-family: var(--serif); font-size: clamp(22px, 2.4vw, 27px); font-weight: 800; color: var(--navy); letter-spacing: -0.02em; line-height: 1.3; }
+    .lib-desc { margin: 0; font-size: 14.5px; line-height: 1.7; color: var(--muted); }
+    .lib-desc strong { color: var(--navy); font-weight: 800; }
+    .lib-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: 0; font-size: 13px; font-weight: 600; color: var(--muted); line-height: 1.5; }
+    .lib-edition { display: inline-flex; align-items: center; padding: 3px 10px; border-radius: 999px; background: #E9EEF5; color: var(--navy); font-size: 11px; font-weight: 700; line-height: 1.5; white-space: nowrap; }
+    .lib-toc { padding: 14px 18px 12px; border: 1px solid var(--soft-line); border-radius: 14px; background: var(--bg); }
+    .lib-toc-label { margin: 0 0 6px; font-size: 11.5px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); line-height: 1.5; }
+    .lib-toc-list { list-style: none; margin: 0; padding: 0; }
+    .lib-toc-list li { display: flex; align-items: baseline; gap: 10px; padding: 7px 0; border-top: 1px dashed var(--soft-line); font-size: 13.5px; line-height: 1.55; color: var(--ink); }
+    .lib-toc-list li:first-child { border-top: 0; }
+    .lib-toc-n { flex: 0 0 auto; font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11.5px; font-weight: 700; color: var(--gold); letter-spacing: 0.04em; }
+    .lib-toc-t { flex: 1 1 auto; min-width: 0; font-weight: 600; }
+    .lib-toc-f { flex: 0 0 auto; font-size: 12px; color: var(--muted); white-space: nowrap; }
+    .lib-buy { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; margin-top: 2px; }
+    .lib-pricebox { display: flex; flex-direction: column; line-height: 1.25; }
+    .lib-price { font-family: var(--serif); font-size: 29px; font-weight: 800; letter-spacing: -0.02em; color: var(--navy); }
+    .lib-price-sub { font-size: 12.5px; font-weight: 600; color: var(--muted); }
+    .lib-btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 48px; padding: 12px 22px; border-radius: 12px; border: 1.5px solid var(--navy); background: var(--navy); color: #fff; font-family: inherit; font-size: 15px; font-weight: 800; line-height: 1.3; text-align: center; text-decoration: none; cursor: pointer; box-shadow: 0 12px 24px -18px rgba(15, 23, 42, 0.65); transition: background 0.15s, border-color 0.15s, color 0.15s, transform 0.15s; }
+    .lib-btn:hover { background: #0F172A; border-color: #0F172A; transform: translateY(-1px); }
+    .lib-btn:active { transform: translateY(0); }
+    .lib-btn-ghost { background: transparent; color: var(--navy); border: 1.5px solid var(--navy); box-shadow: none; font-size: 14px; font-weight: 700; min-height: 46px; }
+    .lib-btn-ghost:hover { background: var(--navy); border-color: var(--navy); color: #fff; }
+    .lib-details { margin-top: 2px; padding-top: 12px; border-top: 1px solid var(--line); }
+    .lib-details summary { display: flex; align-items: center; justify-content: space-between; gap: 10px; min-height: 44px; list-style: none; cursor: pointer; font-size: 14px; font-weight: 700; color: var(--navy); border-radius: 8px; }
+    .lib-details summary::-webkit-details-marker { display: none; }
+    .lib-details summary::after { content: "\25BE"; font-size: 12px; color: var(--gold); flex: 0 0 auto; transition: transform 0.15s; }
+    .lib-details[open] summary::after { transform: rotate(180deg); }
+    .lib-items { display: grid; gap: 10px; margin-top: 8px; }
+    .lib-item { display: flex; flex-direction: column; gap: 5px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 12px; background: var(--bg); text-decoration: none; color: var(--ink); transition: border-color 0.15s, background 0.15s; }
+    .lib-item:hover { border-color: var(--navy); background: #fff; }
+    .lib-item-tag { font-size: 11.5px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold); line-height: 1.5; }
+    .lib-item-title { font-size: 14.5px; font-weight: 800; color: var(--navy); line-height: 1.45; }
+    .lib-item-desc { font-size: 13px; color: var(--muted); line-height: 1.6; }
+    .lib-item-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; margin-top: 2px; }
+    .lib-item-price { font-size: 15px; font-weight: 800; color: var(--navy); }
+    .lib-item-go { font-size: 13px; font-weight: 700; color: var(--gold); }
+    .lib-tabs { display: inline-flex; flex-wrap: wrap; gap: 4px; max-width: 100%; margin: 2px 0 0; padding: 4px; border: 1px solid var(--soft-line); border-radius: 999px; background: var(--soft); }
+    .lib-tab { appearance: none; -webkit-appearance: none; border: 1px solid transparent; background: transparent; color: var(--muted); font-family: inherit; font-size: 13.5px; font-weight: 700; line-height: 1.3; min-height: 40px; padding: 9px 16px; border-radius: 999px; cursor: pointer; white-space: nowrap; transition: background 0.15s, color 0.15s, border-color 0.15s; }
+    .lib-tab:hover { color: var(--navy); }
+    .lib-tab[aria-selected="true"] { background: #fff; color: var(--navy); border-color: var(--line); box-shadow: 0 1px 3px rgba(15, 23, 42, 0.10); }
+    .lib-panel { display: flex; flex-direction: column; gap: 12px; }
+    .lib-panel[hidden] { display: none; }
+    .lib-license { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; padding: 15px 18px; border: 1px solid var(--soft-line); border-radius: 14px; background: var(--bg); }
+    .lib-license .lib-price { font-size: 27px; }
+    .lib-license-sub { font-size: 13px; font-weight: 600; color: var(--muted); }
+    .lib-edition-note { margin: 0; font-size: 12px; font-weight: 600; color: var(--muted); line-height: 1.55; }
+    .lib-trust { margin: 4px 0 0; padding-top: 12px; border-top: 1px solid var(--line); font-size: 12.5px; font-weight: 600; color: var(--muted); line-height: 1.55; }
+    .lib-note { margin: 22px 0 0; padding-top: 14px; border-top: 1px solid var(--line); font-size: 12.5px; color: var(--muted); line-height: 1.65; }
+
+    /* ── 언론보도 분류 탭 + 해외·글로벌 패널 ── */
+    .press-tabs { display: flex; gap: 8px; flex-wrap: wrap; margin: -4px 0 22px; }
+    .ptab { appearance: none; -webkit-appearance: none; border: 1px solid var(--line); background: #fff; color: var(--muted); font-family: inherit; font-size: 14px; font-weight: 700; line-height: 1.4; min-height: 42px; padding: 8px 16px; border-radius: 999px; cursor: pointer; transition: background 0.15s, color 0.15s, border-color 0.15s; }
+    .ptab:hover { border-color: var(--navy); color: var(--navy); }
+    .ptab[aria-selected="true"] { background: var(--navy); border-color: var(--navy); color: #fff; }
+    .ptab .n { margin-left: 4px; font-size: 12px; font-weight: 500; opacity: 0.72; }
+    .press-panel[hidden] { display: none; }
+    .gpress-now { padding: 28px 30px 26px; border: 1px solid var(--line); border-left: 4px solid var(--gold); border-radius: 16px; background: #FBF7EF; }
+    .gpress-top { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 10px; margin: 0 0 10px; }
+    .gpress-chip { display: inline-flex; align-items: center; padding: 4px 12px; border-radius: 999px; background: #E9EEF5; border: 1px solid #CFDAEA; color: var(--navy); font-size: 12px; font-weight: 800; letter-spacing: 0.02em; line-height: 1.5; }
+    .gpress-date { font-size: 12.5px; font-weight: 600; color: var(--muted); }
+    .gpress-now h3 { margin: 0; font-family: var(--serif); font-size: clamp(20px, 2.3vw, 24px); font-weight: 800; color: var(--navy); letter-spacing: -0.015em; line-height: 1.35; }
+    .gpress-desc { margin: 10px 0 0; font-size: 14.5px; line-height: 1.75; color: var(--muted); }
+    .gpress-desc strong { color: var(--navy); }
+    .gpress-truth { margin: 12px 0 0; padding: 10px 12px; border-radius: 10px; background: #fff; border: 1px solid var(--soft-line); font-size: 13px; line-height: 1.65; color: #5A4632; }
+    .gpress-truth strong { color: var(--navy); font-weight: 800; }
+    .gpress-channels { margin-top: 26px; }
+    .gpress-label { margin: 0 0 12px; font-size: 12px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); }
+    .gpress-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+    .gpress-card { display: flex; flex-direction: column; gap: 4px; padding: 18px 18px 16px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); text-decoration: none; color: var(--ink); transition: border-color 0.15s, transform 0.15s, box-shadow 0.15s; }
+    .gpress-card:hover { border-color: var(--navy); transform: translateY(-2px); box-shadow: 0 14px 28px -22px rgba(15, 23, 42, 0.45); }
+    .gpress-name { font-family: var(--serif); font-size: 18px; font-weight: 800; color: var(--navy); line-height: 1.3; }
+    .gpress-ch { flex: 1 1 auto; font-size: 12.5px; color: var(--muted); line-height: 1.55; }
+    .gpress-go { margin-top: 8px; font-size: 13px; font-weight: 700; color: var(--gold); }
+
+    @media (max-width: 900px) {
+      .lib-grid { grid-template-columns: 1fr; }
+      .gpress-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
     @media (max-width: 760px) {
-      .kit-card { padding: 28px 22px 24px; border-radius: 20px; }
-      .kit-grid { grid-template-columns: 1fr; gap: 18px; }
-      .kit-btn { width: 100%; }
-      .kit-trust { margin-top: 18px; }
+      .lib-card { padding: 28px 22px 22px; border-radius: 18px; }
+      .lib-card::before { left: 22px; right: 22px; }
+      .lib-buy { flex-direction: column; align-items: stretch; }
+      .lib-buy .lib-btn, .lib-panel .lib-btn, .lib-card > .lib-btn { width: 100%; }
+      .lib-tabs { display: flex; width: 100%; border-radius: 14px; }
+      .lib-tab { flex: 1 1 0; min-width: 0; padding: 9px 6px; border-radius: 10px; font-size: 12.5px; line-height: 1.3; white-space: normal; }
+      .lib-toc-list li { flex-wrap: nowrap; align-items: baseline; gap: 8px; }
+      .press-tabs { gap: 6px; }
+      .ptab { font-size: 13px; padding: 7px 13px; }
+      .gpress-now { padding: 22px 20px; border-radius: 14px; }
     }
-    @media (max-width: 400px) {
-      .kit-price { padding: 12px 11px; }
-      .kit-price-val { font-size: 20px; }
-      .kit-btn { font-size: 14.5px; padding: 13px 14px; }
+    @media (max-width: 480px) {
+      .gpress-grid { grid-template-columns: 1fr; }
     }
-
-
-    /* ── B2C 실무팩 4종 ── */
-    .b2c-head { margin-bottom: 22px; }
-    .b2c-head .kicker { margin: 0 0 8px; }
-    .b2c-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
-    .b2c-card { position: relative; display: flex; flex-direction: column; gap: 10px; padding: 26px 26px 24px; border-radius: 22px; background: var(--card); border: 1px solid var(--line); box-shadow: 0 1px 2px rgba(24, 24, 27, 0.03); text-decoration: none; color: var(--ink); overflow: hidden; transition: transform 0.15s, box-shadow 0.15s, border-color 0.15s; }
-    .b2c-card:hover { transform: translateY(-2px); box-shadow: 0 22px 44px -28px rgba(15, 23, 42, 0.45); border-color: #D8D2C4; }
-    .b2c-card.is-bundle { background: var(--navy); border-color: var(--navy); color: #fff; box-shadow: 0 30px 60px -38px rgba(15, 23, 42, 0.8); }
-    .b2c-card.is-bundle::before { content: ""; position: absolute; top: -120px; right: -90px; width: 280px; height: 280px; border-radius: 50%; background: radial-gradient(circle, rgba(217, 119, 6, 0.26) 0%, rgba(217, 119, 6, 0) 68%); pointer-events: none; }
-    .b2c-top { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
-    .b2c-tag { font-size: 11.5px; font-weight: 800; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); line-height: 1.4; }
-    .is-bundle .b2c-tag { color: #F5C98A; }
-    .b2c-save { display: inline-flex; align-items: center; padding: 5px 12px; border-radius: 999px; background: #B45309; color: #fff; font-size: 12.5px; font-weight: 800; letter-spacing: 0.01em; white-space: nowrap; box-shadow: 0 10px 20px -12px rgba(0, 0, 0, 0.65); }
-    .b2c-card h3 { position: relative; margin: 0; font-size: 20px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.35; color: var(--navy); }
-    .is-bundle h3 { color: #fff; }
-    .b2c-desc { position: relative; margin: 0; font-size: 14px; line-height: 1.6; color: var(--muted); flex: 1 1 auto; }
-    .is-bundle .b2c-desc { color: #D6DCE6; }
-    .b2c-edition { position: relative; align-self: flex-start; display: inline-flex; align-items: center; padding: 3px 10px; border-radius: 999px; background: #E9EEF5; color: var(--navy); font-size: 11px; font-weight: 700; letter-spacing: 0.01em; line-height: 1.5; }
-    .is-bundle .b2c-edition { background: rgba(255, 255, 255, 0.12); color: #D6DCE6; }
-    .b2c-foot { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 4px; }
-    .b2c-pricebox { display: flex; flex-direction: column; line-height: 1.2; }
-    .b2c-was { font-size: 12.5px; font-weight: 700; color: var(--muted); text-decoration: line-through; }
-    .is-bundle .b2c-was { color: #CBD5E1; }
-    .b2c-price { font-size: 22px; font-weight: 800; letter-spacing: -0.02em; color: var(--navy); }
-    .is-bundle .b2c-price { color: #fff; }
-    .b2c-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 10px 18px; border-radius: 12px; background: #B45309; color: #fff; font-size: 14.5px; font-weight: 800; white-space: nowrap; box-shadow: 0 10px 22px -14px rgba(0, 0, 0, 0.6); }
-    .b2c-card.is-bundle .b2c-btn { background: #F5C98A; color: #1E293B; box-shadow: none; }
-    @media (max-width: 760px) {
-      .b2c-grid { grid-template-columns: 1fr; gap: 14px; }
-      .b2c-card { padding: 22px 20px 20px; border-radius: 18px; }
-      .b2c-card h3 { font-size: 18.5px; }
-    }
-    @media (max-width: 400px) {
-      .b2c-foot { flex-wrap: wrap; }
-      .b2c-btn { width: 100%; }
-    }
-
     /* ── responsive ── */
     @media (max-width: 900px) {
       .book-grid { grid-template-columns: 1fr; }
@@ -796,107 +825,88 @@
       </div>
     </section>
 
-    <!-- 실무자용 키트 (B2B) -->
-    <section class="sec" id="kit" aria-labelledby="kit-title">
-      <div class="kit-card">
-        <div class="kit-grid">
-          <div class="kit-copy">
-            <p class="kit-label">人事・採用担当者向け</p>
-            <h2 id="kit-title">AI時代 採用検証キット</h2>
-            <p class="kit-desc">30項目スコアカード · 検証面接質問60選 · テンプレート8種</p>
-            <p class="kit-note"><strong>AI判定ツールではありません。</strong>AIで整えられた応募書類を、検証可能な採用判断に変える実務キットです。</p>
+    <!-- 실무 자료실: 개인용(올인원 실무팩) + 기업·HR(채용 검증 키트) -->
+    <section class="sec" id="library" aria-labelledby="library-title">
+      <div class="sec-head lib-head">
+        <p class="kicker">PRACTICAL LIBRARY</p>
+        <h2 id="library-title">実務資料室</h2>
+        <p class="lead">現場でそのまま使える実務ツール集です。個人向けのキャリア・退職資料と、企業・人事担当者向けの採用検証ツールに分けてまとめました。</p>
+      </div>
+      <div class="lib-grid">
+        <article class="lib-card lib-card-personal" id="b2c-packs" aria-labelledby="b2c-title">
+          <p class="lib-label">個人向け · キャリア・退職の実務資料</p>
+          <h3 id="b2c-title">キャリア・退職 オールインワン実務パック</h3>
+          <p class="lib-desc">面接・給与交渉パック + 退職前90日プランナー + AI志望動機書リライト — 実務ファイル13点をまとめて。</p>
+          <p class="lib-meta"><span>実務ファイル13点（PDF・DOCX・XLSX）</span> <span class="lib-edition">English Edition</span></p>
+          <div class="lib-toc">
+            <p class="lib-toc-label">構成</p>
+            <ol class="lib-toc-list">
+              <li><span class="lib-toc-n">01</span><span class="lib-toc-t">ミッドキャリア面接・給与交渉ディフェンスパック</span><span class="lib-toc-f">5点</span></li>
+              <li><span class="lib-toc-n">02</span><span class="lib-toc-t">退職前90日・最初の1年 サバイバルプランナー</span><span class="lib-toc-f">4点</span></li>
+              <li><span class="lib-toc-n">03</span><span class="lib-toc-t">AI志望動機書「合格文」リライト・ワークブック</span><span class="lib-toc-f">4点</span></li>
+            </ol>
           </div>
-          <div class="kit-buy">
-            <div class="kit-prices" role="list">
-              <div class="kit-price" role="listitem">
-                <span class="kit-price-name">個人版</span>
-                <strong class="kit-price-val">$29</strong>
-                <span class="kit-price-sub">1名まで</span>
-              </div>
-              <div class="kit-price is-team" role="listitem">
-                <span class="kit-price-name">チーム版</span>
-                <strong class="kit-price-val">$99</strong>
-                <span class="kit-price-sub">最大10名</span>
-              </div>
+          <div class="lib-buy">
+            <span class="lib-pricebox">
+              <strong class="lib-price">$24</strong>
+              <span class="lib-price-sub">3種セット</span>
+            </span>
+            <a class="lib-btn" href="https://kimyeon6.gumroad.com/l/all-in-one-career-retirement-bundle" target="_blank" rel="noopener">内容を見る →</a>
+          </div>
+          <details class="lib-details">
+            <summary>個別パックを見る（3種）</summary>
+            <div class="lib-items">
+            <a class="lib-item" href="https://kimyeon6.gumroad.com/l/mid-career-interview-salary-defense-pack" target="_blank" rel="noopener">
+              <span class="lib-item-tag">1号 · 面接・給与交渉</span>
+              <span class="lib-item-title">ミッドキャリア面接・給与交渉ディフェンスパック</span>
+              <span class="lib-item-desc">合格回答30例 · 給与交渉スクリプト12場面 · 自動計算Excel — 5点。</span>
+              <span class="lib-item-foot"><span class="lib-item-price">$15</span><span class="lib-item-go">内容を見る →</span></span>
+            </a>
+            <a class="lib-item" href="https://kimyeon6.gumroad.com/l/90-day-retirement-year-one-planner" target="_blank" rel="noopener">
+              <span class="lib-item-tag">2号 · 退職準備</span>
+              <span class="lib-item-title">退職前90日・最初の1年 サバイバルプランナー</span>
+              <span class="lib-item-desc">D-90〜D+365 チェックリスト · 週間プランナー · 固定費の持ち月数計算 — 4点。</span>
+              <span class="lib-item-foot"><span class="lib-item-price">$12</span><span class="lib-item-go">内容を見る →</span></span>
+            </a>
+            <a class="lib-item" href="https://kimyeon6.gumroad.com/l/ai-cover-letter-rewriting-workbook" target="_blank" rel="noopener">
+              <span class="lib-item-tag">3号 · AI 志望動機書</span>
+              <span class="lib-item-title">AI志望動機書「合格文」リライト・ワークブック</span>
+              <span class="lib-item-desc">Before/After 25パターン · AI検証プロンプト15本 · 志望動機1ページ設計 — 4点。</span>
+              <span class="lib-item-foot"><span class="lib-item-price">$9</span><span class="lib-item-go">内容を見る →</span></span>
+            </a>
             </div>
-            <p class="kit-edition">English Edition · 購入ページとツールは英語版です</p>
-            <div class="kit-actions">
-              <a class="kit-btn kit-btn-primary" href="https://kimyeon6.gumroad.com/l/ai-hiring-verification-kit?option=BKEnDgxWZ9Jza1sd1zq1kg%3D%3D" target="_blank" rel="noopener">個人版 $29・購入 →</a>
-              <a class="kit-btn kit-btn-primary" href="https://kimyeon6.gumroad.com/l/ai-hiring-verification-kit?option=IhcOUtFEmirL6vowbXHLsg%3D%3D" target="_blank" rel="noopener">チーム版（最大10名）$99・購入 →</a>
-              <a class="kit-btn kit-btn-ghost" href="../downloads/ai-hiring-scorecard-1p-ja.pdf" target="_blank" rel="noopener">無料 1ページ スコアカードPDF</a>
+          </details>
+        </article>
+        <article class="lib-card lib-card-hr" id="kit" aria-labelledby="kit-title">
+          <p class="lib-label">企業・人事担当者向け</p>
+          <h3 id="kit-title">AI時代 採用検証キット</h3>
+          <p class="lib-desc">30項目スコアカード · 検証面接質問60選 · テンプレート8種</p>
+          <p class="lib-desc"><strong>AI判定ツールではありません。</strong>AIで整えられた応募書類を、検証可能な採用判断に変える実務キットです。</p>
+          <div class="lib-tabs" role="tablist" aria-label="ライセンスを選択">
+            <button type="button" class="lib-tab" role="tab" id="kit-tab-personal" aria-selected="true" aria-controls="kit-panel-personal" data-kit-tab="personal" tabindex="0">個人版</button>
+            <button type="button" class="lib-tab" role="tab" id="kit-tab-team" aria-selected="false" aria-controls="kit-panel-team" data-kit-tab="team" tabindex="-1">チーム版（最大10名）</button>
+          </div>
+          <div class="lib-panel" id="kit-panel-personal" role="tabpanel" aria-labelledby="kit-tab-personal">
+            <div class="lib-license">
+              <strong class="lib-price">$29</strong>
+              <span class="lib-license-sub">1名まで</span>
             </div>
+            <a class="lib-btn" href="https://kimyeon6.gumroad.com/l/ai-hiring-verification-kit?option=BKEnDgxWZ9Jza1sd1zq1kg%3D%3D" target="_blank" rel="noopener">個人版のご案内 →</a>
           </div>
-        </div>
-        <p class="kit-trust">採用実務20年以上 · 雇用労働部長官表彰の著者</p>
+          <div class="lib-panel" id="kit-panel-team" role="tabpanel" aria-labelledby="kit-tab-team" hidden>
+            <div class="lib-license">
+              <strong class="lib-price">$99</strong>
+              <span class="lib-license-sub">最大10名</span>
+            </div>
+            <a class="lib-btn" href="https://kimyeon6.gumroad.com/l/ai-hiring-verification-kit?option=IhcOUtFEmirL6vowbXHLsg%3D%3D" target="_blank" rel="noopener">チーム版のご案内 →</a>
+          </div>
+          <p class="lib-edition-note">English Edition · 購入ページとツールは英語版です</p>
+          <a class="lib-btn lib-btn-ghost" href="../downloads/ai-hiring-scorecard-1p-ja.pdf" target="_blank" rel="noopener">無料 1ページ スコアカードPDF</a>
+          <p class="lib-trust">採用実務20年以上 · 雇用労働部長官表彰の著者</p>
+        </article>
       </div>
-    </section>
-    <!-- B2C 실무팩 4종 (번들 + 3종) -->
-    <section class="sec" id="b2c-packs" aria-labelledby="b2c-title">
-      <div class="b2c-head">
-        <p class="kicker">B2C 実務パック · NEW</p>
-        <h2 id="b2c-title">キャリア・退職の実務パック 3種 + オールインワン・バンドル</h2>
-        <p class="lead">購入後すぐにZIPダウンロード · 実務ファイル13点（PDF・DOCX・XLSX）</p>
-      </div>
-      <div class="b2c-grid">
-        <a class="b2c-card is-bundle" href="https://kimyeon6.gumroad.com/l/all-in-one-career-retirement-bundle" target="_blank" rel="noopener">
-          <div class="b2c-top">
-            <span class="b2c-tag">BEST VALUE · オールインワン</span>
-            <span class="b2c-save">33% OFF</span>
-          </div>
-          <h3>3種オールインワン・バンドル</h3>
-          <p class="b2c-desc">面接・給与交渉パック + 退職前90日プランナー + AI志望動機書リライト — 実務ファイル13点をまとめて。</p>
-          <span class="b2c-edition">English Edition</span>
-          <div class="b2c-foot">
-            <span class="b2c-pricebox">
-              <span class="b2c-was">$36</span>
-              <span class="b2c-price">$24</span>
-            </span>
-            <span class="b2c-btn">バンドルを購入 →</span>
-          </div>
-        </a>
-        <a class="b2c-card" href="https://kimyeon6.gumroad.com/l/mid-career-interview-salary-defense-pack" target="_blank" rel="noopener">
-          <div class="b2c-top">
-            <span class="b2c-tag">1号 · 面接・給与交渉</span>
-          </div>
-          <h3>ミッドキャリア面接・給与交渉ディフェンスパック</h3>
-          <p class="b2c-desc">合格回答30例 · 給与交渉スクリプト12場面 · 自動計算Excel — 5点。</p>
-          <span class="b2c-edition">English Edition</span>
-          <div class="b2c-foot">
-            <span class="b2c-pricebox">
-              <span class="b2c-price">$15</span>
-            </span>
-            <span class="b2c-btn">購入する →</span>
-          </div>
-        </a>
-        <a class="b2c-card" href="https://kimyeon6.gumroad.com/l/90-day-retirement-year-one-planner" target="_blank" rel="noopener">
-          <div class="b2c-top">
-            <span class="b2c-tag">2号 · 退職準備</span>
-          </div>
-          <h3>退職前90日・最初の1年 サバイバルプランナー</h3>
-          <p class="b2c-desc">D-90〜D+365 チェックリスト · 週間プランナー · 固定費の持ち月数計算 — 4点。</p>
-          <span class="b2c-edition">English Edition</span>
-          <div class="b2c-foot">
-            <span class="b2c-pricebox">
-              <span class="b2c-price">$12</span>
-            </span>
-            <span class="b2c-btn">購入する →</span>
-          </div>
-        </a>
-        <a class="b2c-card" href="https://kimyeon6.gumroad.com/l/ai-cover-letter-rewriting-workbook" target="_blank" rel="noopener">
-          <div class="b2c-top">
-            <span class="b2c-tag">3号 · AI 志望動機書</span>
-          </div>
-          <h3>AI志望動機書「合格文」リライト・ワークブック</h3>
-          <p class="b2c-desc">Before/After 25パターン · AI検証プロンプト15本 · 志望動機1ページ設計 — 4点。</p>
-          <span class="b2c-edition">English Edition</span>
-          <div class="b2c-foot">
-            <span class="b2c-pricebox">
-              <span class="b2c-price">$9</span>
-            </span>
-            <span class="b2c-btn">購入する →</span>
-          </div>
-        </a>
-      </div>
+      <p class="lib-note">研究ノート — 20年以上の採用・労務の現場経験を実務ツールにまとめました。すべての資料はZIPで即時ダウンロードできます。</p>
+      <noscript><style>.lib-panel[hidden]{display:block !important}.lib-tabs{display:none !important}</style></noscript>
     </section>
 
     <!-- 02 Free PDF -->
@@ -1039,61 +1049,102 @@
         </div>
         <p class="lead">韓国メディアに掲載された記事と寄稿の一部です。</p>
       </div>
-      <div class="disc-wrap" data-disc="press" data-state="closed" data-peek="96">
-        <div class="disc-body press-grid" id="press-list">
-          <a class="card press-card" data-keep href="https://yehavha.com/column/kim-yeonku-verifiable-career-record-ai-cover-letter" target="_blank" rel="noopener">
-            <span class="press-top">
-              <span class="badge badge-gold">YEHAVHA NEWS</span>
-              <span class="badge">NEXUS COLUMN</span>
-              <span class="press-date">2026-12-30 · キム・ヨンク コラム</span>
-            </span>
-            <h3>AIが書いた『完璧な自己PR書』の時代、20年の採用担当者が中高年の応募者から本当に確かめること</h3>
-            <p class="press-desc">AIが文章を代わりに書く時代ほど、採用の重みは「言葉」から「記録」へ移る — 固有名詞・数字・失敗の段落、3つの枠で整理する問題解決の記録、AIを整える道具にだけ使う30分の点検まで解説。</p>
-            <p class="press-more">コラムを読む →</p>
-          </a>
-          <a class="card press-card" data-keep href="https://www.sisaenews.com/news/articleView.html?idxno=12318" target="_blank" rel="noopener">
-            <span class="press-top">
-              <span class="badge badge-gold">Sisa Economy News</span>
-              <span class="press-date">2026-12-29 · 専門家コラム</span>
-            </span>
-            <h3>[専門家コラム] AIをうまく使う人より『AIの答えを検証できる人』が先に選ばれる理由</h3>
-            <p class="press-desc">企業が求める力は「AIを使えるか」から「AIの答えを検証できるか」へ移っています — 基準を立てる力、「何を直したか」を問う面接、求職者と大学が備えるべき基礎力まで解説しました。</p>
-            <p class="press-more">コラムを読む →</p>
-          </a>
-          <a class="card press-card" data-keep href="https://www.seniortimes.kr/news/articleView.html?idxno=3012358" target="_blank" rel="noopener">
-            <span class="press-top">
-              <span class="badge badge-gold">Senior Times</span>
-              <span class="badge">一面トップ記事</span>
-              <span class="press-date">2026-12-29 · キム・ヨンク寄稿</span>
-            </span>
-            <h3>退職後「名刺」は手放しても「キャリア」まで消すな — 50代が見落とす再設計の3原則</h3>
-            <p class="press-desc">肩書きではなく「解決した問題」でキャリアを書き直す方法、第二の収入の3層構造、一日の時間割の再設計まで — 中高年のセカンドステージの3原則を解説。</p>
-            <p class="press-more">記事を読む →</p>
-          </a>
-          <a class="card press-card disc-extra-item" href="https://senioredupro.com/%ED%87%B4%EC%A7%81-%ED%9B%84-%EC%B2%AB-1%EB%85%84-3%EA%B0%80%EC%A7%80-%EC%9D%80%ED%87%B4%EC%A0%84%EB%9E%B5/" target="_blank" rel="noopener">
-            <span class="press-top">
-              <span class="badge badge-gold">Senior Edu Pro</span>
-              <span class="press-date">2026-12-28 · コラム寄稿</span>
-            </span>
-            <h3>退職後1年目、預金口座より先に整えたい3つのこと</h3>
-            <p class="press-desc">退職後1年目を守る3つの基準 — 毎日の生活の構造、人間関係、セカンドキャリアの収入。</p>
-            <p class="press-more">コラムを読む →</p>
-          </a>
-          <a class="card press-card disc-extra-item" href="https://cheonanseniortimes.kr/news/view.php?no=941" target="_blank" rel="noopener">
-            <span class="press-top">
-              <span class="badge">Cheonan Senior Times</span>
-              <span class="press-date">2026-12-27 · おすすめ図書</span>
-            </span>
-            <h3>著者キム・ヨンク · 大したことないシリーズ（おすすめ図書）</h3>
-            <p class="press-desc">『就職！大したことない』『退職！大したことない』の2冊がおすすめ図書として紹介されました。</p>
-            <p class="press-more">記事を読む →</p>
-          </a>
+      <div class="press-tabs" role="tablist" aria-label="メディア掲載の分類">
+        <button type="button" class="ptab" role="tab" id="press-tab-all" aria-selected="true" aria-controls="press-panel-domestic" data-press-tab="all" tabindex="0" data-count-html="全&lt;b&gt;5&lt;/b&gt;件のうち最新&lt;b&gt;3&lt;/b&gt;件">すべて <span class="n">5</span></button>
+        <button type="button" class="ptab" role="tab" id="press-tab-kr" aria-selected="false" aria-controls="press-panel-domestic" data-press-tab="kr" tabindex="-1" data-count-html="韓国メディア &lt;b&gt;5&lt;/b&gt;件のうち最新&lt;b&gt;3&lt;/b&gt;件">韓国メディア <span class="n">5</span></button>
+        <button type="button" class="ptab" role="tab" id="press-tab-global" aria-selected="false" aria-controls="press-panel-global" data-press-tab="global" tabindex="-1" data-count-html="海外掲載 &lt;b&gt;0&lt;/b&gt;件 · 進行中">海外・グローバル <span class="n">進行中</span></button>
+      </div>
+      <div class="press-panel press-panel-domestic" id="press-panel-domestic" role="tabpanel" aria-labelledby="press-tab-all">
+        <div class="disc-wrap" data-disc="press" data-state="closed" data-peek="96">
+          <div class="disc-body press-grid" id="press-list">
+            <a class="card press-card" data-keep href="https://yehavha.com/column/kim-yeonku-verifiable-career-record-ai-cover-letter" target="_blank" rel="noopener">
+              <span class="press-top">
+                <span class="badge badge-gold">YEHAVHA NEWS</span>
+                <span class="badge">NEXUS COLUMN</span>
+                <span class="press-date">2026-12-30 · キム・ヨンク コラム</span>
+              </span>
+              <h3>AIが書いた『完璧な自己PR書』の時代、20年の採用担当者が中高年の応募者から本当に確かめること</h3>
+              <p class="press-desc">AIが文章を代わりに書く時代ほど、採用の重みは「言葉」から「記録」へ移る — 固有名詞・数字・失敗の段落、3つの枠で整理する問題解決の記録、AIを整える道具にだけ使う30分の点検まで解説。</p>
+              <p class="press-more">コラムを読む →</p>
+            </a>
+            <a class="card press-card" data-keep href="https://www.sisaenews.com/news/articleView.html?idxno=12318" target="_blank" rel="noopener">
+              <span class="press-top">
+                <span class="badge badge-gold">Sisa Economy News</span>
+                <span class="press-date">2026-12-29 · 専門家コラム</span>
+              </span>
+              <h3>[専門家コラム] AIをうまく使う人より『AIの答えを検証できる人』が先に選ばれる理由</h3>
+              <p class="press-desc">企業が求める力は「AIを使えるか」から「AIの答えを検証できるか」へ移っています — 基準を立てる力、「何を直したか」を問う面接、求職者と大学が備えるべき基礎力まで解説しました。</p>
+              <p class="press-more">コラムを読む →</p>
+            </a>
+            <a class="card press-card" data-keep href="https://www.seniortimes.kr/news/articleView.html?idxno=3012358" target="_blank" rel="noopener">
+              <span class="press-top">
+                <span class="badge badge-gold">Senior Times</span>
+                <span class="badge">一面トップ記事</span>
+                <span class="press-date">2026-12-29 · キム・ヨンク寄稿</span>
+              </span>
+              <h3>退職後「名刺」は手放しても「キャリア」まで消すな — 50代が見落とす再設計の3原則</h3>
+              <p class="press-desc">肩書きではなく「解決した問題」でキャリアを書き直す方法、第二の収入の3層構造、一日の時間割の再設計まで — 中高年のセカンドステージの3原則を解説。</p>
+              <p class="press-more">記事を読む →</p>
+            </a>
+            <a class="card press-card disc-extra-item" href="https://senioredupro.com/%ED%87%B4%EC%A7%81-%ED%9B%84-%EC%B2%AB-1%EB%85%84-3%EA%B0%80%EC%A7%80-%EC%9D%80%ED%87%B4%EC%A0%84%EB%9E%B5/" target="_blank" rel="noopener">
+              <span class="press-top">
+                <span class="badge badge-gold">Senior Edu Pro</span>
+                <span class="press-date">2026-12-28 · コラム寄稿</span>
+              </span>
+              <h3>退職後1年目、預金口座より先に整えたい3つのこと</h3>
+              <p class="press-desc">退職後1年目を守る3つの基準 — 毎日の生活の構造、人間関係、セカンドキャリアの収入。</p>
+              <p class="press-more">コラムを読む →</p>
+            </a>
+            <a class="card press-card disc-extra-item" href="https://cheonanseniortimes.kr/news/view.php?no=941" target="_blank" rel="noopener">
+              <span class="press-top">
+                <span class="badge">Cheonan Senior Times</span>
+                <span class="press-date">2026-12-27 · おすすめ図書</span>
+              </span>
+              <h3>著者キム・ヨンク · 大したことないシリーズ（おすすめ図書）</h3>
+              <p class="press-desc">『就職！大したことない』『退職！大したことない』の2冊がおすすめ図書として紹介されました。</p>
+              <p class="press-more">記事を読む →</p>
+            </a>
+          </div>
+          <div class="disc-fade" aria-hidden="true"></div>
         </div>
-        <div class="disc-fade" aria-hidden="true"></div>
+        <div class="disc-actions" hidden>
+          <button type="button" class="disc-btn" data-disc-btn="press" aria-expanded="false" aria-controls="press-list" data-more="全5件を見る" data-extra="(+2件)" data-less="閉じる">全5件を見る <span class="disc-extra">(+2件)</span> <span class="disc-arrow" aria-hidden="true">&#9662;</span></button>
+        </div>
       </div>
-      <div class="disc-actions" hidden>
-        <button type="button" class="disc-btn" data-disc-btn="press" aria-expanded="false" aria-controls="press-list" data-more="全5件を見る" data-extra="(+2件)" data-less="閉じる">全5件を見る <span class="disc-extra">(+2件)</span> <span class="disc-arrow" aria-hidden="true">&#9662;</span></button>
+      <div class="press-panel press-panel-global" id="press-panel-global" role="tabpanel" aria-labelledby="press-tab-global" hidden>
+        <article class="gpress-now">
+          <p class="gpress-top"><span class="gpress-chip">進行中</span><span class="gpress-date">2027-01-01 受諾</span></p>
+          <h3>HRTech Edition — 無料の書面インタビュー（5問）</h3>
+          <p class="gpress-desc">海外のHR・採用メディア <strong>HRTech Edition</strong> のゲストコラムの提案を受け、無料の書面インタビューをお受けしました。5つの質問を待っており、回答を送付すると記事が掲載されます。</p>
+          <p class="gpress-truth"><strong>海外の第三者メディアに正式掲載された記事はまだ0件です。</strong>掲載が確認でき次第、ここに正確に更新します。</p>
+        </article>
+        <div class="gpress-channels">
+          <p class="gpress-label">海外の公式連載チャンネル</p>
+          <div class="gpress-grid">
+          <a class="gpress-card" href="https://medium.com/@kimyeonku" target="_blank" rel="noopener">
+            <span class="gpress-name">Medium</span>
+            <span class="gpress-ch">英語・中国語コラム</span>
+            <span class="gpress-go">チャンネルを見る →</span>
+          </a>
+          <a class="gpress-card" href="https://yeonkukim.substack.com/" target="_blank" rel="noopener">
+            <span class="gpress-name">Substack</span>
+            <span class="gpress-ch">英語ニュースレター</span>
+            <span class="gpress-go">チャンネルを見る →</span>
+          </a>
+          <a class="gpress-card" href="https://note.com/ejlove09" target="_blank" rel="noopener">
+            <span class="gpress-name">note.com</span>
+            <span class="gpress-ch">日本語コラム</span>
+            <span class="gpress-go">チャンネルを見る →</span>
+          </a>
+          <a class="gpress-card" href="https://x.com/yeonku_kim" target="_blank" rel="noopener">
+            <span class="gpress-name">X Articles</span>
+            <span class="gpress-ch">英語の長文記事</span>
+            <span class="gpress-go">チャンネルを見る →</span>
+          </a>
+          </div>
+        </div>
       </div>
+      <noscript><style>.press-panel[hidden]{display:block !important}.press-tabs{display:none !important}</style></noscript>
     </section>
 
     <!-- 05 Contact -->
@@ -1401,8 +1452,67 @@
         timer = setTimeout(refresh, 120);
       });
       window.addEventListener('load', refresh);
+      window.kyRefreshDisclosure = refresh;
       if (document.fonts && document.fonts.ready && document.fonts.ready.then) {
         document.fonts.ready.then(refresh);
+      }
+    })();
+  </script>
+  <script>
+    /* 자료실 라이선스 탭 + 언론보도 국내/해외 탭 (JS 없으면 전체 노출) */
+    (function () {
+      function toArray(list) { return Array.prototype.slice.call(list); }
+      function activate(tabs, active) {
+        for (var i = 0; i < tabs.length; i++) {
+          var on = tabs[i] === active;
+          tabs[i].setAttribute('aria-selected', on ? 'true' : 'false');
+          tabs[i].setAttribute('tabindex', on ? '0' : '-1');
+        }
+      }
+      function keyNav(tabs, idx, e) {
+        var n = tabs.length, next = -1;
+        if (e.key === 'ArrowRight' || e.key === 'ArrowDown') next = (idx + 1) % n;
+        else if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') next = (idx - 1 + n) % n;
+        else if (e.key === 'Home') next = 0;
+        else if (e.key === 'End') next = n - 1;
+        if (next > -1 && tabs[next]) { e.preventDefault(); tabs[next].focus(); tabs[next].click(); }
+      }
+
+      var kitTabs = toArray(document.querySelectorAll('[data-kit-tab]'));
+      var k;
+      for (k = 0; k < kitTabs.length; k++) {
+        (function (tab, idx) {
+          tab.addEventListener('click', function () {
+            for (var j = 0; j < kitTabs.length; j++) {
+              var on = kitTabs[j] === tab;
+              var p = document.getElementById(kitTabs[j].getAttribute('aria-controls'));
+              if (p) p.hidden = !on;
+            }
+            activate(kitTabs, tab);
+          });
+          tab.addEventListener('keydown', function (e) { keyNav(kitTabs, idx, e); });
+        })(kitTabs[k], k);
+      }
+
+      var pressTabs = toArray(document.querySelectorAll('[data-press-tab]'));
+      var pCount = document.getElementById('press-count');
+      var pDomestic = document.getElementById('press-panel-domestic');
+      var pGlobal = document.getElementById('press-panel-global');
+      var initialCount = pCount ? pCount.innerHTML : '';
+      var t;
+      for (t = 0; t < pressTabs.length; t++) {
+        (function (tab, idx) {
+          tab.addEventListener('click', function () {
+            var isGlobal = tab.getAttribute('data-press-tab') === 'global';
+            if (pDomestic) pDomestic.hidden = isGlobal;
+            if (pGlobal) pGlobal.hidden = !isGlobal;
+            if (pCount) pCount.innerHTML = tab.getAttribute('data-count-html') || initialCount;
+            if (pDomestic && !isGlobal) pDomestic.setAttribute('aria-labelledby', tab.id);
+            activate(pressTabs, tab);
+            if (!isGlobal && typeof window.kyRefreshDisclosure === 'function') window.kyRefreshDisclosure();
+          });
+          tab.addEventListener('keydown', function (e) { keyNav(pressTabs, idx, e); });
+        })(pressTabs[t], t);
       }
     })();
   </script>
