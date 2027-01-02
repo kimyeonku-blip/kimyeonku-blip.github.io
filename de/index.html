@@ -208,7 +208,7 @@
     /* ── 무료 웹 도구 직통 CTA ── */
     .tools-cta { display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.3fr); gap: 14px 26px; align-items: center; padding: 22px 26px; margin: 0 0 44px; border-radius: 20px; background: var(--navy); color: #fff; }
     .tools-cta .tools-kicker { margin: 0 0 6px; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; color: #F5C98A; }
-    .tools-cta h2 { margin: 0; font-size: 19px; font-weight: 800; letter-spacing: -0.02em; color: #fff; line-height: 1.4; }
+    .tools-cta h2 { font-family: var(--serif); margin: 0; font-size: 19px; font-weight: 800; letter-spacing: -0.02em; color: #fff; line-height: 1.4; }
     .tools-cta .tools-desc { margin: 6px 0 0; font-size: 13.5px; line-height: 1.65; color: #D6DCE6; }
     .tools-links { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; min-width: 0; }
     .tool-link { display: flex; flex-direction: column; gap: 3px; min-width: 0; padding: 14px 16px; border-radius: 14px; background: #fff; color: var(--navy); text-decoration: none; transition: background 0.15s, color 0.15s; }
@@ -492,6 +492,25 @@
       .disc-detail .disc-actions { justify-content: center; }
       .disc-panel { padding: 16px; }
     }
+
+    /* ── 2027-01-02 polish: slogan · paid-value line · dual kit offers ── */
+    .slogan { margin: 10px 0 0; font-family: var(--serif); font-size: clamp(17px, 2.1vw, 21px); font-weight: 700; line-height: 1.5; color: var(--navy); letter-spacing: -0.01em; }
+    .lib-value { margin: 6px 0 0; font-size: 13px; line-height: 1.6; color: var(--muted); }
+    .lib-value strong { color: var(--navy); font-weight: 800; }
+    .lib-item-value { font-size: 12.5px; font-weight: 700; line-height: 1.55; color: var(--navy); }
+    .lib-kit-line { margin: 4px 0 0; font-size: 14px; font-weight: 800; color: var(--navy); letter-spacing: -0.01em; }
+    .lib-offers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .lib-offer { display: flex; flex-direction: column; gap: 8px; min-width: 0; padding: 12px; border: 1px solid var(--soft-line); border-radius: 14px; background: #fff; }
+    .lib-offer .lib-license { padding: 0; border: 0; border-radius: 0; background: transparent; }
+    .lib-offer .lib-value { margin: 0; }
+    .lib-offer .lib-btn { margin-top: auto; padding: 10px 12px; font-size: 13.5px; min-height: 44px; }
+    .pending-note { margin: 8px 0 0; font-size: 12.5px; font-weight: 600; line-height: 1.6; color: #C7D2E0; }
+    @media (max-width: 620px) { .lib-offers { grid-template-columns: 1fr; } }
+
+    .gpress-lead { margin: 0 0 18px; font-size: 14.5px; line-height: 1.7; color: var(--muted); }
+    .amazon-ctas { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 0; }
+    .amazon-ctas .amazon-cta { margin-top: 0; }
+    .stores-kdp { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
   </style>
   <noscript><style>.disc-panel[hidden]{display:block !important}.disc-actions{display:none !important}.disc-wrap{overflow:visible !important}.disc-fade{display:none !important}.disc-wrap .disc-body{max-height:none !important}</style></noscript>
 
@@ -575,6 +594,7 @@
         "https://note.com/ejlove09",
         "https://yehavha.com/column/kim-yeonku-verifiable-career-record-ai-cover-letter",
         "https://www.sisaenews.com/news/articleView.html?idxno=12318",
+        "https://newsedition.kr/news/view.php?no=1151",
         "https://cheonanseniortimes.kr/news/view.php?no=941",
         "https://senioredupro.com/%ED%87%B4%EC%A7%81-%ED%9B%84-%EC%B2%AB-1%EB%85%84-3%EA%B0%80%EC%A7%80-%EC%9D%80%ED%87%B4%EC%A0%84%EB%9E%B5/"
       ]
@@ -677,7 +697,8 @@
         <nav aria-label="Hauptbereiche">
           <ul class="nav-links">
             <li><a href="#books">Bücher</a></li>
-            <li><a href="#free-pdf">Gratis-PDFs</a></li>
+            <li><a href="#tools">Selbsttest</a></li>
+            <li><a href="#free-pdf">PDFs</a></li>
             <li><a href="#videos">Videos</a></li>
             <li><a href="#press">Presse</a></li>
             <li><a href="#contact">Kontakt</a></li>
@@ -686,14 +707,14 @@
         <details class="lang-switch">
           <summary aria-label="Language"><span aria-hidden="true">🌐</span> Language · DE <span class="caret" aria-hidden="true">▾</span></summary>
           <ul class="lang-menu">
-            <li><a href="/" hreflang="ko" lang="ko"><span class="flag" aria-hidden="true">🇰🇷</span> 한국어 <small>KO</small></a></li>
-            <li><a href="/en/" hreflang="en" lang="en"><span class="flag" aria-hidden="true">🇺🇸</span> English <small>EN</small></a></li>
-            <li><a href="/ja/" hreflang="ja" lang="ja"><span class="flag" aria-hidden="true">🇯🇵</span> 日本語 <small>JA</small></a></li>
-            <li><a href="/zh/" hreflang="zh-Hant" lang="zh-Hant"><span class="flag" aria-hidden="true">🇹🇼</span> 繁體中文 <small>ZH</small></a></li>
-            <li><a href="/es/" hreflang="es" lang="es"><span class="flag" aria-hidden="true">🇪🇸</span> Español <small>ES</small></a></li>
-            <li><a href="/vi/" hreflang="vi" lang="vi"><span class="flag" aria-hidden="true">🇻🇳</span> Tiếng Việt <small>VI</small></a></li>
-            <li><a href="/fr/" hreflang="fr" lang="fr"><span class="flag" aria-hidden="true">🇫🇷</span> Français <small>FR</small></a></li>
-            <li><a href="/de/" hreflang="de" lang="de" aria-current="true"><span class="flag" aria-hidden="true">🇩🇪</span> Deutsch <small>DE</small></a></li>
+            <li><a href="/" hreflang="ko" lang="ko">한국어 <small>KO</small></a></li>
+            <li><a href="/en/" hreflang="en" lang="en">English <small>EN</small></a></li>
+            <li><a href="/ja/" hreflang="ja" lang="ja">日本語 <small>JA</small></a></li>
+            <li><a href="/zh/" hreflang="zh-Hant" lang="zh-Hant">繁體中文 <small>ZH</small></a></li>
+            <li><a href="/es/" hreflang="es" lang="es">Español <small>ES</small></a></li>
+            <li><a href="/vi/" hreflang="vi" lang="vi">Tiếng Việt <small>VI</small></a></li>
+            <li><a href="/fr/" hreflang="fr" lang="fr">Français <small>FR</small></a></li>
+            <li><a href="/de/" hreflang="de" lang="de" aria-current="true">Deutsch <small>DE</small></a></li>
           </ul>
         </details>
       </div>
@@ -711,8 +732,9 @@
         </picture>
       </div>
       <div class="hero-copy">
-        <p class="eyebrow">Offizielle Autorenseite · Das-ist-doch-einfach-Reihe</p>
-        <h1>Yeonku Kim<span class="series">Autor von <em>Job! Das ist doch einfach</em> &amp; <em>Rente! Das ist doch einfach</em></span></h1>
+        <p class="eyebrow">Einstellungsverifizierung · Offizielle Autorenseite · Das-ist-doch-einfach-Reihe</p>
+        <h1>Yeonku Kim <span class="series">Autor von <em>Job! Das ist doch einfach</em> &amp; <em>Rente! Das ist doch einfach</em></span></h1>
+        <p class="slogan">Im KI-Zeitalter überleben nur überprüfbare Karrieren.</p>
         <p class="veteran">Über 20 Jahre Erfahrung in HR &amp; Recruiting</p>
         <p class="bio">
           Doktorand in Personalmanagement (KoreaTech)<br />
@@ -721,7 +743,7 @@
         </p>
         <p class="awards"><strong>Auszeichnungen:</strong> Anerkennung des Ministers für Beschäftigung und Arbeit · Anerkennung des Präsidenten der KBIZ (KFME) · Anerkennung des Bürgermeisters von Cheonan (2×)</p>
         <div class="cta">
-          <a class="btn btn-navy" href="#free-pdf">Gratis-PDF-Checklisten</a>
+          <a class="btn btn-navy" href="#free-pdf">PDF-Checklisten</a>
           <a class="btn btn-outline" href="https://yeonkukim.substack.com/" target="_blank" rel="noopener">Substack · 12-Seiten-PDF</a>
           <a class="btn btn-outline" href="https://www.youtube.com/@kimyeonku" target="_blank" rel="noopener">Auf YouTube ansehen</a>
         </div>
@@ -748,23 +770,23 @@
       </div>
     </section>
 
-    <!-- 무료 웹 도구 직통 CTA: /ai-check/ · /quiz/ -->
+    <!-- 셀프 진단 2종 (1곳 통합): /ai-check/ · /quiz/ · /check/ -->
     <section class="tools-cta" id="tools" aria-labelledby="tools-title">
       <div class="tools-copy">
-        <p class="tools-kicker">KOSTENLOSE WEB-TOOLS · NEW</p>
-        <h2 id="tools-title">Zwei kostenlose Tools, ohne Anmeldung</h2>
-        <p class="tools-desc">Ein 30-Sekunden-KI-Lebenslauf-Check und ein 1-Minuten-Quiz zu Karriere und Rente — ein Klick zum Start.</p>
+        <p class="tools-kicker">SELBSTTEST · NEU</p>
+        <h2 id="tools-title">Zwei Selbsttests von 1 Minute, ohne Anmeldung</h2>
+        <p class="tools-desc">Je 10 Fragen: Sie erhalten Punktzahl, Note und drei Schritte für sofort.</p>
       </div>
       <div class="tools-links">
-        <a class="tool-link" href="../ai-check/?lang=en">
-          <span class="tool-tag">30 SEK · GRATIS</span>
-          <strong>30-Sekunden-KI-Lebenslauf-Check&nbsp;→</strong>
-          <small>Englische Version (auch Koreanisch · Japanisch · Chinesisch)</small>
+        <a class="tool-link" href="./check/#job">
+          <span class="tool-tag">10 FRAGEN</span>
+          <strong>Selbsttest: KI-Risiko für Lebenslauf-Ablehnung&nbsp;→</strong>
+          <small>Job! Das ist doch einfach · 10 Fragen · 100 Punkte</small>
         </a>
-        <a class="tool-link" href="../quiz/">
-          <span class="tool-tag">1 MIN · GRATIS</span>
-          <strong>1-Minuten-Quiz: Karriere- und Rententyp&nbsp;→</strong>
-          <small>10 Fragen · 0–100 Punkte · 4 Typen (nur Koreanisch)</small>
+        <a class="tool-link" href="./check/#retire">
+          <span class="tool-tag">1 MINUTE</span>
+          <strong>Selbsttest: erstes Jahr nach der Rente&nbsp;→</strong>
+          <small>Rente! Das ist doch einfach · 10 Fragen · 100 Punkte</small>
         </a>
       </div>
     </section>
@@ -773,7 +795,7 @@
     <section class="sec" id="books" aria-labelledby="books-title">
       <div class="sec-head">
         <p class="kicker">01 — Bücher</p>
-        <h2 id="books-title">Zwei Kernbücher</h2>
+        <h2 id="books-title">Ausgewählte Bücher</h2>
         <p class="lead">Praxisleitfäden aus über 20 Jahren Recruiting- und Rentenpraxis — derzeit auf Koreanisch erhältlich, mit kostenlosen englischen Kernpunkten unten.</p>
       </div>
 
@@ -788,15 +810,15 @@
           <img class="book-cover" src="../assets/book-cover-job.jpg" alt="Cover von Job! Das ist doch einfach" width="500" height="711" loading="lazy" />
           <div class="book-body">
             <p class="book-tag">Karriere-Ausgabe</p>
-            <h3>Job! Das ist doch einfach<span class="ko-title" lang="ko">취업! 그까이꺼</span></h3>
+            <h3>Job! Das ist doch einfach <span class="ko-title" lang="ko">취업! 그까이꺼</span></h3>
             <p class="book-sub">Der komplette Leitfaden für die Jobsuche im KI-Zeitalter</p>
             <p class="book-meta">Simpleet · 454 Seiten · koreanische Ausgabe · Taschenbuch ₩20,000 / eBook ₩13,000</p>
             <p class="book-desc">Ein Praxis-Handbuch für Lebenslauf, Vorstellungsgespräch und Karrierewechsel — eigene Stärken und beruflichen Wert verbinden, statt Zeugnisse aufzulisten.</p>
             <p class="book-ebook"><strong>eBook für internationale Leser:innen →</strong> Kaufen Sie die digitale Ausgabe bei RIDI oder Kyobo eBook und lesen Sie sofort los.</p>
             <div class="stores">
-              <a class="store" href="https://product.kyobobook.co.kr/detail/S000216066241" target="_blank" rel="noopener">Kyobo<small>Taschenbuch</small></a>
-              <a class="store" href="https://m.yes24.com/goods/detail/142958641" target="_blank" rel="noopener">YES24<small>eBook</small></a>
-              <a class="store" href="https://ridibooks.com/books/4381000490" target="_blank" rel="noopener">RIDI<small>eBook</small></a>
+              <a class="store" href="https://product.kyobobook.co.kr/detail/S000216066241" target="_blank" rel="noopener">Kyobo <small>Taschenbuch</small></a>
+              <a class="store" href="https://m.yes24.com/goods/detail/142958641" target="_blank" rel="noopener">YES24 <small>eBook</small></a>
+              <a class="store" href="https://ridibooks.com/books/4381000490" target="_blank" rel="noopener">RIDI <small>eBook</small></a>
             </div>
           </div>
         </article>
@@ -805,15 +827,15 @@
           <img class="book-cover" src="../assets/book-cover-retire.jpg" alt="Cover von Rente! Das ist doch einfach" width="640" height="909" loading="lazy" />
           <div class="book-body">
             <p class="book-tag">Ruhestands-Ausgabe</p>
-            <h3>Rente! Das ist doch einfach<span class="ko-title" lang="ko">은퇴! 그까이꺼</span></h3>
+            <h3>Rente! Das ist doch einfach <span class="ko-title" lang="ko">은퇴! 그까이꺼</span></h3>
             <p class="book-sub">Eine Ruhestandsstrategie, die nicht scheitert</p>
             <p class="book-meta">Simpleet · 336 Seiten · koreanische Ausgabe · Taschenbuch ₩17,000 / eBook ₩12,000</p>
             <p class="book-desc">Ein Fahrplan für das erste Jahr nach dem Ruhestand — Beziehungen, Routinen und Einkommen der zweiten Karriere — für Ruhestandsvorbereiter in den 50ern und FIRE-Anhänger in den 30ern und 40ern.</p>
             <p class="book-ebook"><strong>eBook für internationale Leser:innen →</strong> Kaufen Sie die digitale Ausgabe bei RIDI oder Kyobo eBook und lesen Sie sofort los.</p>
             <div class="stores">
-              <a class="store" href="https://product.kyobobook.co.kr/detail/S000216186377" target="_blank" rel="noopener">Kyobo<small>Taschenbuch</small></a>
-              <a class="store" href="https://m.yes24.com/goods/detail/144220812" target="_blank" rel="noopener">YES24<small>eBook</small></a>
-              <a class="store" href="https://ridibooks.com/books/4381000516" target="_blank" rel="noopener">RIDI<small>eBook</small></a>
+              <a class="store" href="https://product.kyobobook.co.kr/detail/S000216186377" target="_blank" rel="noopener">Kyobo <small>Taschenbuch</small></a>
+              <a class="store" href="https://m.yes24.com/goods/detail/144220812" target="_blank" rel="noopener">YES24 <small>eBook</small></a>
+              <a class="store" href="https://ridibooks.com/books/4381000516" target="_blank" rel="noopener">RIDI <small>eBook</small></a>
             </div>
           </div>
         </article>
@@ -826,7 +848,7 @@
       <div class="sec-head lib-head">
         <p class="kicker">PRAXISBIBLIOTHEK</p>
         <h2 id="library-title">Praxisbibliothek</h2>
-        <p class="lead">Werkzeuge für die Praxis: Karriere- und Ruhestandspakete für Einzelpersonen sowie Verifizierungs-Kits für Unternehmen und HR-Teams.</p>
+        <p class="lead">Werkzeuge für die Praxis: Karriere- und Ruhestandspakete für Einzelpersonen sowie Verifizierungs-Kits für Unternehmen und HR-Teams. Starten Sie mit der Checkliste, um Ihren Stand zu sehen; wenn Sie Bewerbung, Interview oder Einstellungsentscheidung wirklich ändern wollen, nutzen Sie die Pakete und das Kit unten.</p>
       </div>
       <div class="lib-grid">
         <article class="lib-card lib-card-personal" id="b2c-packs" aria-labelledby="b2c-title">
@@ -842,6 +864,7 @@
               <li><span class="lib-toc-n">03</span><span class="lib-toc-t">KI-Anschreiben-Rewrite-Workbook</span><span class="lib-toc-f">4 Dateien</span></li>
             </ol>
           </div>
+          <p class="lib-value"><strong>Was $24 Ihnen zu entscheiden hilft:</strong> ob Ihre Interviewantworten, Ihr Gehaltswunsch und Ihr Rentenzeitpunkt tragen — 13 Praxisdateien.</p>
           <div class="lib-buy">
             <span class="lib-pricebox">
               <strong class="lib-price">$24</strong>
@@ -856,52 +879,56 @@
               <span class="lib-item-tag">Pack 1 · Interview &amp; Gehalt</span>
               <span class="lib-item-title">Interview- &amp; Gehaltsverteidigungspack für die Karrieremitte</span>
               <span class="lib-item-desc">30 Antwort-Vorlagen · 12 Gehaltsverhandlungsskripte · Live-Excel-Angebotsrechner — 5 Dateien.</span>
+              <span class="lib-item-value">Ob Ihre Interviewantworten und Ihre Gehaltsforderung die Hürde nehmen.</span>
               <span class="lib-item-foot"><span class="lib-item-price">$15</span><span class="lib-item-go">Details ansehen →</span></span>
             </a>
             <a class="lib-item" href="https://kimyeon6.gumroad.com/l/90-day-retirement-year-one-planner" target="_blank" rel="noopener">
               <span class="lib-item-tag">Pack 2 · Ruhestand</span>
               <span class="lib-item-title">Planer: 90 Tage vor dem Ruhestand &amp; das erste Jahr</span>
               <span class="lib-item-desc">Checkliste D-90 bis D+365 · Wochenplaner · Fixkosten-Reichweitenrechner — 4 Dateien.</span>
+              <span class="lib-item-value">Wie viele Monate Ihre Fixkosten reichen — Ihre Überlebenszahl.</span>
               <span class="lib-item-foot"><span class="lib-item-price">$12</span><span class="lib-item-go">Details ansehen →</span></span>
             </a>
             <a class="lib-item" href="https://kimyeon6.gumroad.com/l/ai-cover-letter-rewriting-workbook" target="_blank" rel="noopener">
               <span class="lib-item-tag">Pack 3 · KI-Anschreiben</span>
               <span class="lib-item-title">KI-Anschreiben-Rewrite-Workbook</span>
               <span class="lib-item-desc">25 Vorher/Nachher-Muster · 15 KI-Prüf-Prompts · einseitiges Motivationskonzept — 4 Dateien.</span>
+              <span class="lib-item-value">Ob ein Anschreiben-Satz nach KI klingt oder nach jemandem, der geprüft hat.</span>
               <span class="lib-item-foot"><span class="lib-item-price">$9</span><span class="lib-item-go">Details ansehen →</span></span>
             </a>
             </div>
           </details>
         </article>
         <article class="lib-card lib-card-hr" id="kit" aria-labelledby="kit-title">
-          <p class="lib-label">Für Unternehmen &amp; HR-Teams</p>
+          <p class="lib-label">Einstellungsverifizierung · Für Unternehmen &amp; HR-Teams</p>
           <h3 id="kit-title">Hiring-Verification-Kit für das KI-Zeitalter</h3>
           <p class="lib-desc">30-Punkte-Scorecard · 60 Verifizierungsfragen fürs Interview · 8 Vorlagen</p>
           <p class="lib-desc"><strong>Kein KI-Detektor.</strong> Ein Praxis-Kit, das KI-geglättete Bewerbungen in überprüfbare Einstellungsentscheidungen verwandelt.</p>
-          <div class="lib-tabs" role="tablist" aria-label="Lizenz wählen">
-            <button type="button" class="lib-tab" role="tab" id="kit-tab-personal" aria-selected="true" aria-controls="kit-panel-personal" data-kit-tab="personal" tabindex="0">Einzelperson</button>
-            <button type="button" class="lib-tab" role="tab" id="kit-tab-team" aria-selected="false" aria-controls="kit-panel-team" data-kit-tab="team" tabindex="-1">Team (bis zu 10 Personen)</button>
-          </div>
-          <div class="lib-panel" id="kit-panel-personal" role="tabpanel" aria-labelledby="kit-tab-personal">
-            <div class="lib-license">
-              <strong class="lib-price">$29</strong>
-              <span class="lib-license-sub">1 Person oder 1 Firma</span>
+          <p class="lib-kit-line">Einzelperson $29 · Team $99 (bis zu 10 Personen)</p>
+          <div class="lib-offers">
+            <div class="lib-offer">
+              <div class="lib-license">
+                <strong class="lib-price">$29</strong>
+                <span class="lib-license-sub">Einzelperson · 1 Person (intern)</span>
+              </div>
+              <p class="lib-value">Ob eine Bewerbung in 15 Minuten einen belastbaren Verifizierungsscore erhält — 30-Punkte-Scorecard.</p>
+              <a class="lib-btn" href="https://kimyeon6.gumroad.com/l/ai-hiring-verification-kit?option=BKEnDgxWZ9Jza1sd1zq1kg%3D%3D" target="_blank" rel="noopener">Lizenz für Einzelperson ansehen →</a>
             </div>
-            <a class="lib-btn" href="https://kimyeon6.gumroad.com/l/ai-hiring-verification-kit?option=BKEnDgxWZ9Jza1sd1zq1kg%3D%3D" target="_blank" rel="noopener">Lizenz für Einzelperson ansehen →</a>
-          </div>
-          <div class="lib-panel" id="kit-panel-team" role="tabpanel" aria-labelledby="kit-tab-team" hidden>
-            <div class="lib-license">
-              <strong class="lib-price">$99</strong>
-              <span class="lib-license-sub">bis zu 10 Personen</span>
+            <div class="lib-offer">
+              <div class="lib-license">
+                <strong class="lib-price">$99</strong>
+                <span class="lib-license-sub">Team · bis zu 10 Personen</span>
+              </div>
+              <p class="lib-value">Ob das ganze Team Kandidaten nach demselben Maßstab bewertet — Lizenz für 10 Personen.</p>
+              <a class="lib-btn" href="https://kimyeon6.gumroad.com/l/ai-hiring-verification-kit?option=IhcOUtFEmirL6vowbXHLsg%3D%3D" target="_blank" rel="noopener">Team-Lizenz ansehen →</a>
             </div>
-            <a class="lib-btn" href="https://kimyeon6.gumroad.com/l/ai-hiring-verification-kit?option=IhcOUtFEmirL6vowbXHLsg%3D%3D" target="_blank" rel="noopener">Team-Lizenz ansehen →</a>
           </div>
           <p class="lib-edition-note">English Edition · Shop-Seite und Tools sind auf Englisch</p>
-          <a class="lib-btn lib-btn-ghost" href="../downloads/ai-hiring-scorecard-1p-en.pdf" target="_blank" rel="noopener">Gratis-Scorecard-PDF (englisch)</a>
+          <a class="lib-btn lib-btn-ghost" href="../downloads/ai-hiring-scorecard-1p-en.pdf" target="_blank" rel="noopener">Scorecard-PDF (englisch)</a>
           <p class="lib-trust">20+ Jahre Recruiting · Autor, Anerkennung des Ministers für Beschäftigung und Arbeit</p>
         </article>
       </div>
-      <p class="lib-note">Forschungsnotiz — zwanzig Jahre Praxis in Recruiting und HR, verdichtet zu Arbeitswerkzeugen. Jedes Paket steht sofort als ZIP-Download bereit.</p>
+      <p class="lib-note">Praxisnotiz — zwanzig Jahre Praxis in Recruiting und HR, verdichtet zu Arbeitswerkzeugen. Jedes Paket steht sofort als ZIP-Download bereit.</p>
       <noscript><style>.lib-panel[hidden]{display:block !important}.lib-tabs{display:none !important}</style></noscript>
     </section>
 
@@ -936,17 +963,6 @@
             <p>Abonnieren Sie <strong>Hiring &amp; Life After 50</strong> auf Substack — die Willkommens-E-Mail enthält die 12-seitige englische Zusammenfassung beider Bücher.</p>
           </div>
           <a class="btn btn-gold" href="https://yeonkukim.substack.com/" target="_blank" rel="noopener">Auf Substack abonnieren →</a>
-        </div>
-        <div class="diag-cta">
-          <div>
-            <p class="diag-kicker">1-MINUTEN-SELBSTTEST · NEU</p>
-            <h3>Zwei Selbsttests mit je 10 Fragen,<br />in etwa einer Minute</h3>
-            <p class="diag-desc">Erhalten Sie Punktzahl, Note und drei Schritte für sofort — und kopieren Sie Ihr Ergebnis mit einem Klick.</p>
-          </div>
-          <div class="diag-links">
-            <a class="diag-link" href="./check/#retire">Selbsttest: Vorbereitung auf das erste Jahr nach der Rente →<small>Rente! Das ist doch einfach · 10 Fragen · 100 Punkte</small></a>
-            <a class="diag-link" href="./check/#job">Selbsttest: KI-Risiko für Lebenslauf-Ablehnung →<small>Job! Das ist doch einfach · 10 Fragen · 100 Punkte</small></a>
-          </div>
         </div>
       </div>
     </section>
@@ -1041,18 +1057,28 @@
         <p class="kicker">04 — Presse</p>
         <div class="sec-title-row">
           <h2 id="press-title">Presse &amp; Beiträge</h2>
-          <span class="disc-count" id="press-count">Die <b>3</b> neuesten von insgesamt <b>4</b></span>
+          <span class="disc-count" id="press-count">Die <b>3</b> neuesten von insgesamt <b>5</b></span>
         </div>
         <p class="lead">Ausgewählte Berichte und ein Meinungsbeitrag in koreanischen Medien.</p>
       </div>
       <div class="press-tabs" role="tablist" aria-label="Presse nach Kategorie">
-        <button type="button" class="ptab" role="tab" id="press-tab-all" aria-selected="true" aria-controls="press-panel-domestic" data-press-tab="all" tabindex="0" data-count-html="Die &lt;b&gt;3&lt;/b&gt; neuesten von insgesamt &lt;b&gt;4&lt;/b&gt;">Alle <span class="n">4</span></button>
-        <button type="button" class="ptab" role="tab" id="press-tab-kr" aria-selected="false" aria-controls="press-panel-domestic" data-press-tab="kr" tabindex="-1" data-count-html="Die &lt;b&gt;3&lt;/b&gt; neuesten von &lt;b&gt;4&lt;/b&gt; koreanischen Artikeln">Koreanische Medien <span class="n">4</span></button>
-        <button type="button" class="ptab" role="tab" id="press-tab-global" aria-selected="false" aria-controls="press-panel-global" data-press-tab="global" tabindex="-1" data-count-html="&lt;b&gt;0&lt;/b&gt; internationale Artikel · in Arbeit">International <span class="n">in Arbeit</span></button>
+        <button type="button" class="ptab" role="tab" id="press-tab-all" aria-selected="true" aria-controls="press-panel-domestic" data-press-tab="all" tabindex="0" data-count-html="Die &lt;b&gt;3&lt;/b&gt; neuesten von insgesamt &lt;b&gt;5&lt;/b&gt;">Alle <span class="n">5</span></button>
+        <button type="button" class="ptab" role="tab" id="press-tab-kr" aria-selected="false" aria-controls="press-panel-domestic" data-press-tab="kr" tabindex="-1" data-count-html="Die &lt;b&gt;3&lt;/b&gt; neuesten von &lt;b&gt;5&lt;/b&gt; koreanischen Artikeln">Koreanische Medien <span class="n">5</span></button>
+        <button type="button" class="ptab" role="tab" id="press-tab-global" aria-selected="false" aria-controls="press-panel-global" data-press-tab="global" tabindex="-1" data-count-html="&lt;b&gt;4&lt;/b&gt; offizielle internationale Kanäle">International <span class="n">4</span></button>
       </div>
       <div class="press-panel press-panel-domestic" id="press-panel-domestic" role="tabpanel" aria-labelledby="press-tab-all">
         <div class="disc-wrap" data-disc="press" data-state="closed" data-peek="96">
           <div class="disc-body press-grid" id="press-list">
+            <a class="card press-card" data-keep href="https://newsedition.kr/news/view.php?no=1151" target="_blank" rel="noopener">
+              <span class="press-top">
+                <span class="badge badge-gold">NewsEdition</span>
+                <span class="badge">Gastbeitrag</span>
+                <span class="press-date">2027-01-02 · Yeonku Kim</span>
+              </span>
+              <h3>Was erst nach einer Nacht Ruhe sichtbar wird: der Beleg Ihrer Sätze</h3>
+              <p class="press-desc">In einer Zeit, in der KI jeden Satz glättet, liest ein Autor, der seit über 20 Jahren Bewerbungsunterlagen prüft, einen Essay über das „einen Tag ruhen lassen“ eines Entwurfs und stellt drei Fragen — gab es eine Szene, in der du das sagen konntest, kannst du diese Zahl bis zur letzten Stelle erklären, kannst du auch schreiben, was dich blockiert hat und was du geändert hast — um den Beleg deiner eigenen Sätze zu bauen.</p>
+              <p class="press-more">Beitrag lesen →</p>
+            </a>
             <a class="card press-card" data-keep href="https://yehavha.com/column/kim-yeonku-verifiable-career-record-ai-cover-letter" target="_blank" rel="noopener">
               <span class="press-top">
                 <span class="badge badge-gold">YEHAVHA NEWS</span>
@@ -1072,7 +1098,7 @@
               <p class="press-desc">Die Kompetenz, die Unternehmen suchen, wandert von „Kannst du KI nutzen?“ zu „Kannst du die Antworten der KI prüfen?“ — Kriterien setzen, Interviews, die nach dem „Was hast du korrigiert?“ fragen, und die Grundlagen für Bewerber.</p>
               <p class="press-more">Beitrag lesen →</p>
             </a>
-            <a class="card press-card" data-keep href="https://senioredupro.com/%ED%87%B4%EC%A7%81-%ED%9B%84-%EC%B2%AB-1%EB%85%84-3%EA%B0%80%EC%A7%80-%EC%9D%80%ED%87%B4%EC%A0%84%EB%9E%B5/" target="_blank" rel="noopener">
+            <a class="card press-card disc-extra-item" href="https://senioredupro.com/%ED%87%B4%EC%A7%81-%ED%9B%84-%EC%B2%AB-1%EB%85%84-3%EA%B0%80%EC%A7%80-%EC%9D%80%ED%87%B4%EC%A0%84%EB%9E%B5/" target="_blank" rel="noopener">
               <span class="press-top">
                 <span class="badge badge-gold">Senior Edu Pro</span>
                 <span class="press-date">2026-12-28 · Meinungsbeitrag</span>
@@ -1094,16 +1120,11 @@
           <div class="disc-fade" aria-hidden="true"></div>
         </div>
         <div class="disc-actions" hidden>
-          <button type="button" class="disc-btn" data-disc-btn="press" aria-expanded="false" aria-controls="press-list" data-more="Alle 4 ansehen" data-extra="(+1)" data-less="Weniger anzeigen">Alle 4 ansehen <span class="disc-extra">(+1)</span> <span class="disc-arrow" aria-hidden="true">&#9662;</span></button>
+          <button type="button" class="disc-btn" data-disc-btn="press" aria-expanded="false" aria-controls="press-list" data-more="Alle 5 ansehen" data-extra="(+2)" data-less="Weniger anzeigen">Alle 5 ansehen <span class="disc-extra">(+2)</span> <span class="disc-arrow" aria-hidden="true">&#9662;</span></button>
         </div>
       </div>
       <div class="press-panel press-panel-global" id="press-panel-global" role="tabpanel" aria-labelledby="press-tab-global" hidden>
-        <article class="gpress-now">
-          <p class="gpress-top"><span class="gpress-chip">In Arbeit</span><span class="gpress-date">Angenommen am 2027-01-01</span></p>
-          <h3>HRTech Edition — kostenloses schriftliches Interview (fünf Fragen)</h3>
-          <p class="gpress-desc">Die Einladung von <strong>HRTech Edition</strong>, einem internationalen HR- und Recruiting-Medium, zu einem kostenlosen schriftlichen Interview in seiner Gastkolumne wurde angenommen. Die fünf Fragen werden erwartet; der Beitrag erscheint, sobald die Antworten vorliegen.</p>
-          <p class="gpress-truth"><strong>Noch wurde kein Beitrag von einem Drittmedium im Ausland veröffentlicht (0).</strong> Dieser Bereich wird aktualisiert, sobald eine Veröffentlichung bestätigt ist.</p>
-        </article>
+        <p class="gpress-lead">Internationale Medienveröffentlichungen und Interviews sind in Arbeit. Dieser Bereich wird nach Bestätigung aktualisiert.</p>
         <div class="gpress-channels">
           <p class="gpress-label">Offizielle internationale Kanäle</p>
           <div class="gpress-grid">
@@ -1140,6 +1161,7 @@
           <p class="kicker">05 — Kontakt</p>
           <h2 id="contact-title">Presse-, Rechte- und Leseranfragen</h2>
           <p class="contact-intl"><strong>Verlage, Journalist:innen und Institutionen weltweit</strong> erreichen uns gern zu <strong>Übersetzungsrechten</strong> (nach Absprache mit dem Verlag), <strong>Medieninterviews</strong>, Rezensionen, Bibliotheksbestellungen oder weltweitem Vertrieb. Wir antworten per E-Mail.</p>
+          <p class="pending-note">In Arbeit — schriftliches Interview mit HRTech Edition (fünf Fragen). Es erscheint erst unter Presse, wenn die Veröffentlichung bestätigt ist.</p>
         </div>
         <p class="contact-desc">E-Mail: <a href="mailto:ejlove09@naver.com">ejlove09@naver.com</a></p>
       </div>
@@ -1163,14 +1185,14 @@
         · <a href="#top">Nach oben ↑</a>
       </p>
       <p class="footer-langs" aria-label="Language">
-        <a href="/" hreflang="ko" lang="ko"><span class="flag" aria-hidden="true">🇰🇷</span> 한국어</a>
-        · <a href="/en/" hreflang="en" lang="en"><span class="flag" aria-hidden="true">🇺🇸</span> EN</a>
-        · <a href="/ja/" hreflang="ja" lang="ja"><span class="flag" aria-hidden="true">🇯🇵</span> 日本語</a>
-        · <a href="/zh/" hreflang="zh-Hant" lang="zh-Hant"><span class="flag" aria-hidden="true">🇹🇼</span> 繁體中文</a>
-        · <a href="/es/" hreflang="es" lang="es"><span class="flag" aria-hidden="true">🇪🇸</span> ES</a>
-        · <a href="/vi/" hreflang="vi" lang="vi"><span class="flag" aria-hidden="true">🇻🇳</span> Tiếng Việt</a>
-        · <a href="/fr/" hreflang="fr" lang="fr"><span class="flag" aria-hidden="true">🇫🇷</span> FR</a>
-        · <a href="/de/" hreflang="de" lang="de" aria-current="true"><span class="flag" aria-hidden="true">🇩🇪</span> DE</a>
+        <a href="/" hreflang="ko" lang="ko">한국어</a>
+        · <a href="/en/" hreflang="en" lang="en">EN</a>
+        · <a href="/ja/" hreflang="ja" lang="ja">日本語</a>
+        · <a href="/zh/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+        · <a href="/es/" hreflang="es" lang="es">ES</a>
+        · <a href="/vi/" hreflang="vi" lang="vi">Tiếng Việt</a>
+        · <a href="/fr/" hreflang="fr" lang="fr">FR</a>
+        · <a href="/de/" hreflang="de" lang="de" aria-current="true">DE</a>
       </p>
       <p class="footer-copy">© 2026 Yeonku Kim · Offizielle Website der Das-ist-doch-einfach-Reihe</p>
     </div>
