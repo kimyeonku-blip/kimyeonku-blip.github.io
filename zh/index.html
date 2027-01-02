@@ -208,7 +208,7 @@
     /* ── 무료 웹 도구 직통 CTA ── */
     .tools-cta { display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.3fr); gap: 14px 26px; align-items: center; padding: 22px 26px; margin: 0 0 44px; border-radius: 20px; background: var(--navy); color: #fff; }
     .tools-cta .tools-kicker { margin: 0 0 6px; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; color: #F5C98A; }
-    .tools-cta h2 { margin: 0; font-size: 19px; font-weight: 800; letter-spacing: -0.02em; color: #fff; line-height: 1.4; }
+    .tools-cta h2 { font-family: var(--serif); margin: 0; font-size: 19px; font-weight: 800; letter-spacing: -0.02em; color: #fff; line-height: 1.4; }
     .tools-cta .tools-desc { margin: 6px 0 0; font-size: 13.5px; line-height: 1.65; color: #D6DCE6; }
     .tools-links { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; min-width: 0; }
     .tool-link { display: flex; flex-direction: column; gap: 3px; min-width: 0; padding: 14px 16px; border-radius: 14px; background: #fff; color: var(--navy); text-decoration: none; transition: background 0.15s, color 0.15s; }
@@ -492,6 +492,25 @@
       .disc-detail .disc-actions { justify-content: center; }
       .disc-panel { padding: 16px; }
     }
+
+    /* ── 2027-01-02 polish: slogan · paid-value line · dual kit offers ── */
+    .slogan { margin: 10px 0 0; font-family: var(--serif); font-size: clamp(17px, 2.1vw, 21px); font-weight: 700; line-height: 1.5; color: var(--navy); letter-spacing: -0.01em; }
+    .lib-value { margin: 6px 0 0; font-size: 13px; line-height: 1.6; color: var(--muted); }
+    .lib-value strong { color: var(--navy); font-weight: 800; }
+    .lib-item-value { font-size: 12.5px; font-weight: 700; line-height: 1.55; color: var(--navy); }
+    .lib-kit-line { margin: 4px 0 0; font-size: 14px; font-weight: 800; color: var(--navy); letter-spacing: -0.01em; }
+    .lib-offers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .lib-offer { display: flex; flex-direction: column; gap: 8px; min-width: 0; padding: 12px; border: 1px solid var(--soft-line); border-radius: 14px; background: #fff; }
+    .lib-offer .lib-license { padding: 0; border: 0; border-radius: 0; background: transparent; }
+    .lib-offer .lib-value { margin: 0; }
+    .lib-offer .lib-btn { margin-top: auto; padding: 10px 12px; font-size: 13.5px; min-height: 44px; }
+    .pending-note { margin: 8px 0 0; font-size: 12.5px; font-weight: 600; line-height: 1.6; color: #C7D2E0; }
+    @media (max-width: 620px) { .lib-offers { grid-template-columns: 1fr; } }
+
+    .gpress-lead { margin: 0 0 18px; font-size: 14.5px; line-height: 1.7; color: var(--muted); }
+    .amazon-ctas { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 0; }
+    .amazon-ctas .amazon-cta { margin-top: 0; }
+    .stores-kdp { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
   </style>
   <noscript><style>.disc-panel[hidden]{display:block !important}.disc-actions{display:none !important}.disc-wrap{overflow:visible !important}.disc-fade{display:none !important}.disc-wrap .disc-body{max-height:none !important}</style></noscript>
 
@@ -575,6 +594,7 @@
         "https://note.com/ejlove09",
         "https://yehavha.com/column/kim-yeonku-verifiable-career-record-ai-cover-letter",
         "https://www.sisaenews.com/news/articleView.html?idxno=12318",
+        "https://newsedition.kr/news/view.php?no=1151",
         "https://cheonanseniortimes.kr/news/view.php?no=941",
         "https://senioredupro.com/%ED%87%B4%EC%A7%81-%ED%9B%84-%EC%B2%AB-1%EB%85%84-3%EA%B0%80%EC%A7%80-%EC%9D%80%ED%87%B4%EC%A0%84%EB%9E%B5/"
       ]
@@ -677,7 +697,8 @@
         <nav aria-label="主要選單">
           <ul class="nav-links">
             <li><a href="#books">書籍</a></li>
-            <li><a href="#free-pdf">免費PDF</a></li>
+            <li><a href="#tools">檢測</a></li>
+            <li><a href="#free-pdf">PDF 檢查表</a></li>
             <li><a href="#videos">影片</a></li>
             <li><a href="#press">媒體報導</a></li>
             <li><a href="#contact">聯絡</a></li>
@@ -686,14 +707,14 @@
         <details class="lang-switch">
           <summary aria-label="Language"><span aria-hidden="true">🌐</span> Language · ZH <span class="caret" aria-hidden="true">▾</span></summary>
           <ul class="lang-menu">
-            <li><a href="/" hreflang="ko" lang="ko"><span class="flag" aria-hidden="true">🇰🇷</span> 한국어 <small>KO</small></a></li>
-            <li><a href="/en/" hreflang="en" lang="en"><span class="flag" aria-hidden="true">🇺🇸</span> English <small>EN</small></a></li>
-            <li><a href="/ja/" hreflang="ja" lang="ja"><span class="flag" aria-hidden="true">🇯🇵</span> 日本語 <small>JA</small></a></li>
-            <li><a href="/zh/" hreflang="zh-Hant" lang="zh-Hant" aria-current="true"><span class="flag" aria-hidden="true">🇹🇼</span> 繁體中文 <small>ZH</small></a></li>
-            <li><a href="/es/" hreflang="es" lang="es"><span class="flag" aria-hidden="true">🇪🇸</span> Español <small>ES</small></a></li>
-            <li><a href="/vi/" hreflang="vi" lang="vi"><span class="flag" aria-hidden="true">🇻🇳</span> Tiếng Việt <small>VI</small></a></li>
-            <li><a href="/fr/" hreflang="fr" lang="fr"><span class="flag" aria-hidden="true">🇫🇷</span> Français <small>FR</small></a></li>
-            <li><a href="/de/" hreflang="de" lang="de"><span class="flag" aria-hidden="true">🇩🇪</span> Deutsch <small>DE</small></a></li>
+            <li><a href="/" hreflang="ko" lang="ko">한국어 <small>KO</small></a></li>
+            <li><a href="/en/" hreflang="en" lang="en">English <small>EN</small></a></li>
+            <li><a href="/ja/" hreflang="ja" lang="ja">日本語 <small>JA</small></a></li>
+            <li><a href="/zh/" hreflang="zh-Hant" lang="zh-Hant" aria-current="true">繁體中文 <small>ZH</small></a></li>
+            <li><a href="/es/" hreflang="es" lang="es">Español <small>ES</small></a></li>
+            <li><a href="/vi/" hreflang="vi" lang="vi">Tiếng Việt <small>VI</small></a></li>
+            <li><a href="/fr/" hreflang="fr" lang="fr">Français <small>FR</small></a></li>
+            <li><a href="/de/" hreflang="de" lang="de">Deutsch <small>DE</small></a></li>
           </ul>
         </details>
       </div>
@@ -711,8 +732,9 @@
         </picture>
       </div>
       <div class="hero-copy">
-        <p class="eyebrow">作者官方網站 · 沒什麼大不了系列</p>
-        <h1>Yeonku Kim<span class="series">《就業！沒什麼大不了》&amp;《退休！沒什麼大不了》作者</span></h1>
+        <p class="eyebrow">招聘驗證 · 作者官方網站 · 沒什麼大不了系列</p>
+        <h1>Yeonku Kim <span class="series">《就業！沒什麼大不了》&amp;《退休！沒什麼大不了》作者</span></h1>
+        <p class="slogan">AI 時代，只有可驗證的經歷才能生存。</p>
         <p class="veteran">20年以上人力資源與招募實務專家</p>
         <p class="bio">
           韓國技術教育大學（KoreaTech）人力資源管理博士課程<br />
@@ -721,8 +743,8 @@
         </p>
         <p class="awards"><strong>獲獎：</strong>韓國僱傭勞動部長官表彰 · 中小企業中央會會長表彰 · 天安市長表彰（2次）</p>
         <div class="cta">
-          <a class="btn btn-navy" href="#free-pdf">免費 PDF 檢查表</a>
-          <a class="btn btn-outline" href="https://yeonkukim.substack.com/" target="_blank" rel="noopener">Substack・免費 12 頁摘要 PDF</a>
+          <a class="btn btn-navy" href="#free-pdf">PDF 檢查表</a>
+          <a class="btn btn-outline" href="https://yeonkukim.substack.com/" target="_blank" rel="noopener">Substack・12 頁摘要 PDF</a>
           <a class="btn btn-outline" href="https://www.youtube.com/@kimyeonku" target="_blank" rel="noopener">在 YouTube 觀看</a>
         </div>
 
@@ -748,23 +770,23 @@
       </div>
     </section>
 
-    <!-- 무료 웹 도구 직통 CTA: /ai-check/ · /quiz/ -->
+    <!-- 셀프 진단 2종 (1곳 통합): /ai-check/ · /quiz/ · /check/ -->
     <section class="tools-cta" id="tools" aria-labelledby="tools-title">
       <div class="tools-copy">
-        <p class="tools-kicker">免費網頁工具 · NEW</p>
-        <h2 id="tools-title">免註冊、馬上可用的免費檢測工具 2 種</h2>
-        <p class="tools-desc">30 秒 AI 自傳判別器與 1 分鐘職涯・退休類型測驗——點一下就能開始。</p>
+        <p class="tools-kicker">自我檢測 · NEW</p>
+        <h2 id="tools-title">免註冊、30 秒～1 分鐘，自我檢測 2 種</h2>
+        <p class="tools-desc">30 秒 AI 自傳判別器與 1 分鐘自我檢測——點一下就能開始。</p>
       </div>
       <div class="tools-links">
         <a class="tool-link" href="../ai-check/?lang=zh">
-          <span class="tool-tag">30 秒 · 免費</span>
-          <strong>30 秒 AI 自傳判別器&nbsp;→</strong>
+          <span class="tool-tag">30 秒</span>
+          <strong>AI 自傳判別器&nbsp;→</strong>
           <small>AI 痕跡・驗證不足分數，瀏覽器內即時計算</small>
         </a>
-        <a class="tool-link" href="../quiz/">
-          <span class="tool-tag">1 分鐘 · 免費</span>
-          <strong>1 分鐘職涯・退休類型測驗&nbsp;→</strong>
-          <small>10 題 · 0~100 分 · 4 類型（僅韓文）</small>
+        <a class="tool-link" href="./check/">
+          <span class="tool-tag">1 分鐘</span>
+          <strong>1 分鐘自我檢測&nbsp;→</strong>
+          <small>10 題 · 100 分 · 退休後第一年準備度／AI 履歷淘汰風險</small>
         </a>
       </div>
     </section>
@@ -773,7 +795,7 @@
     <section class="sec" id="books" aria-labelledby="books-title">
       <div class="sec-head">
         <p class="kicker">01 — 書籍</p>
-        <h2 id="books-title">兩本核心著作</h2>
+        <h2 id="books-title">主要著作</h2>
         <p class="lead">20年以上招募與退休實務淬鍊出的實戰指南，目前為韓文版，下方另提供免費英文重點。</p>
       </div>
 
@@ -788,15 +810,15 @@
           <img class="book-cover" src="../assets/book-cover-job.jpg" alt="《就業！沒什麼大不了》書封" width="500" height="711" loading="lazy" />
           <div class="book-body">
             <p class="book-tag">職涯篇</p>
-            <h3>《就業！沒什麼大不了》<span class="ko-title" lang="ko">취업! 그까이꺼</span></h3>
+            <h3>《就業！沒什麼大不了》 <span class="ko-title" lang="ko">취업! 그까이꺼</span></h3>
             <p class="book-sub">AI 時代求職完全攻略指南</p>
             <p class="book-meta">Simpleet（심플릿）· 454頁 · 韓文版 · 紙本 ₩20,000 / 電子書 ₩13,000</p>
             <p class="book-desc">不靠條列資歷，而是把自身強項與職務價值連結起來的履歷、面試與轉職實戰策略書。</p>
             <p class="book-ebook"><strong>海外讀者電子書 →</strong> 在 RIDI 或教保 eBook 購買數位版，即可立即閱讀。</p>
             <div class="stores">
-              <a class="store" href="https://product.kyobobook.co.kr/detail/S000216066241" target="_blank" rel="noopener">教保文庫<small>紙本</small></a>
-              <a class="store" href="https://m.yes24.com/goods/detail/142958641" target="_blank" rel="noopener">YES24<small>電子書</small></a>
-              <a class="store" href="https://ridibooks.com/books/4381000490" target="_blank" rel="noopener">RIDI<small>電子書</small></a>
+              <a class="store" href="https://product.kyobobook.co.kr/detail/S000216066241" target="_blank" rel="noopener">教保文庫 <small>紙本</small></a>
+              <a class="store" href="https://m.yes24.com/goods/detail/142958641" target="_blank" rel="noopener">YES24 <small>電子書</small></a>
+              <a class="store" href="https://ridibooks.com/books/4381000490" target="_blank" rel="noopener">RIDI <small>電子書</small></a>
             </div>
           </div>
         </article>
@@ -805,15 +827,15 @@
           <img class="book-cover" src="../assets/book-cover-retire.jpg" alt="《退休！沒什麼大不了》書封" width="640" height="909" loading="lazy" />
           <div class="book-body">
             <p class="book-tag">退休篇</p>
-            <h3>《退休！沒什麼大不了》<span class="ko-title" lang="ko">은퇴! 그까이꺼</span></h3>
+            <h3>《退休！沒什麼大不了》 <span class="ko-title" lang="ko">은퇴! 그까이꺼</span></h3>
             <p class="book-sub">不會失敗的退休策略</p>
             <p class="book-meta">Simpleet（심플릿）· 336頁 · 韓文版 · 紙本 ₩17,000 / 電子書 ₩12,000</p>
             <p class="book-desc">為50歲預備退休者與30–40歲 FIRE 族設計的「退休後第一年規劃」，以及關係、日常節奏與第二人生收入路線圖。</p>
             <p class="book-ebook"><strong>海外讀者電子書 →</strong> 在 RIDI 或教保 eBook 購買數位版，即可立即閱讀。</p>
             <div class="stores">
-              <a class="store" href="https://product.kyobobook.co.kr/detail/S000216186377" target="_blank" rel="noopener">教保文庫<small>紙本</small></a>
-              <a class="store" href="https://m.yes24.com/goods/detail/144220812" target="_blank" rel="noopener">YES24<small>電子書</small></a>
-              <a class="store" href="https://ridibooks.com/books/4381000516" target="_blank" rel="noopener">RIDI<small>電子書</small></a>
+              <a class="store" href="https://product.kyobobook.co.kr/detail/S000216186377" target="_blank" rel="noopener">教保文庫 <small>紙本</small></a>
+              <a class="store" href="https://m.yes24.com/goods/detail/144220812" target="_blank" rel="noopener">YES24 <small>電子書</small></a>
+              <a class="store" href="https://ridibooks.com/books/4381000516" target="_blank" rel="noopener">RIDI <small>電子書</small></a>
             </div>
           </div>
         </article>
@@ -826,7 +848,7 @@
       <div class="sec-head lib-head">
         <p class="kicker">PRACTICAL LIBRARY</p>
         <h2 id="library-title">實務資料庫</h2>
-        <p class="lead">可在現場直接使用的實務工具集。分為個人用職涯與退休資料，以及企業・人資主管專用的招募驗證工具。</p>
+        <p class="lead">可在現場直接使用的實務工具集。分為個人用職涯與退休資料，以及企業・人資主管專用的招募驗證工具。先以檢查表確認自己的狀態；要實際改變應徵文件、面試與招聘判斷時，再使用下方的實務包與驗證套件。</p>
       </div>
       <div class="lib-grid">
         <article class="lib-card lib-card-personal" id="b2c-packs" aria-labelledby="b2c-title">
@@ -842,6 +864,7 @@
               <li><span class="lib-toc-n">03</span><span class="lib-toc-t">AI 自傳「合格句子」改寫工作簿</span><span class="lib-toc-f">4 份</span></li>
             </ol>
           </div>
+          <p class="lib-value"><strong>$24 能幫你判斷：</strong>面試回答、薪資談判與退休時機是否符合你的處境 — 13 份實務檔案。</p>
           <div class="lib-buy">
             <span class="lib-pricebox">
               <strong class="lib-price">$24</strong>
@@ -856,52 +879,56 @@
               <span class="lib-item-tag">第1號 · 面試與薪資</span>
               <span class="lib-item-title">中年轉職面試與薪資談判防禦包</span>
               <span class="lib-item-desc">淘汰回答30例變合格回答 · 薪資談判腳本12情境 · 自動計算 Excel — 5 份。</span>
+              <span class="lib-item-value">面試回答與薪資條件是否達到合格線的 15 分鐘判斷基準。</span>
               <span class="lib-item-foot"><span class="lib-item-price">$15</span><span class="lib-item-go">查看內容 →</span></span>
             </a>
             <a class="lib-item" href="https://kimyeon6.gumroad.com/l/90-day-retirement-year-one-planner" target="_blank" rel="noopener">
               <span class="lib-item-tag">第2號 · 退休準備</span>
               <span class="lib-item-title">退休前90天與第一年生存規劃表</span>
               <span class="lib-item-desc">D-90 至 D+365 檢查清單 · 週計畫表 · 固定支出可撐月數計算 — 4 份。</span>
+              <span class="lib-item-value">固定支出能撐幾個月的數字判斷表。</span>
               <span class="lib-item-foot"><span class="lib-item-price">$12</span><span class="lib-item-go">查看內容 →</span></span>
             </a>
             <a class="lib-item" href="https://kimyeon6.gumroad.com/l/ai-cover-letter-rewriting-workbook" target="_blank" rel="noopener">
               <span class="lib-item-tag">第3號 · AI 自傳</span>
               <span class="lib-item-title">AI 自傳「合格句子」改寫工作簿</span>
               <span class="lib-item-desc">25 組 Before/After 句型 · 15 個 AI 驗證提示 · 1 頁應徵動機設計 — 4 份。</span>
+              <span class="lib-item-value">這句自傳像 AI 寫的，還是讓面試官點頭的句子 — 25 組句型。</span>
               <span class="lib-item-foot"><span class="lib-item-price">$9</span><span class="lib-item-go">查看內容 →</span></span>
             </a>
             </div>
           </details>
         </article>
         <article class="lib-card lib-card-hr" id="kit" aria-labelledby="kit-title">
-          <p class="lib-label">企業・人資主管專用</p>
+          <p class="lib-label">招聘驗證 · 企業・人資主管專用</p>
           <h3 id="kit-title">AI 時代 招聘驗證套件</h3>
           <p class="lib-desc">30 項評分卡 · 驗證面試問題 60 選 · 範本 8 種</p>
           <p class="lib-desc"><strong>這不是 AI 判別工具。</strong>把 AI 潤飾過的應徵文件，轉化為可驗證的招聘判斷的實務工具。</p>
-          <div class="lib-tabs" role="tablist" aria-label="選擇授權版本">
-            <button type="button" class="lib-tab" role="tab" id="kit-tab-personal" aria-selected="true" aria-controls="kit-panel-personal" data-kit-tab="personal" tabindex="0">個人版</button>
-            <button type="button" class="lib-tab" role="tab" id="kit-tab-team" aria-selected="false" aria-controls="kit-panel-team" data-kit-tab="team" tabindex="-1">團隊版（最多 10 人）</button>
-          </div>
-          <div class="lib-panel" id="kit-panel-personal" role="tabpanel" aria-labelledby="kit-tab-personal">
-            <div class="lib-license">
-              <strong class="lib-price">$29</strong>
-              <span class="lib-license-sub">1 人</span>
+          <p class="lib-kit-line">個人版 $29 · 團隊版 $99（最多 10 人）</p>
+          <div class="lib-offers">
+            <div class="lib-offer">
+              <div class="lib-license">
+                <strong class="lib-price">$29</strong>
+                <span class="lib-license-sub">個人版 · 1 人（內部使用）</span>
+              </div>
+              <p class="lib-value">把一份應徵文件在 15 分鐘內變成「驗證分數」的 30 項評分卡。</p>
+              <a class="lib-btn" href="https://kimyeon6.gumroad.com/l/ai-hiring-verification-kit?option=BKEnDgxWZ9Jza1sd1zq1kg%3D%3D" target="_blank" rel="noopener">個人版說明 →</a>
             </div>
-            <a class="lib-btn" href="https://kimyeon6.gumroad.com/l/ai-hiring-verification-kit?option=BKEnDgxWZ9Jza1sd1zq1kg%3D%3D" target="_blank" rel="noopener">個人版說明 →</a>
-          </div>
-          <div class="lib-panel" id="kit-panel-team" role="tabpanel" aria-labelledby="kit-tab-team" hidden>
-            <div class="lib-license">
-              <strong class="lib-price">$99</strong>
-              <span class="lib-license-sub">最多 10 人</span>
+            <div class="lib-offer">
+              <div class="lib-license">
+                <strong class="lib-price">$99</strong>
+                <span class="lib-license-sub">團隊版 · 最多 10 人</span>
+              </div>
+              <p class="lib-value">讓團隊用同一標準判斷「這位應徵者要不要錄取」的 10 人授權。</p>
+              <a class="lib-btn" href="https://kimyeon6.gumroad.com/l/ai-hiring-verification-kit?option=IhcOUtFEmirL6vowbXHLsg%3D%3D" target="_blank" rel="noopener">團隊版說明 →</a>
             </div>
-            <a class="lib-btn" href="https://kimyeon6.gumroad.com/l/ai-hiring-verification-kit?option=IhcOUtFEmirL6vowbXHLsg%3D%3D" target="_blank" rel="noopener">團隊版說明 →</a>
           </div>
           <p class="lib-edition-note">English Edition · 購買頁面與工具為英文版</p>
-          <a class="lib-btn lib-btn-ghost" href="../downloads/ai-hiring-scorecard-1p-zh-hant.pdf" target="_blank" rel="noopener">免費下載 1 頁評分卡 PDF</a>
+          <a class="lib-btn lib-btn-ghost" href="../downloads/ai-hiring-scorecard-1p-zh-hant.pdf" target="_blank" rel="noopener">下載 1 頁評分卡 PDF</a>
           <p class="lib-trust">20 年以上招聘實務 · 韓國僱傭勞動部長官表彰作者</p>
         </article>
       </div>
-      <p class="lib-note">研究筆記 — 將 20 年以上的招募與人資實務經驗整理為工作工具。所有資料皆以 ZIP 即時下載。</p>
+      <p class="lib-note">現場實務參考資料 — 將 20 年以上的招募與人資實務經驗整理為工作工具。所有資料皆以 ZIP 即時下載。</p>
       <noscript><style>.lib-panel[hidden]{display:block !important}.lib-tabs{display:none !important}</style></noscript>
     </section>
 
@@ -910,20 +937,20 @@
       <div class="pdf-panel">
         <div class="sec-head">
           <p class="kicker">02 — 免費PDF</p>
-          <h2 id="free-pdf-title">免費一頁 PDF 檢查表（英文版）</h2>
+          <h2 id="free-pdf-title">（英文版）免費一頁 PDF 檢查表</h2>
           <p class="lead">列印後貼在桌上，隨時對照檢查的 A4 一頁檢查表。免註冊、完全免費。</p>
         </div>
         <div class="pdf-grid">
           <div class="pdf-card">
             <span class="pdf-num">01 · 職涯</span>
-            <h3>《就業！沒什麼大不了》免費檢查表（英文版）</h3>
+            <h3>（英文版）《就業！沒什麼大不了》免費檢查表</h3>
             <p>AI 時代履歷的10個淘汰警訊與面試追問防禦表。</p>
             <a class="btn btn-navy" href="../assets/en-ai-resume-checklist.pdf" target="_blank" rel="noopener">下載 PDF →</a>
             <span class="pdf-meta">1頁 · A4 · PDF（英文）</span>
           </div>
           <div class="pdf-card">
             <span class="pdf-num">02 · 退休</span>
-            <h3>《退休！沒什麼大不了》免費檢查表（英文版）</h3>
+            <h3>（英文版）《退休！沒什麼大不了》免費檢查表</h3>
             <p>退休後第一年：金錢、工作與日常生活檢查表。</p>
             <a class="btn btn-navy" href="../assets/en-retirement-first-year-checklist.pdf" target="_blank" rel="noopener">下載 PDF →</a>
             <span class="pdf-meta">1頁 · A4 · PDF（英文）</span>
@@ -936,17 +963,6 @@
             <p>訂閱 Substack《Hiring &amp; Life After 50》，歡迎信會附上兩本書的 12 頁英文摘要 PDF。</p>
           </div>
           <a class="btn btn-gold" href="https://yeonkukim.substack.com/" target="_blank" rel="noopener">在 Substack 訂閱 →</a>
-        </div>
-        <div class="diag-cta">
-          <div>
-            <p class="diag-kicker">1 分鐘自我檢測 · NEW</p>
-            <h3>10 題就能完成<br />1 分鐘自我檢測 2 種</h3>
-            <p class="diag-desc">立刻看到分數、等級與三個馬上能做的建議，結果還能一鍵複製分享。</p>
-          </div>
-          <div class="diag-links">
-            <a class="diag-link" href="./check/#retire">退休後第一年準備度檢測 →<small>《退休！沒什麼大不了》・ 10 題 · 100 分</small></a>
-            <a class="diag-link" href="./check/#job">AI履歷淘汰風險檢測 →<small>《就業！沒什麼大不了》・ 10 題 · 100 分</small></a>
-          </div>
         </div>
       </div>
     </section>
@@ -965,13 +981,13 @@
         <div class="disc-body" id="video-list">
         <div class="video-grid">
           <div data-keep>
-            <div class="video-embed video-facade" data-video="G-w-4_u_3ww" data-title="50歲初期退休後再就業面試：決定性淘汰的一句話與合格回答公式｜韓國 就職20年招募主管 Kim Yeon-ku">
-              <button type="button" class="video-play" aria-label="播放影片: 50歲初期退休後再就業面試：決定性淘汰的一句話與合格回答公式｜韓國 就職20年招募主管 Kim Yeon-ku">
+            <div class="video-embed video-facade" data-video="G-w-4_u_3ww" data-title="50歲初期退休後再就業面試：決定性淘汰的一句話與合格回答公式｜韓國 就職20年招募主管 Yeonku Kim">
+              <button type="button" class="video-play" aria-label="播放影片: 50歲初期退休後再就業面試：決定性淘汰的一句話與合格回答公式｜韓國 就職20年招募主管 Yeonku Kim">
                 <img src="https://i.ytimg.com/vi/G-w-4_u_3ww/hqdefault.jpg" alt="" width="480" height="360" loading="lazy" decoding="async" />
                 <span class="play-icon" aria-hidden="true">&#9654;</span>
               </button>
             </div>
-            <p class="video-cap"><a href="https://www.youtube.com/watch?v=G-w-4_u_3ww" target="_blank" rel="noopener">【求職】50歲初期退休後再就業面試：決定性淘汰的一句話與合格回答公式｜韓國 就職20年招募主管 Kim Yeon-ku</a></p>
+            <p class="video-cap"><a href="https://www.youtube.com/watch?v=G-w-4_u_3ww" target="_blank" rel="noopener">【求職】50歲初期退休後再就業面試：決定性淘汰的一句話與合格回答公式｜韓國 就職20年招募主管 Yeonku Kim</a></p>
           </div>
           <div data-keep>
             <div class="video-embed video-facade" data-video="QIH56aPZkLg" data-title="20年招募主管如何3秒看穿 AI 寫的履歷">
@@ -1041,18 +1057,28 @@
         <p class="kicker">04 — 媒體</p>
         <div class="sec-title-row">
           <h2 id="press-title">媒體報導與專欄</h2>
-          <span class="disc-count" id="press-count">共 <b>4</b> 則 · 顯示最新 <b>3</b> 則</span>
+          <span class="disc-count" id="press-count">共 <b>5</b> 則 · 顯示最新 <b>3</b> 則</span>
         </div>
         <p class="lead">韓國媒體精選報導與投書。</p>
       </div>
       <div class="press-tabs" role="tablist" aria-label="媒體報導分類">
-        <button type="button" class="ptab" role="tab" id="press-tab-all" aria-selected="true" aria-controls="press-panel-domestic" data-press-tab="all" tabindex="0" data-count-html="共 &lt;b&gt;4&lt;/b&gt; 則 · 顯示最新 &lt;b&gt;3&lt;/b&gt; 則">全部 <span class="n">4</span></button>
-        <button type="button" class="ptab" role="tab" id="press-tab-kr" aria-selected="false" aria-controls="press-panel-domestic" data-press-tab="kr" tabindex="-1" data-count-html="韓國媒體 &lt;b&gt;4&lt;/b&gt; 則 · 顯示最新 &lt;b&gt;3&lt;/b&gt; 則">韓國媒體 <span class="n">4</span></button>
-        <button type="button" class="ptab" role="tab" id="press-tab-global" aria-selected="false" aria-controls="press-panel-global" data-press-tab="global" tabindex="-1" data-count-html="海外刊登 &lt;b&gt;0&lt;/b&gt; 則 · 進行中">海外・全球 <span class="n">進行中</span></button>
+        <button type="button" class="ptab" role="tab" id="press-tab-all" aria-selected="true" aria-controls="press-panel-domestic" data-press-tab="all" tabindex="0" data-count-html="共 &lt;b&gt;5&lt;/b&gt; 則 · 顯示最新 &lt;b&gt;3&lt;/b&gt; 則">全部 <span class="n">5</span></button>
+        <button type="button" class="ptab" role="tab" id="press-tab-kr" aria-selected="false" aria-controls="press-panel-domestic" data-press-tab="kr" tabindex="-1" data-count-html="韓國媒體 &lt;b&gt;5&lt;/b&gt; 則 · 顯示最新 &lt;b&gt;3&lt;/b&gt; 則">韓國媒體 <span class="n">5</span></button>
+        <button type="button" class="ptab" role="tab" id="press-tab-global" aria-selected="false" aria-controls="press-panel-global" data-press-tab="global" tabindex="-1" data-count-html="海外官方連載頻道 &lt;b&gt;4&lt;/b&gt; 個">海外・全球 <span class="n">4</span></button>
       </div>
       <div class="press-panel press-panel-domestic" id="press-panel-domestic" role="tabpanel" aria-labelledby="press-tab-all">
         <div class="disc-wrap" data-disc="press" data-state="closed" data-peek="96">
           <div class="disc-body press-grid" id="press-list">
+            <a class="card press-card" data-keep href="https://newsedition.kr/news/view.php?no=1151" target="_blank" rel="noopener">
+              <span class="press-top">
+                <span class="badge badge-gold">NewsEdition</span>
+                <span class="badge">專欄投稿</span>
+                <span class="press-date">2027-01-02 · Yeonku Kim 投書</span>
+              </span>
+              <h3>放一天才看得見的「我文章的依據」</h3>
+              <p class="press-desc">AI 能代為潤飾文句的時代，讀了 20 餘年求職文件的作者借「把初稿放一天」一文提出三個問題——這句話有可以說出口的場景嗎、這個數字能說明到每一位嗎、卡住的事與改過的流程也寫得出來嗎——傳達如何建立自己文章的依據。</p>
+              <p class="press-more">閱讀專欄 →</p>
+            </a>
             <a class="card press-card" data-keep href="https://yehavha.com/column/kim-yeonku-verifiable-career-record-ai-cover-letter" target="_blank" rel="noopener">
               <span class="press-top">
                 <span class="badge badge-gold">YEHAVHA NEWS</span>
@@ -1072,7 +1098,7 @@
               <p class="press-desc">企業看重的能力正從「會不會用AI」轉向「能不能驗證AI的答案」——建立準則的能力、詢問「修改了什麼」的面試，以及求職者與大學應打好的基本功，一次說清楚。</p>
               <p class="press-more">閱讀專欄 →</p>
             </a>
-            <a class="card press-card" data-keep href="https://senioredupro.com/%ED%87%B4%EC%A7%81-%ED%9B%84-%EC%B2%AB-1%EB%85%84-3%EA%B0%80%EC%A7%80-%EC%9D%80%ED%87%B4%EC%A0%84%EB%9E%B5/" target="_blank" rel="noopener">
+            <a class="card press-card disc-extra-item" href="https://senioredupro.com/%ED%87%B4%EC%A7%81-%ED%9B%84-%EC%B2%AB-1%EB%85%84-3%EA%B0%80%EC%A7%80-%EC%9D%80%ED%87%B4%EC%A0%84%EB%9E%B5/" target="_blank" rel="noopener">
               <span class="press-top">
                 <span class="badge badge-gold">Senior Edu Pro</span>
                 <span class="press-date">2026-12-28 · 專欄投書</span>
@@ -1094,16 +1120,11 @@
           <div class="disc-fade" aria-hidden="true"></div>
         </div>
         <div class="disc-actions" hidden>
-          <button type="button" class="disc-btn" data-disc-btn="press" aria-expanded="false" aria-controls="press-list" data-more="查看全部 4 則" data-extra="(+1 則)" data-less="收合">查看全部 4 則 <span class="disc-extra">(+1 則)</span> <span class="disc-arrow" aria-hidden="true">&#9662;</span></button>
+          <button type="button" class="disc-btn" data-disc-btn="press" aria-expanded="false" aria-controls="press-list" data-more="查看全部 5 則" data-extra="(+2 則)" data-less="收合">查看全部 5 則 <span class="disc-extra">(+2 則)</span> <span class="disc-arrow" aria-hidden="true">&#9662;</span></button>
         </div>
       </div>
       <div class="press-panel press-panel-global" id="press-panel-global" role="tabpanel" aria-labelledby="press-tab-global" hidden>
-        <article class="gpress-now">
-          <p class="gpress-top"><span class="gpress-chip">進行中</span><span class="gpress-date">2027-01-01 接受</span></p>
-          <h3>HRTech Edition — 免費書面專訪（5 題）</h3>
-          <p class="gpress-desc">接受海外 HR 與招募媒體 <strong>HRTech Edition</strong> 的客座專欄邀約，進行免費書面專訪。目前正在等待 5 個問題，回覆後文章即會刊登。</p>
-          <p class="gpress-truth"><strong>目前尚未有海外第三方媒體正式刊登的文章（0 則）。</strong>一經確認刊登，將在此準確更新。</p>
-        </article>
+        <p class="gpress-lead">海外媒體刊登與專訪正在進行中。確認後將在此更新。</p>
         <div class="gpress-channels">
           <p class="gpress-label">海外官方連載頻道</p>
           <div class="gpress-grid">
@@ -1140,6 +1161,7 @@
           <p class="kicker">05 — 聯絡</p>
           <h2 id="contact-title">媒體、版權與讀者洽詢</h2>
           <p class="contact-intl"><strong>歡迎全球出版社、媒體與機構聯繫</strong> — <strong>翻譯版權</strong>（需經出版社同意）、<strong>媒體採訪</strong>、書評、圖書館採購，以及海外發行與合作出版等洽詢。我們會以電子郵件回覆。</p>
+          <p class="pending-note">進行中 — HRTech Edition 書面專訪（5 題）。刊登確認後才會列入媒體報導。</p>
         </div>
         <p class="contact-desc">電子郵件： <a href="mailto:ejlove09@naver.com">ejlove09@naver.com</a></p>
       </div>
@@ -1163,14 +1185,14 @@
         · <a href="#top">回到頁首 ↑</a>
       </p>
       <p class="footer-langs" aria-label="Language">
-        <a href="/" hreflang="ko" lang="ko"><span class="flag" aria-hidden="true">🇰🇷</span> 한국어</a>
-        · <a href="/en/" hreflang="en" lang="en"><span class="flag" aria-hidden="true">🇺🇸</span> EN</a>
-        · <a href="/ja/" hreflang="ja" lang="ja"><span class="flag" aria-hidden="true">🇯🇵</span> 日本語</a>
-        · <a href="/zh/" hreflang="zh-Hant" lang="zh-Hant" aria-current="true"><span class="flag" aria-hidden="true">🇹🇼</span> 繁體中文</a>
-        · <a href="/es/" hreflang="es" lang="es"><span class="flag" aria-hidden="true">🇪🇸</span> ES</a>
-        · <a href="/vi/" hreflang="vi" lang="vi"><span class="flag" aria-hidden="true">🇻🇳</span> Tiếng Việt</a>
-        · <a href="/fr/" hreflang="fr" lang="fr"><span class="flag" aria-hidden="true">🇫🇷</span> FR</a>
-        · <a href="/de/" hreflang="de" lang="de"><span class="flag" aria-hidden="true">🇩🇪</span> DE</a>
+        <a href="/" hreflang="ko" lang="ko">한국어</a>
+        · <a href="/en/" hreflang="en" lang="en">EN</a>
+        · <a href="/ja/" hreflang="ja" lang="ja">日本語</a>
+        · <a href="/zh/" hreflang="zh-Hant" lang="zh-Hant" aria-current="true">繁體中文</a>
+        · <a href="/es/" hreflang="es" lang="es">ES</a>
+        · <a href="/vi/" hreflang="vi" lang="vi">Tiếng Việt</a>
+        · <a href="/fr/" hreflang="fr" lang="fr">FR</a>
+        · <a href="/de/" hreflang="de" lang="de">DE</a>
       </p>
       <p class="footer-copy">© 2026 Yeonku Kim · 沒什麼大不了系列官方網站</p>
     </div>
