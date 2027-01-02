@@ -223,23 +223,12 @@
     .share-actions .btn { padding: 11px 18px; font-size: 14px; }
     .copy-msg { min-height: 20px; margin: 8px 0 0; font-size: 13px; font-weight: 700; color: #2F6B4A; }
 
-    .cta-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 14px; }
-    .cta-card { position: relative; display: flex; flex-direction: column; gap: 4px; min-width: 0; padding: 16px 18px 30px; border-radius: 14px; background: var(--navy); color: #fff; text-decoration: none; transition: transform 0.15s, background 0.15s; }
-    .cta-card:hover { background: #0F172A; transform: translateY(-1px); }
-    .cta-card strong { font-size: 15px; font-weight: 800; line-height: 1.4; letter-spacing: -0.01em; }
-    .cta-card span { font-size: 12.5px; line-height: 1.55; color: #CBD5E1; }
-    .cta-card em { position: absolute; right: 14px; bottom: 10px; font-style: normal; font-size: 18px; font-weight: 700; color: #F5C98A; }
-    .cta-card.cta-gold { background: var(--gold); }
-    .cta-card.cta-gold:hover { background: #8A3F07; }
-    .cta-card.cta-gold span { color: #FBE7C6; }
-    .cta-card.cta-gold em { color: #fff; }
-
-    /* ── KIT_CTA_SLOT (「AI 시대 채용 검증 키트」 — KIT_URL 입력 전 hidden) ── */
-    .kit-cta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 22px; background: #FFF8EE; border-color: #F0DFC4; }
-    .kit-cta .kit-copy { flex: 1 1 320px; min-width: 0; }
-    .kit-cta .kicker { margin-bottom: 4px; }
-    .kit-cta .btn { flex: 0 0 auto; }
-    @media (max-width: 760px) { .kit-cta .btn { width: 100%; } }
+    /* ── SINGLE_CTA: 결과 점수 직후 단일 결제 버튼(1개) ── */
+    .kit-cta { display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; background: #FFF8EE; border-color: #F0DFC4; padding: 26px 22px 22px; }
+    .kit-cta .kit-line { margin: 0; max-width: 560px; font-size: 16px; font-weight: 700; line-height: 1.65; color: var(--navy); letter-spacing: -0.015em; word-break: keep-all; overflow-wrap: anywhere; }
+    html[lang="en"] .kit-cta .kit-line { word-break: normal; }
+    .kit-cta .kit-btn { width: 100%; max-width: 380px; }
+    .kit-cta .kit-sub { margin: 0; max-width: 560px; font-size: 12.5px; line-height: 1.6; color: var(--muted); }
 
     /* ── 계산 방식 ── */
     .how { margin-top: 30px; padding: 28px 0 6px; border-top: 1px solid var(--line); scroll-margin-top: 74px; }
@@ -273,7 +262,6 @@
       .score-panel { grid-template-columns: 1fr; padding: 24px 20px; }
       .dims-grid { grid-template-columns: 1fr; }
       .how-grid { grid-template-columns: 1fr; }
-      .cta-grid { grid-template-columns: 1fr; }
       .block { padding: 18px 16px; }
       .share-actions .btn { flex: 1 1 auto; }
       .lang-switch { order: 2; }
@@ -394,6 +382,14 @@
         </div>
       </div>
 
+      <!-- SINGLE_CTA: 결과 점수 직후 단일 버튼(1개)만 노출. 경쟁 링크(자가진단·Substack·홈) 제거.
+           ko → 리틀리 개인용 39,000원 · en/ja/zh → Gumroad $29. href는 setLang이 KIT_URL에서 연결합니다. -->
+      <div class="block kit-cta" id="kit-cta">
+        <p class="kit-line" data-i18n="cta.line">점수는 위에서 확인하셨습니다. 이 점수가 나온 지원서 1건은 30항목 스코어카드로 약 15분이면 검증할 수 있습니다.</p>
+        <a class="btn btn-gold btn-lg kit-btn" id="kit-cta-link" href="https://litt.ly/ejlove09/sale/hiLL58D" target="_blank" rel="noopener" data-i18n="cta.btn">검증 키트 받기 — 39,000원</a>
+        <p class="kit-sub" data-i18n="cta.sub">면접 질문 60선, 루브릭 5종, 템플릿 8종 포함. 결제 즉시 다운로드됩니다.</p>
+      </div>
+
       <div class="block">
         <h3 class="block-title" data-i18n="res.dimTitle">항목별 진단 6가지</h3>
         <p class="block-note" data-i18n="res.dimNote">가중치 — 추상어 22 · 상투어 18 · 수치 18 · 사례 18 · 리듬 12 · 맞춤 12</p>
@@ -432,39 +428,6 @@
         <p class="copy-msg" id="copy-msg" role="status" aria-live="polite"></p>
       </div>
 
-      <div class="block cta-block">
-        <h3 class="block-title" data-i18n="res.ctaTitle">다음 단계</h3>
-        <div class="cta-grid">
-          <a class="cta-card" id="cta-check" href="../check/" data-langhref="check">
-            <strong data-i18n="cta.checkT">1분 AI 자소서 탈락 위험도 자가진단</strong>
-            <span data-i18n="cta.checkS">10문항 · 1분 · 무료</span>
-            <em aria-hidden="true">→</em>
-          </a>
-          <a class="cta-card cta-gold" id="cta-sub" href="https://yeonkukim.substack.com/" target="_blank" rel="noopener">
-            <strong data-i18n="cta.subT">Substack 뉴스레터 구독</strong>
-            <span data-i18n="cta.subS">Hiring &amp; Life After 50 · 구독자 웰컴 메일로 12쪽 요약 PDF 발송</span>
-            <em aria-hidden="true">→</em>
-          </a>
-          <a class="cta-card" id="cta-home" href="../">
-            <strong data-i18n="cta.homeT">김연구 작가 공식 홈</strong>
-            <span data-i18n="cta.homeS">도서 · 칼럼 · 무료 체크리스트</span>
-            <em aria-hidden="true">→</em>
-          </a>
-        </div>
-      </div>
-
-      <!-- KIT_CTA_SLOT ─ 「AI 시대 채용 검증 키트」 (ko → 리틀리 39,000원 · en/ja/zh → Gumroad $29)
-           실URL 확보 전까지 hidden 유지(깨진 링크 0건). 스크립트의 KIT_URL 값만 채우면 setLang이 href 연결·노출합니다. -->
-      <div class="block kit-cta" id="kit-cta" hidden>
-        <div class="kit-copy">
-          <p class="kicker" data-i18n="kit.kicker">채용 담당자 · HR 실무 키트</p>
-          <h3 class="block-title" data-i18n="kit.title">AI 시대 채용 검증 키트</h3>
-          <p class="block-note" data-i18n="kit.desc">30항목 스코어카드 · 검증 면접 질문 60선 · 루브릭 5종 · 서면 템플릿 8종 · 1페이지 SOP</p>
-        </div>
-        <a class="btn btn-gold" id="kit-cta-link" href="#" target="_blank" rel="noopener">
-          <span data-i18n="kit.btn">키트 보기</span> <span id="kit-cta-price" data-i18n="kit.price">39,000원</span>
-        </a>
-      </div>
     </section>
 
     <section class="how" id="how" aria-labelledby="how-h2">
@@ -572,18 +535,9 @@
           "res.nativeShare": "기기로 공유",
           "res.saved": "PNG 카드를 저장했습니다 ✓",
           "res.redo": "다른 문단 판별하기",
-          "res.ctaTitle": "다음 단계",
-          "cta.checkT": "1분 AI 자소서 탈락 위험도 자가진단",
-          "cta.checkS": "10문항 · 1분 · 무료",
-          "cta.subT": "Substack 뉴스레터 구독",
-          "cta.subS": "Hiring & Life After 50 · 구독자 웰컴 메일로 12쪽 요약 PDF 발송",
-          "cta.homeT": "김연구 작가 공식 홈",
-          "cta.homeS": "도서 · 칼럼 · 무료 체크리스트",
-          "kit.kicker": "채용 담당자 · HR 실무 키트",
-          "kit.title": "AI 시대 채용 검증 키트",
-          "kit.desc": "30항목 스코어카드 · 검증 면접 질문 60선 · 루브릭 5종 · 서면 템플릿 8종 · 1페이지 SOP",
-          "kit.btn": "키트 보기",
-          "kit.price": "39,000원",
+          "cta.line": "점수는 위에서 확인하셨습니다. 이 점수가 나온 지원서 1건은 30항목 스코어카드로 약 15분이면 검증할 수 있습니다.",
+          "cta.btn": "검증 키트 받기 — 39,000원",
+          "cta.sub": "면접 질문 60선, 루브릭 5종, 템플릿 8종 포함. 결제 즉시 다운로드됩니다.",
           "dim.status.ok": "양호",
           "dim.status.warn": "주의",
           "dim.status.risk": "위험",
@@ -726,18 +680,9 @@
           "res.nativeShare": "Share…",
           "res.saved": "PNG card saved ✓",
           "res.redo": "Check another paragraph",
-          "res.ctaTitle": "Next steps",
-          "cta.checkT": "1-Minute AI Résumé Rejection-Risk Check",
-          "cta.checkS": "10 questions · 1 minute · free",
-          "cta.subT": "Subscribe on Substack",
-          "cta.subS": "Hiring & Life After 50 · 12-page summary PDF in the subscriber welcome email",
-          "cta.homeT": "Yeonku Kim — official site",
-          "cta.homeS": "Books · columns · free checklists",
-          "kit.kicker": "HR & HIRING TEAM WORK KIT",
-          "kit.title": "AI-Era Hiring Verification Kit",
-          "kit.desc": "30-item scorecard · 60 verification interview questions · 5 rubrics · 8 HR templates · 1-page SOP",
-          "kit.btn": "View the kit",
-          "kit.price": "$29",
+          "cta.line": "Your score is above. One application scored this way takes about 15 minutes to verify with the 30-item scorecard.",
+          "cta.btn": "Get the scorecard kit — $29",
+          "cta.sub": "Includes the 60 verification questions, 5 rubrics, and 8 templates. Instant download.",
           "dim.status.ok": "Good",
           "dim.status.warn": "Watch",
           "dim.status.risk": "High",
@@ -880,18 +825,9 @@
           "res.nativeShare": "端末で共有",
           "res.saved": "PNGカードを保存しました ✓",
           "res.redo": "別の文章を判定する",
-          "res.ctaTitle": "次のステップ",
-          "cta.checkT": "1分 AI 志望動機 落選リスク診断",
-          "cta.checkS": "10問・1分・無料",
-          "cta.subT": "Substack ニュースレター登録",
-          "cta.subS": "Hiring & Life After 50・登録者のウェルカムメールに12ページ要約PDFを添付",
-          "cta.homeT": "キム・ヨンク 公式サイト",
-          "cta.homeS": "書籍・コラム・無料チェックリスト",
-          "kit.kicker": "採用担当者・HR 実務キット",
-          "kit.title": "AI時代 採用検証キット",
-          "kit.desc": "30項目スコアカード・検証面接質問60選・ルーブリック5種・書面テンプレート8種・1ページSOP",
-          "kit.btn": "キットを見る",
-          "kit.price": "$29",
+          "cta.line": "スコアは上に表示されています。このスコアが出た応募書類1件は、30項目スコアカードなら約15分で検証できます。",
+          "cta.btn": "検証キットを受け取る — $29",
+          "cta.sub": "検証面接質問60選・ルーブリック5種・テンプレート8種付き。決済後すぐにダウンロードできます。",
           "dim.status.ok": "良好",
           "dim.status.warn": "注意",
           "dim.status.risk": "高い",
@@ -1034,18 +970,9 @@
           "res.nativeShare": "分享…",
           "res.saved": "已儲存 PNG 卡片 ✓",
           "res.redo": "檢驗另一段文字",
-          "res.ctaTitle": "下一步",
-          "cta.checkT": "1 分鐘 AI 自傳淘汰風險檢測",
-          "cta.checkS": "10 題・1 分鐘・免費",
-          "cta.subT": "訂閱 Substack 電子報",
-          "cta.subS": "Hiring & Life After 50・訂閱者歡迎信附上 12 頁摘要 PDF",
-          "cta.homeT": "Yeonku Kim 官方網站",
-          "cta.homeS": "書籍・專欄・免費檢查表",
-          "kit.kicker": "招募主管・HR 實務套件",
-          "kit.title": "AI 時代 招募驗證套件",
-          "kit.desc": "30 項評分卡・驗證面試題目 60 題・評分規準 5 種・書面範本 8 種・1 頁 SOP",
-          "kit.btn": "查看套件",
-          "kit.price": "$29",
+          "cta.line": "分數已顯示在上方。得到這個分數的一份申請文件，用 30 項評分卡約 15 分鐘就能驗證完成。",
+          "cta.btn": "取得驗證套件 — $29",
+          "cta.sub": "含驗證面試題目 60 題、評分規準 5 種、範本 8 種。付款後立即下載。",
           "dim.status.ok": "良好",
           "dim.status.warn": "注意",
           "dim.status.risk": "偏高",
@@ -1802,9 +1729,9 @@
         link.href = GF_STYLE + GF_FAMILY[lang] + "&display=swap";
       }
 
-      /* KIT_CTA_SLOT: 실URL 확보 후 아래 값만 채우면 노출됩니다.
-         ko → 리틀리(39,000원) / en·ja·zh → Gumroad($29, 영문판). 빈 문자열이면 숨김(깨진 링크 0건). */
-      var KIT_URL = { ko: "https://litt.ly/ejlove09", en: "https://kimyeon6.gumroad.com/l/ai-hiring-verification-kit", ja: "https://kimyeon6.gumroad.com/l/ai-hiring-verification-kit", zh: "https://kimyeon6.gumroad.com/l/ai-hiring-verification-kit" };
+      /* SINGLE_CTA: 결과 점수 직후 단일 결제 버튼. ko → 리틀리 개인용(39,000원, hiLL58D)
+         / en·ja·zh → Gumroad($29, 영문판). 빈 문자열이면 숨김(깨진 링크 0건). */
+      var KIT_URL = { ko: "https://litt.ly/ejlove09/sale/hiLL58D", en: "https://kimyeon6.gumroad.com/l/ai-hiring-verification-kit", ja: "https://kimyeon6.gumroad.com/l/ai-hiring-verification-kit", zh: "https://kimyeon6.gumroad.com/l/ai-hiring-verification-kit" };
 
       function setLang(lang, opts) {
         if (!I18N[lang]) lang = "ko";
@@ -1845,9 +1772,6 @@
           var lk = lh[i].getAttribute("data-langhref");
           lh[i].setAttribute("href", map[lk] || base);
         }
-        var ch = document.getElementById("cta-home");
-        if (ch) ch.setAttribute("href", base);
-
         var kit = document.getElementById("kit-cta");
         if (kit) {
           var kitUrl = KIT_URL[lang] || "";
@@ -2004,6 +1928,36 @@
         if (d.contains(t)) return;
         d.removeAttribute("open");
       });
+
+      var kitCta = document.getElementById("kit-cta-link");
+      if (kitCta) kitCta.addEventListener("click", function () {
+        sendEvent("ai-check-kit-cta", "AI check kit CTA click");
+      });
+
+      /* ════════════════════════════════════════════════════════════
+         10. ?src= 경량 유입 추적 (x|linkedin|substack|brunch|producthunt|hrgreh|ceopost)
+         ════════════════════════════════════════════════════════════ */
+      function trackSrc() {
+        var SRC_ALLOW = { x: 1, linkedin: 1, substack: 1, brunch: 1, producthunt: 1, hrgreh: 1, ceopost: 1 };
+        var src = "";
+        try {
+          var v = new URLSearchParams(location.search).get("src");
+          if (v) src = String(v).toLowerCase();
+        } catch (e) { src = ""; }
+        if (!src || !SRC_ALLOW[src]) return;
+        var path = "src-" + src + location.pathname;
+        var tries = 0;
+        function fire() {
+          if (window.goatcounter && typeof window.goatcounter.count === "function") {
+            try { window.goatcounter.count({ path: path, event: true }); } catch (e) {}
+            return;
+          }
+          if (tries++ < 25) setTimeout(fire, 200);
+        }
+        if (document.readyState === "complete") setTimeout(fire, 0);
+        else window.addEventListener("load", function () { setTimeout(fire, 0); });
+      }
+      try { trackSrc(); } catch (e) {}
 
       /* 시작 */
       setLang(detectLang(), { push: false, event: false });
