@@ -208,7 +208,7 @@
     /* ── 무료 웹 도구 직통 CTA ── */
     .tools-cta { display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.3fr); gap: 14px 26px; align-items: center; padding: 22px 26px; margin: 0 0 44px; border-radius: 20px; background: var(--navy); color: #fff; }
     .tools-cta .tools-kicker { margin: 0 0 6px; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; color: #F5C98A; }
-    .tools-cta h2 { margin: 0; font-size: 19px; font-weight: 800; letter-spacing: -0.02em; color: #fff; line-height: 1.4; }
+    .tools-cta h2 { font-family: var(--serif); margin: 0; font-size: 19px; font-weight: 800; letter-spacing: -0.02em; color: #fff; line-height: 1.4; }
     .tools-cta .tools-desc { margin: 6px 0 0; font-size: 13.5px; line-height: 1.65; color: #D6DCE6; }
     .tools-links { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; min-width: 0; }
     .tool-link { display: flex; flex-direction: column; gap: 3px; min-width: 0; padding: 14px 16px; border-radius: 14px; background: #fff; color: var(--navy); text-decoration: none; transition: background 0.15s, color 0.15s; }
@@ -492,6 +492,25 @@
       .disc-detail .disc-actions { justify-content: center; }
       .disc-panel { padding: 16px; }
     }
+
+    /* ── 2027-01-02 polish: slogan · paid-value line · dual kit offers ── */
+    .slogan { margin: 10px 0 0; font-family: var(--serif); font-size: clamp(17px, 2.1vw, 21px); font-weight: 700; line-height: 1.5; color: var(--navy); letter-spacing: -0.01em; }
+    .lib-value { margin: 6px 0 0; font-size: 13px; line-height: 1.6; color: var(--muted); }
+    .lib-value strong { color: var(--navy); font-weight: 800; }
+    .lib-item-value { font-size: 12.5px; font-weight: 700; line-height: 1.55; color: var(--navy); }
+    .lib-kit-line { margin: 4px 0 0; font-size: 14px; font-weight: 800; color: var(--navy); letter-spacing: -0.01em; }
+    .lib-offers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .lib-offer { display: flex; flex-direction: column; gap: 8px; min-width: 0; padding: 12px; border: 1px solid var(--soft-line); border-radius: 14px; background: #fff; }
+    .lib-offer .lib-license { padding: 0; border: 0; border-radius: 0; background: transparent; }
+    .lib-offer .lib-value { margin: 0; }
+    .lib-offer .lib-btn { margin-top: auto; padding: 10px 12px; font-size: 13.5px; min-height: 44px; }
+    .pending-note { margin: 8px 0 0; font-size: 12.5px; font-weight: 600; line-height: 1.6; color: #C7D2E0; }
+    @media (max-width: 620px) { .lib-offers { grid-template-columns: 1fr; } }
+
+    .gpress-lead { margin: 0 0 18px; font-size: 14.5px; line-height: 1.7; color: var(--muted); }
+    .amazon-ctas { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 0; }
+    .amazon-ctas .amazon-cta { margin-top: 0; }
+    .stores-kdp { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
   </style>
   <noscript><style>.disc-panel[hidden]{display:block !important}.disc-actions{display:none !important}.disc-wrap{overflow:visible !important}.disc-fade{display:none !important}.disc-wrap .disc-body{max-height:none !important}</style></noscript>
 
@@ -575,6 +594,7 @@
         "https://note.com/ejlove09",
         "https://yehavha.com/column/kim-yeonku-verifiable-career-record-ai-cover-letter",
         "https://www.sisaenews.com/news/articleView.html?idxno=12318",
+        "https://newsedition.kr/news/view.php?no=1151",
         "https://cheonanseniortimes.kr/news/view.php?no=941",
         "https://senioredupro.com/%ED%87%B4%EC%A7%81-%ED%9B%84-%EC%B2%AB-1%EB%85%84-3%EA%B0%80%EC%A7%80-%EC%9D%80%ED%87%B4%EC%A0%84%EB%9E%B5/"
       ]
@@ -677,7 +697,8 @@
         <nav aria-label="Mục chính">
           <ul class="nav-links">
             <li><a href="#books">Sách</a></li>
-            <li><a href="#free-pdf">PDF miễn phí</a></li>
+            <li><a href="#tools">Tự đánh giá</a></li>
+            <li><a href="#free-pdf">PDF</a></li>
             <li><a href="#videos">Video</a></li>
             <li><a href="#press">Báo chí</a></li>
             <li><a href="#contact">Liên hệ</a></li>
@@ -686,14 +707,14 @@
         <details class="lang-switch">
           <summary aria-label="Language"><span aria-hidden="true">🌐</span> Language · VI <span class="caret" aria-hidden="true">▾</span></summary>
           <ul class="lang-menu">
-            <li><a href="/" hreflang="ko" lang="ko"><span class="flag" aria-hidden="true">🇰🇷</span> 한국어 <small>KO</small></a></li>
-            <li><a href="/en/" hreflang="en" lang="en"><span class="flag" aria-hidden="true">🇺🇸</span> English <small>EN</small></a></li>
-            <li><a href="/ja/" hreflang="ja" lang="ja"><span class="flag" aria-hidden="true">🇯🇵</span> 日本語 <small>JA</small></a></li>
-            <li><a href="/zh/" hreflang="zh-Hant" lang="zh-Hant"><span class="flag" aria-hidden="true">🇹🇼</span> 繁體中文 <small>ZH</small></a></li>
-            <li><a href="/es/" hreflang="es" lang="es"><span class="flag" aria-hidden="true">🇪🇸</span> Español <small>ES</small></a></li>
-            <li><a href="/vi/" hreflang="vi" lang="vi" aria-current="true"><span class="flag" aria-hidden="true">🇻🇳</span> Tiếng Việt <small>VI</small></a></li>
-            <li><a href="/fr/" hreflang="fr" lang="fr"><span class="flag" aria-hidden="true">🇫🇷</span> Français <small>FR</small></a></li>
-            <li><a href="/de/" hreflang="de" lang="de"><span class="flag" aria-hidden="true">🇩🇪</span> Deutsch <small>DE</small></a></li>
+            <li><a href="/" hreflang="ko" lang="ko">한국어 <small>KO</small></a></li>
+            <li><a href="/en/" hreflang="en" lang="en">English <small>EN</small></a></li>
+            <li><a href="/ja/" hreflang="ja" lang="ja">日本語 <small>JA</small></a></li>
+            <li><a href="/zh/" hreflang="zh-Hant" lang="zh-Hant">繁體中文 <small>ZH</small></a></li>
+            <li><a href="/es/" hreflang="es" lang="es">Español <small>ES</small></a></li>
+            <li><a href="/vi/" hreflang="vi" lang="vi" aria-current="true">Tiếng Việt <small>VI</small></a></li>
+            <li><a href="/fr/" hreflang="fr" lang="fr">Français <small>FR</small></a></li>
+            <li><a href="/de/" hreflang="de" lang="de">Deutsch <small>DE</small></a></li>
           </ul>
         </details>
       </div>
@@ -711,8 +732,9 @@
         </picture>
       </div>
       <div class="hero-copy">
-        <p class="eyebrow">Trang tác giả chính thức · Chuyện Nhỏ Series</p>
-        <h1>Yeonku Kim<span class="series">Tác giả của <em>Việc làm! Chuyện nhỏ</em> &amp; <em>Nghỉ hưu! Chuyện nhỏ</em></span></h1>
+        <p class="eyebrow">Kiểm chứng tuyển dụng · Trang tác giả chính thức · Chuyện Nhỏ Series</p>
+        <h1>Yeonku Kim <span class="series">Tác giả của <em>Việc làm! Chuyện nhỏ</em> &amp; <em>Nghỉ hưu! Chuyện nhỏ</em></span></h1>
+        <p class="slogan">Trong thời đại AI, chỉ những hồ sơ sự nghiệp có thể kiểm chứng mới trụ lại.</p>
         <p class="veteran">Hơn 20 năm kinh nghiệm nhân sự &amp; tuyển dụng</p>
         <p class="bio">
           Nghiên cứu sinh tiến sĩ Quản trị Nhân lực (KoreaTech)<br />
@@ -721,7 +743,7 @@
         </p>
         <p class="awards"><strong>Giải thưởng:</strong> Bằng khen của Bộ trưởng Bộ Việc làm và Lao động · Bằng khen của Chủ tịch KBIZ (KFME) · Bằng khen của Thị trưởng Cheonan (2 lần)</p>
         <div class="cta">
-          <a class="btn btn-navy" href="#free-pdf">Danh sách kiểm tra PDF miễn phí</a>
+          <a class="btn btn-navy" href="#free-pdf">Danh sách kiểm tra PDF</a>
           <a class="btn btn-outline" href="https://yeonkukim.substack.com/" target="_blank" rel="noopener">Substack · PDF tóm tắt 12 trang</a>
           <a class="btn btn-outline" href="https://www.youtube.com/@kimyeonku" target="_blank" rel="noopener">Xem trên YouTube</a>
         </div>
@@ -748,23 +770,23 @@
       </div>
     </section>
 
-    <!-- 무료 웹 도구 직통 CTA: /ai-check/ · /quiz/ -->
+    <!-- 셀프 진단 2종 (1곳 통합): /ai-check/ · /quiz/ · /check/ -->
     <section class="tools-cta" id="tools" aria-labelledby="tools-title">
       <div class="tools-copy">
-        <p class="tools-kicker">CÔNG CỤ WEB MIỄN PHÍ · NEW</p>
-        <h2 id="tools-title">Hai công cụ miễn phí dùng ngay, không cần đăng ký</h2>
-        <p class="tools-desc">Kiểm tra CV bằng AI trong 30 giây và trắc nghiệm 1 phút về sự nghiệp &amp; nghỉ hưu — một cú nhấp để bắt đầu.</p>
+        <p class="tools-kicker">TỰ ĐÁNH GIÁ · MỚI</p>
+        <h2 id="tools-title">Hai bài tự đánh giá 1 phút, không cần đăng ký</h2>
+        <p class="tools-desc">Mỗi bài 10 câu hỏi: nhận điểm số, xếp loại và ba việc cần làm ngay.</p>
       </div>
       <div class="tools-links">
-        <a class="tool-link" href="../ai-check/?lang=en">
-          <span class="tool-tag">30 GIÂY · MIỄN PHÍ</span>
-          <strong>Kiểm tra CV bằng AI trong 30 giây&nbsp;→</strong>
-          <small>Bản tiếng Anh (cũng có tiếng Hàn · Nhật · Trung phồn thể)</small>
+        <a class="tool-link" href="./check/#job">
+          <span class="tool-tag">10 CÂU HỎI</span>
+          <strong>Tự đánh giá rủi ro CV bị AI loại&nbsp;→</strong>
+          <small>Việc làm! Chuyện nhỏ · 10 câu hỏi · 100 điểm</small>
         </a>
-        <a class="tool-link" href="../quiz/">
-          <span class="tool-tag">1 PHÚT · MIỄN PHÍ</span>
-          <strong>Trắc nghiệm 1 phút: sự nghiệp &amp; nghỉ hưu&nbsp;→</strong>
-          <small>10 câu hỏi · 0–100 điểm · 4 kiểu (chỉ tiếng Hàn)</small>
+        <a class="tool-link" href="./check/#retire">
+          <span class="tool-tag">1 PHÚT</span>
+          <strong>Tự đánh giá mức sẵn sàng cho năm đầu nghỉ hưu&nbsp;→</strong>
+          <small>Nghỉ hưu! Chuyện nhỏ · 10 câu hỏi · 100 điểm</small>
         </a>
       </div>
     </section>
@@ -773,7 +795,7 @@
     <section class="sec" id="books" aria-labelledby="books-title">
       <div class="sec-head">
         <p class="kicker">01 — Sách</p>
-        <h2 id="books-title">Hai cuốn sách cốt lõi</h2>
+        <h2 id="books-title">Sách tiêu biểu</h2>
         <p class="lead">Cẩm nang thực hành đúc kết từ hơn 20 năm làm tuyển dụng và tư vấn nghỉ hưu — hiện có bản tiếng Hàn, kèm phần tóm tắt miễn phí bằng tiếng Anh ở bên dưới.</p>
       </div>
 
@@ -788,15 +810,15 @@
           <img class="book-cover" src="../assets/book-cover-job.jpg" alt="Bìa sách Việc làm! Chuyện nhỏ" width="500" height="711" loading="lazy" />
           <div class="book-body">
             <p class="book-tag">Bản Sự nghiệp</p>
-            <h3>Việc làm! Chuyện nhỏ<span class="ko-title" lang="ko">취업! 그까이꺼</span></h3>
+            <h3>Việc làm! Chuyện nhỏ <span class="ko-title" lang="ko">취업! 그까이꺼</span></h3>
             <p class="book-sub">Cẩm nang toàn diện để được tuyển dụng trong kỷ nguyên AI</p>
             <p class="book-meta">Simpleet · 454 trang · bản tiếng Hàn · Bìa mềm ₩20,000 / eBook ₩13,000</p>
             <p class="book-desc">Cẩm nang thực chiến cho CV, phỏng vấn và chuyển nghề — kết nối thế mạnh và giá trị công việc của chính bạn thay vì chỉ liệt kê bằng cấp.</p>
             <p class="book-ebook"><strong>eBook cho độc giả toàn cầu →</strong> Mua bản điện tử trên RIDI hoặc Kyobo eBook và bắt đầu đọc ngay.</p>
             <div class="stores">
-              <a class="store" href="https://product.kyobobook.co.kr/detail/S000216066241" target="_blank" rel="noopener">Kyobo<small>Bìa mềm</small></a>
-              <a class="store" href="https://m.yes24.com/goods/detail/142958641" target="_blank" rel="noopener">YES24<small>eBook</small></a>
-              <a class="store" href="https://ridibooks.com/books/4381000490" target="_blank" rel="noopener">RIDI<small>eBook</small></a>
+              <a class="store" href="https://product.kyobobook.co.kr/detail/S000216066241" target="_blank" rel="noopener">Kyobo <small>Bìa mềm</small></a>
+              <a class="store" href="https://m.yes24.com/goods/detail/142958641" target="_blank" rel="noopener">YES24 <small>eBook</small></a>
+              <a class="store" href="https://ridibooks.com/books/4381000490" target="_blank" rel="noopener">RIDI <small>eBook</small></a>
             </div>
           </div>
         </article>
@@ -805,15 +827,15 @@
           <img class="book-cover" src="../assets/book-cover-retire.jpg" alt="Bìa sách Nghỉ hưu! Chuyện nhỏ" width="640" height="909" loading="lazy" />
           <div class="book-body">
             <p class="book-tag">Bản Nghỉ hưu</p>
-            <h3>Nghỉ hưu! Chuyện nhỏ<span class="ko-title" lang="ko">은퇴! 그까이꺼</span></h3>
+            <h3>Nghỉ hưu! Chuyện nhỏ <span class="ko-title" lang="ko">은퇴! 그까이꺼</span></h3>
             <p class="book-sub">Chiến lược nghỉ hưu không thất bại</p>
             <p class="book-meta">Simpleet · 336 trang · bản tiếng Hàn · Bìa mềm ₩17,000 / eBook ₩12,000</p>
             <p class="book-desc">Lộ trình cho năm đầu sau khi nghỉ hưu — mối quan hệ, nhịp sống và thu nhập chặng hai — dành cho người chuẩn bị nghỉ hưu tuổi 50 và nhóm theo đuổi FIRE 30–40 tuổi.</p>
             <p class="book-ebook"><strong>eBook cho độc giả toàn cầu →</strong> Mua bản điện tử trên RIDI hoặc Kyobo eBook và bắt đầu đọc ngay.</p>
             <div class="stores">
-              <a class="store" href="https://product.kyobobook.co.kr/detail/S000216186377" target="_blank" rel="noopener">Kyobo<small>Bìa mềm</small></a>
-              <a class="store" href="https://m.yes24.com/goods/detail/144220812" target="_blank" rel="noopener">YES24<small>eBook</small></a>
-              <a class="store" href="https://ridibooks.com/books/4381000516" target="_blank" rel="noopener">RIDI<small>eBook</small></a>
+              <a class="store" href="https://product.kyobobook.co.kr/detail/S000216186377" target="_blank" rel="noopener">Kyobo <small>Bìa mềm</small></a>
+              <a class="store" href="https://m.yes24.com/goods/detail/144220812" target="_blank" rel="noopener">YES24 <small>eBook</small></a>
+              <a class="store" href="https://ridibooks.com/books/4381000516" target="_blank" rel="noopener">RIDI <small>eBook</small></a>
             </div>
           </div>
         </article>
@@ -826,7 +848,7 @@
       <div class="sec-head lib-head">
         <p class="kicker">THƯ VIỆN THỰC HÀNH</p>
         <h2 id="library-title">Thư viện thực hành</h2>
-        <p class="lead">Bộ công cụ thực hành dùng được ngay tại hiện trường: tài liệu nghề nghiệp &amp; hưu trí cho cá nhân, và công cụ kiểm chứng tuyển dụng cho doanh nghiệp &amp; nhóm HR.</p>
+        <p class="lead">Bộ công cụ thực hành dùng được ngay tại hiện trường: tài liệu nghề nghiệp &amp; hưu trí cho cá nhân, và công cụ kiểm chứng tuyển dụng cho doanh nghiệp &amp; nhóm HR. Hãy bắt đầu bằng danh sách kiểm tra để biết mình đang ở đâu; khi muốn thay đổi thật sự hồ sơ, buổi phỏng vấn hay quyết định tuyển dụng, hãy dùng các gói và bộ công cụ bên dưới.</p>
       </div>
       <div class="lib-grid">
         <article class="lib-card lib-card-personal" id="b2c-packs" aria-labelledby="b2c-title">
@@ -842,6 +864,7 @@
               <li><span class="lib-toc-n">03</span><span class="lib-toc-t">Sách bài tập viết lại thư xin việc bằng AI</span><span class="lib-toc-f">4 tệp</span></li>
             </ol>
           </div>
+          <p class="lib-value"><strong>$24 giúp bạn quyết định điều gì:</strong> câu trả lời phỏng vấn, mức lương và thời điểm nghỉ hưu có đứng vững không — 13 tệp thực hành.</p>
           <div class="lib-buy">
             <span class="lib-pricebox">
               <strong class="lib-price">$24</strong>
@@ -856,52 +879,56 @@
               <span class="lib-item-tag">Gói 1 · Phỏng vấn &amp; lương</span>
               <span class="lib-item-title">Gói phòng thủ phỏng vấn &amp; lương cho người giữa sự nghiệp</span>
               <span class="lib-item-desc">30 mẫu câu trả lời · 12 kịch bản thương lượng lương · bảng Excel tính lời đề nghị — 5 tệp.</span>
+              <span class="lib-item-value">Câu trả lời phỏng vấn và mức lương mong muốn có vượt chuẩn hay không.</span>
               <span class="lib-item-foot"><span class="lib-item-price">$15</span><span class="lib-item-go">Xem chi tiết →</span></span>
             </a>
             <a class="lib-item" href="https://kimyeon6.gumroad.com/l/90-day-retirement-year-one-planner" target="_blank" rel="noopener">
               <span class="lib-item-tag">Gói 2 · Hưu trí</span>
               <span class="lib-item-title">Kế hoạch 90 ngày trước hưu trí &amp; năm đầu tiên</span>
               <span class="lib-item-desc">Danh sách D-90 đến D+365 · kế hoạch tuần · máy tính chi phí cố định — 4 tệp.</span>
+              <span class="lib-item-value">Chi phí cố định đủ sống cho bạn bao nhiêu tháng.</span>
               <span class="lib-item-foot"><span class="lib-item-price">$12</span><span class="lib-item-go">Xem chi tiết →</span></span>
             </a>
             <a class="lib-item" href="https://kimyeon6.gumroad.com/l/ai-cover-letter-rewriting-workbook" target="_blank" rel="noopener">
               <span class="lib-item-tag">Gói 3 · Thư xin việc AI</span>
               <span class="lib-item-title">Sách bài tập viết lại thư xin việc bằng AI</span>
               <span class="lib-item-desc">25 mẫu trước/sau · 15 lời nhắc kiểm chứng AI · bản thiết kế động lực 1 trang — 4 tệp.</span>
+              <span class="lib-item-value">Câu thư xin việc nghe như AI hay như người đã kiểm chứng dữ liệu.</span>
               <span class="lib-item-foot"><span class="lib-item-price">$9</span><span class="lib-item-go">Xem chi tiết →</span></span>
             </a>
             </div>
           </details>
         </article>
         <article class="lib-card lib-card-hr" id="kit" aria-labelledby="kit-title">
-          <p class="lib-label">Dành cho doanh nghiệp &amp; nhóm HR</p>
+          <p class="lib-label">Kiểm chứng tuyển dụng · Dành cho doanh nghiệp &amp; nhóm HR</p>
           <h3 id="kit-title">Bộ công cụ kiểm chứng tuyển dụng thời AI</h3>
           <p class="lib-desc">Bảng điểm 30 mục · 60 câu hỏi phỏng vấn kiểm chứng · 8 mẫu</p>
           <p class="lib-desc"><strong>Không phải công cụ phát hiện AI.</strong> Bộ công cụ thực hành giúp biến hồ sơ được AI trau chuốt thành quyết định tuyển dụng có thể kiểm chứng.</p>
-          <div class="lib-tabs" role="tablist" aria-label="Chọn giấy phép">
-            <button type="button" class="lib-tab" role="tab" id="kit-tab-personal" aria-selected="true" aria-controls="kit-panel-personal" data-kit-tab="personal" tabindex="0">Cá nhân</button>
-            <button type="button" class="lib-tab" role="tab" id="kit-tab-team" aria-selected="false" aria-controls="kit-panel-team" data-kit-tab="team" tabindex="-1">Nhóm (tối đa 10 người)</button>
-          </div>
-          <div class="lib-panel" id="kit-panel-personal" role="tabpanel" aria-labelledby="kit-tab-personal">
-            <div class="lib-license">
-              <strong class="lib-price">$29</strong>
-              <span class="lib-license-sub">1 người hoặc 1 công ty</span>
+          <p class="lib-kit-line">Cá nhân $29 · Nhóm $99 (tối đa 10 người)</p>
+          <div class="lib-offers">
+            <div class="lib-offer">
+              <div class="lib-license">
+                <strong class="lib-price">$29</strong>
+                <span class="lib-license-sub">Cá nhân · 1 người (dùng nội bộ)</span>
+              </div>
+              <p class="lib-value">Một hồ sơ ứng viên có đạt điểm kiểm chứng trong 15 phút hay không — bảng điểm 30 mục.</p>
+              <a class="lib-btn" href="https://kimyeon6.gumroad.com/l/ai-hiring-verification-kit?option=BKEnDgxWZ9Jza1sd1zq1kg%3D%3D" target="_blank" rel="noopener">Xem giấy phép cá nhân →</a>
             </div>
-            <a class="lib-btn" href="https://kimyeon6.gumroad.com/l/ai-hiring-verification-kit?option=BKEnDgxWZ9Jza1sd1zq1kg%3D%3D" target="_blank" rel="noopener">Xem giấy phép cá nhân →</a>
-          </div>
-          <div class="lib-panel" id="kit-panel-team" role="tabpanel" aria-labelledby="kit-tab-team" hidden>
-            <div class="lib-license">
-              <strong class="lib-price">$99</strong>
-              <span class="lib-license-sub">tối đa 10 người</span>
+            <div class="lib-offer">
+              <div class="lib-license">
+                <strong class="lib-price">$99</strong>
+                <span class="lib-license-sub">Nhóm · tối đa 10 người</span>
+              </div>
+              <p class="lib-value">Cả nhóm có chấm ứng viên theo cùng một chuẩn hay không — giấy phép 10 người.</p>
+              <a class="lib-btn" href="https://kimyeon6.gumroad.com/l/ai-hiring-verification-kit?option=IhcOUtFEmirL6vowbXHLsg%3D%3D" target="_blank" rel="noopener">Xem giấy phép nhóm →</a>
             </div>
-            <a class="lib-btn" href="https://kimyeon6.gumroad.com/l/ai-hiring-verification-kit?option=IhcOUtFEmirL6vowbXHLsg%3D%3D" target="_blank" rel="noopener">Xem giấy phép nhóm →</a>
           </div>
           <p class="lib-edition-note">English Edition · Trang mua và công cụ bằng tiếng Anh</p>
-          <a class="lib-btn lib-btn-ghost" href="../downloads/ai-hiring-scorecard-1p-en.pdf" target="_blank" rel="noopener">PDF miễn phí (tiếng Anh): 1 trang</a>
+          <a class="lib-btn lib-btn-ghost" href="../downloads/ai-hiring-scorecard-1p-en.pdf" target="_blank" rel="noopener">PDF (tiếng Anh): 1 trang</a>
           <p class="lib-trust">20+ năm tuyển dụng · Tác giả, Bằng khen của Bộ trưởng Bộ Việc làm và Lao động</p>
         </article>
       </div>
-      <p class="lib-note">Ghi chú nghiên cứu — hai mươi năm kinh nghiệm tuyển dụng và nhân sự được đúc thành công cụ thực hành. Mọi gói đều tải xuống ngay dạng ZIP.</p>
+      <p class="lib-note">Ghi chú thực hành — hai mươi năm kinh nghiệm tuyển dụng và nhân sự được đúc thành công cụ thực hành. Mọi gói đều tải xuống ngay dạng ZIP.</p>
       <noscript><style>.lib-panel[hidden]{display:block !important}.lib-tabs{display:none !important}</style></noscript>
     </section>
 
@@ -936,17 +963,6 @@
             <p>Đăng ký <strong>Hiring &amp; Life After 50</strong> trên Substack — email chào mừng sẽ gửi bản tóm tắt tiếng Anh 12 trang của cả hai cuốn sách.</p>
           </div>
           <a class="btn btn-gold" href="https://yeonkukim.substack.com/" target="_blank" rel="noopener">Đăng ký trên Substack →</a>
-        </div>
-        <div class="diag-cta">
-          <div>
-            <p class="diag-kicker">TỰ ĐÁNH GIÁ 1 PHÚT · MỚI</p>
-            <h3>Hai bài tự đánh giá 10 câu hỏi,<br />chỉ mất khoảng một phút</h3>
-            <p class="diag-desc">Nhận điểm số, xếp loại và ba việc cần làm ngay — rồi sao chép kết quả chỉ với một cú nhấp.</p>
-          </div>
-          <div class="diag-links">
-            <a class="diag-link" href="./check/#retire">Tự đánh giá mức sẵn sàng cho năm đầu nghỉ hưu →<small>Nghỉ hưu! Chuyện nhỏ · 10 câu hỏi · 100 điểm</small></a>
-            <a class="diag-link" href="./check/#job">Tự đánh giá rủi ro CV bị AI loại →<small>Việc làm! Chuyện nhỏ · 10 câu hỏi · 100 điểm</small></a>
-          </div>
         </div>
       </div>
     </section>
@@ -1041,18 +1057,28 @@
         <p class="kicker">04 — Báo chí</p>
         <div class="sec-title-row">
           <h2 id="press-title">Báo chí &amp; giới thiệu</h2>
-          <span class="disc-count" id="press-count"><b>3</b> bài mới nhất trong tổng <b>4</b></span>
+          <span class="disc-count" id="press-count"><b>3</b> bài mới nhất trong tổng <b>5</b></span>
         </div>
         <p class="lead">Các bài báo và bài viết chuyên mục tiêu biểu trên truyền thông Hàn Quốc.</p>
       </div>
       <div class="press-tabs" role="tablist" aria-label="Phân loại báo chí">
-        <button type="button" class="ptab" role="tab" id="press-tab-all" aria-selected="true" aria-controls="press-panel-domestic" data-press-tab="all" tabindex="0" data-count-html="&lt;b&gt;3&lt;/b&gt; bài mới nhất trong tổng &lt;b&gt;4&lt;/b&gt;">Tất cả <span class="n">4</span></button>
-        <button type="button" class="ptab" role="tab" id="press-tab-kr" aria-selected="false" aria-controls="press-panel-domestic" data-press-tab="kr" tabindex="-1" data-count-html="&lt;b&gt;3&lt;/b&gt; bài mới nhất trong &lt;b&gt;4&lt;/b&gt; bài báo Hàn Quốc">Báo chí Hàn Quốc <span class="n">4</span></button>
-        <button type="button" class="ptab" role="tab" id="press-tab-global" aria-selected="false" aria-controls="press-panel-global" data-press-tab="global" tabindex="-1" data-count-html="&lt;b&gt;0&lt;/b&gt; bài quốc tế · đang triển khai">Quốc tế <span class="n">đang triển khai</span></button>
+        <button type="button" class="ptab" role="tab" id="press-tab-all" aria-selected="true" aria-controls="press-panel-domestic" data-press-tab="all" tabindex="0" data-count-html="&lt;b&gt;3&lt;/b&gt; bài mới nhất trong tổng &lt;b&gt;5&lt;/b&gt;">Tất cả <span class="n">5</span></button>
+        <button type="button" class="ptab" role="tab" id="press-tab-kr" aria-selected="false" aria-controls="press-panel-domestic" data-press-tab="kr" tabindex="-1" data-count-html="&lt;b&gt;3&lt;/b&gt; bài mới nhất trong &lt;b&gt;5&lt;/b&gt; bài báo Hàn Quốc">Báo chí Hàn Quốc <span class="n">5</span></button>
+        <button type="button" class="ptab" role="tab" id="press-tab-global" aria-selected="false" aria-controls="press-panel-global" data-press-tab="global" tabindex="-1" data-count-html="&lt;b&gt;4&lt;/b&gt; kênh chính thức quốc tế">Quốc tế <span class="n">4</span></button>
       </div>
       <div class="press-panel press-panel-domestic" id="press-panel-domestic" role="tabpanel" aria-labelledby="press-tab-all">
         <div class="disc-wrap" data-disc="press" data-state="closed" data-peek="96">
           <div class="disc-body press-grid" id="press-list">
+            <a class="card press-card" data-keep href="https://newsedition.kr/news/view.php?no=1151" target="_blank" rel="noopener">
+              <span class="press-top">
+                <span class="badge badge-gold">NewsEdition</span>
+                <span class="badge">Bài chuyên mục</span>
+                <span class="press-date">2027-01-02 · Yeonku Kim</span>
+              </span>
+              <h3>Điều chỉ hiện ra sau một ngày ủ lại: ‘căn cứ của câu chữ tôi’</h3>
+              <p class="press-desc">Trong thời đại AI làm mượt mọi câu chữ, tác giả hơn 20 năm đọc hồ sơ tuyển dụng đọc bài viết về việc ‘ủ bản thảo một ngày’ và đặt ra ba câu hỏi — bạn có cảnh huống nào để nói câu này chưa, con số này bạn có thể giải thích đến từng chữ số không, và bạn có viết được điều từng bế tắc cùng quy trình đã thay đổi không — để dựng nền căn cứ cho câu chữ của chính mình.</p>
+              <p class="press-more">Đọc chuyên mục →</p>
+            </a>
             <a class="card press-card" data-keep href="https://yehavha.com/column/kim-yeonku-verifiable-career-record-ai-cover-letter" target="_blank" rel="noopener">
               <span class="press-top">
                 <span class="badge badge-gold">YEHAVHA NEWS</span>
@@ -1072,7 +1098,7 @@
               <p class="press-desc">Năng lực doanh nghiệp tìm kiếm đang chuyển từ “biết dùng AI” sang “kiểm chứng được câu trả lời của AI” — sức mạnh đặt ra tiêu chuẩn, câu hỏi phỏng vấn “đã sửa gì”, và nền tảng người tìm việc cần chuẩn bị.</p>
               <p class="press-more">Đọc chuyên mục →</p>
             </a>
-            <a class="card press-card" data-keep href="https://senioredupro.com/%ED%87%B4%EC%A7%81-%ED%9B%84-%EC%B2%AB-1%EB%85%84-3%EA%B0%80%EC%A7%80-%EC%9D%80%ED%87%B4%EC%A0%84%EB%9E%B5/" target="_blank" rel="noopener">
+            <a class="card press-card disc-extra-item" href="https://senioredupro.com/%ED%87%B4%EC%A7%81-%ED%9B%84-%EC%B2%AB-1%EB%85%84-3%EA%B0%80%EC%A7%80-%EC%9D%80%ED%87%B4%EC%A0%84%EB%9E%B5/" target="_blank" rel="noopener">
               <span class="press-top">
                 <span class="badge badge-gold">Senior Edu Pro</span>
                 <span class="press-date">2026-12-28 · Bài chuyên mục</span>
@@ -1094,16 +1120,11 @@
           <div class="disc-fade" aria-hidden="true"></div>
         </div>
         <div class="disc-actions" hidden>
-          <button type="button" class="disc-btn" data-disc-btn="press" aria-expanded="false" aria-controls="press-list" data-more="Xem tất cả 4" data-extra="(+1)" data-less="Thu gọn">Xem tất cả 4 <span class="disc-extra">(+1)</span> <span class="disc-arrow" aria-hidden="true">&#9662;</span></button>
+          <button type="button" class="disc-btn" data-disc-btn="press" aria-expanded="false" aria-controls="press-list" data-more="Xem tất cả 5" data-extra="(+2)" data-less="Thu gọn">Xem tất cả 5 <span class="disc-extra">(+2)</span> <span class="disc-arrow" aria-hidden="true">&#9662;</span></button>
         </div>
       </div>
       <div class="press-panel press-panel-global" id="press-panel-global" role="tabpanel" aria-labelledby="press-tab-global" hidden>
-        <article class="gpress-now">
-          <p class="gpress-top"><span class="gpress-chip">Đang triển khai</span><span class="gpress-date">Đã nhận lời 2027-01-01</span></p>
-          <h3>HRTech Edition — phỏng vấn bằng văn bản miễn phí (5 câu hỏi)</h3>
-          <p class="gpress-desc">Đã nhận lời mời của <strong>HRTech Edition</strong>, chuyên trang HR &amp; tuyển dụng quốc tế, cho một buổi phỏng vấn bằng văn bản miễn phí trên chuyên mục khách mời. Hiện đang chờ 5 câu hỏi; bài viết sẽ được đăng khi gửi câu trả lời.</p>
-          <p class="gpress-truth"><strong>Hiện chưa có bài nào được bên thứ ba ở nước ngoài đăng chính thức (0).</strong> Mục này sẽ được cập nhật ngay khi xác nhận đăng bài.</p>
-        </article>
+        <p class="gpress-lead">Các bài đăng và phỏng vấn trên báo chí quốc tế đang được triển khai. Sẽ cập nhật tại đây khi được xác nhận.</p>
         <div class="gpress-channels">
           <p class="gpress-label">Các kênh chính thức quốc tế</p>
           <div class="gpress-grid">
@@ -1140,6 +1161,7 @@
           <p class="kicker">05 — Liên hệ</p>
           <h2 id="contact-title">Báo chí, bản quyền &amp; độc giả</h2>
           <p class="contact-intl"><strong>Nhà xuất bản, nhà báo và các tổ chức trên toàn thế giới</strong> được chào đón liên hệ về <strong>bản quyền dịch thuật</strong> (tùy theo thỏa thuận với nhà xuất bản), <strong>phỏng vấn báo chí</strong>, bài điểm sách, đặt hàng cho thư viện hoặc phát hành quốc tế. Chúng tôi phản hồi qua email.</p>
+          <p class="pending-note">Đang triển khai — phỏng vấn bằng văn bản HRTech Edition (5 câu hỏi). Sẽ chỉ đưa vào mục Báo chí khi xác nhận đăng bài.</p>
         </div>
         <p class="contact-desc">Email: <a href="mailto:ejlove09@naver.com">ejlove09@naver.com</a></p>
       </div>
@@ -1163,14 +1185,14 @@
         · <a href="#top">Lên đầu trang ↑</a>
       </p>
       <p class="footer-langs" aria-label="Language">
-        <a href="/" hreflang="ko" lang="ko"><span class="flag" aria-hidden="true">🇰🇷</span> 한국어</a>
-        · <a href="/en/" hreflang="en" lang="en"><span class="flag" aria-hidden="true">🇺🇸</span> EN</a>
-        · <a href="/ja/" hreflang="ja" lang="ja"><span class="flag" aria-hidden="true">🇯🇵</span> 日本語</a>
-        · <a href="/zh/" hreflang="zh-Hant" lang="zh-Hant"><span class="flag" aria-hidden="true">🇹🇼</span> 繁體中文</a>
-        · <a href="/es/" hreflang="es" lang="es"><span class="flag" aria-hidden="true">🇪🇸</span> ES</a>
-        · <a href="/vi/" hreflang="vi" lang="vi" aria-current="true"><span class="flag" aria-hidden="true">🇻🇳</span> Tiếng Việt</a>
-        · <a href="/fr/" hreflang="fr" lang="fr"><span class="flag" aria-hidden="true">🇫🇷</span> FR</a>
-        · <a href="/de/" hreflang="de" lang="de"><span class="flag" aria-hidden="true">🇩🇪</span> DE</a>
+        <a href="/" hreflang="ko" lang="ko">한국어</a>
+        · <a href="/en/" hreflang="en" lang="en">EN</a>
+        · <a href="/ja/" hreflang="ja" lang="ja">日本語</a>
+        · <a href="/zh/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+        · <a href="/es/" hreflang="es" lang="es">ES</a>
+        · <a href="/vi/" hreflang="vi" lang="vi" aria-current="true">Tiếng Việt</a>
+        · <a href="/fr/" hreflang="fr" lang="fr">FR</a>
+        · <a href="/de/" hreflang="de" lang="de">DE</a>
       </p>
       <p class="footer-copy">© 2026 Yeonku Kim · Trang chính thức của Chuyện Nhỏ Series</p>
     </div>
