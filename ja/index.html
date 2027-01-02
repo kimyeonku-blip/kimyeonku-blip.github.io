@@ -208,7 +208,7 @@
     /* ── 무료 웹 도구 직통 CTA ── */
     .tools-cta { display: grid; grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.3fr); gap: 14px 26px; align-items: center; padding: 22px 26px; margin: 0 0 44px; border-radius: 20px; background: var(--navy); color: #fff; }
     .tools-cta .tools-kicker { margin: 0 0 6px; font-size: 12px; font-weight: 800; letter-spacing: 0.08em; color: #F5C98A; }
-    .tools-cta h2 { margin: 0; font-size: 19px; font-weight: 800; letter-spacing: -0.02em; color: #fff; line-height: 1.4; }
+    .tools-cta h2 { font-family: var(--serif); margin: 0; font-size: 19px; font-weight: 800; letter-spacing: -0.02em; color: #fff; line-height: 1.4; }
     .tools-cta .tools-desc { margin: 6px 0 0; font-size: 13.5px; line-height: 1.65; color: #D6DCE6; }
     .tools-links { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; min-width: 0; }
     .tool-link { display: flex; flex-direction: column; gap: 3px; min-width: 0; padding: 14px 16px; border-radius: 14px; background: #fff; color: var(--navy); text-decoration: none; transition: background 0.15s, color 0.15s; }
@@ -494,6 +494,25 @@
       .disc-detail .disc-actions { justify-content: center; }
       .disc-panel { padding: 16px; }
     }
+
+    /* ── 2027-01-02 polish: slogan · paid-value line · dual kit offers ── */
+    .slogan { margin: 10px 0 0; font-family: var(--serif); font-size: clamp(17px, 2.1vw, 21px); font-weight: 700; line-height: 1.5; color: var(--navy); letter-spacing: -0.01em; }
+    .lib-value { margin: 6px 0 0; font-size: 13px; line-height: 1.6; color: var(--muted); }
+    .lib-value strong { color: var(--navy); font-weight: 800; }
+    .lib-item-value { font-size: 12.5px; font-weight: 700; line-height: 1.55; color: var(--navy); }
+    .lib-kit-line { margin: 4px 0 0; font-size: 14px; font-weight: 800; color: var(--navy); letter-spacing: -0.01em; }
+    .lib-offers { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .lib-offer { display: flex; flex-direction: column; gap: 8px; min-width: 0; padding: 12px; border: 1px solid var(--soft-line); border-radius: 14px; background: #fff; }
+    .lib-offer .lib-license { padding: 0; border: 0; border-radius: 0; background: transparent; }
+    .lib-offer .lib-value { margin: 0; }
+    .lib-offer .lib-btn { margin-top: auto; padding: 10px 12px; font-size: 13.5px; min-height: 44px; }
+    .pending-note { margin: 8px 0 0; font-size: 12.5px; font-weight: 600; line-height: 1.6; color: #C7D2E0; }
+    @media (max-width: 620px) { .lib-offers { grid-template-columns: 1fr; } }
+
+    .gpress-lead { margin: 0 0 18px; font-size: 14.5px; line-height: 1.7; color: var(--muted); }
+    .amazon-ctas { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 0; }
+    .amazon-ctas .amazon-cta { margin-top: 0; }
+    .stores-kdp { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
   </style>
   <noscript><style>.disc-panel[hidden]{display:block !important}.disc-actions{display:none !important}.disc-wrap{overflow:visible !important}.disc-fade{display:none !important}.disc-wrap .disc-body{max-height:none !important}</style></noscript>
 
@@ -578,6 +597,7 @@
         "https://note.com/ejlove09",
         "https://yehavha.com/column/kim-yeonku-verifiable-career-record-ai-cover-letter",
         "https://www.sisaenews.com/news/articleView.html?idxno=12318",
+        "https://newsedition.kr/news/view.php?no=1151",
         "https://cheonanseniortimes.kr/news/view.php?no=941",
         "https://senioredupro.com/%ED%87%B4%EC%A7%81-%ED%9B%84-%EC%B2%AB-1%EB%85%84-3%EA%B0%80%EC%A7%80-%EC%9D%80%ED%87%B4%EC%A0%84%EB%9E%B5/"
       ]
@@ -680,7 +700,8 @@
         <nav aria-label="メインメニュー">
           <ul class="nav-links">
             <li><a href="#books">書籍</a></li>
-            <li><a href="#free-pdf">無料PDF</a></li>
+            <li><a href="#tools">診断</a></li>
+            <li><a href="#free-pdf">PDF資料</a></li>
             <li><a href="#videos">動画</a></li>
             <li><a href="#press">メディア</a></li>
             <li><a href="#contact">お問い合わせ</a></li>
@@ -689,14 +710,14 @@
         <details class="lang-switch">
           <summary aria-label="Language"><span aria-hidden="true">🌐</span> Language · JA <span class="caret" aria-hidden="true">▾</span></summary>
           <ul class="lang-menu">
-            <li><a href="/" hreflang="ko" lang="ko"><span class="flag" aria-hidden="true">🇰🇷</span> 한국어 <small>KO</small></a></li>
-            <li><a href="/en/" hreflang="en" lang="en"><span class="flag" aria-hidden="true">🇺🇸</span> English <small>EN</small></a></li>
-            <li><a href="/ja/" hreflang="ja" lang="ja" aria-current="true"><span class="flag" aria-hidden="true">🇯🇵</span> 日本語 <small>JA</small></a></li>
-            <li><a href="/zh/" hreflang="zh-Hant" lang="zh-Hant"><span class="flag" aria-hidden="true">🇹🇼</span> 繁體中文 <small>ZH</small></a></li>
-            <li><a href="/es/" hreflang="es" lang="es"><span class="flag" aria-hidden="true">🇪🇸</span> Español <small>ES</small></a></li>
-            <li><a href="/vi/" hreflang="vi" lang="vi"><span class="flag" aria-hidden="true">🇻🇳</span> Tiếng Việt <small>VI</small></a></li>
-            <li><a href="/fr/" hreflang="fr" lang="fr"><span class="flag" aria-hidden="true">🇫🇷</span> Français <small>FR</small></a></li>
-            <li><a href="/de/" hreflang="de" lang="de"><span class="flag" aria-hidden="true">🇩🇪</span> Deutsch <small>DE</small></a></li>
+            <li><a href="/" hreflang="ko" lang="ko">한국어 <small>KO</small></a></li>
+            <li><a href="/en/" hreflang="en" lang="en">English <small>EN</small></a></li>
+            <li><a href="/ja/" hreflang="ja" lang="ja" aria-current="true">日本語 <small>JA</small></a></li>
+            <li><a href="/zh/" hreflang="zh-Hant" lang="zh-Hant">繁體中文 <small>ZH</small></a></li>
+            <li><a href="/es/" hreflang="es" lang="es">Español <small>ES</small></a></li>
+            <li><a href="/vi/" hreflang="vi" lang="vi">Tiếng Việt <small>VI</small></a></li>
+            <li><a href="/fr/" hreflang="fr" lang="fr">Français <small>FR</small></a></li>
+            <li><a href="/de/" hreflang="de" lang="de">Deutsch <small>DE</small></a></li>
           </ul>
         </details>
       </div>
@@ -714,8 +735,9 @@
         </picture>
       </div>
       <div class="hero-copy">
-        <p class="eyebrow">公式著者サイト · 大したことないシリーズ</p>
-        <h1>キム・ヨンク<span class="series">『就職！大したことない』&amp;『退職！大したことない』著者</span></h1>
+        <p class="eyebrow">採用検証 · 公式著者サイト · 大したことないシリーズ</p>
+        <h1>キム・ヨンク <span class="series">『就職！大したことない』&amp;『退職！大したことない』著者</span></h1>
+        <p class="slogan">AI時代、検証できる経歴だけが生き残る。</p>
         <p class="veteran">人材・採用分野 20年以上の実務家</p>
         <p class="bio">
           韓国技術教育大学（KoreaTech）人的資源管理 博士課程<br />
@@ -724,8 +746,8 @@
         </p>
         <p class="awards"><strong>受賞：</strong>雇用労働部長官表彰 · 中小企業中央会会長表彰 · 天安市長表彰（2回）</p>
         <div class="cta">
-          <a class="btn btn-navy" href="#free-pdf">無料PDFチェックリスト</a>
-          <a class="btn btn-outline" href="https://yeonkukim.substack.com/" target="_blank" rel="noopener">Substack・無料12ページ要約PDF</a>
+          <a class="btn btn-navy" href="#free-pdf">PDFチェックリスト</a>
+          <a class="btn btn-outline" href="https://yeonkukim.substack.com/" target="_blank" rel="noopener">Substack・12ページ要約PDF</a>
           <a class="btn btn-outline" href="https://www.youtube.com/@kimyeonku" target="_blank" rel="noopener">YouTubeで見る</a>
         </div>
 
@@ -751,23 +773,23 @@
       </div>
     </section>
 
-    <!-- 무료 웹 도구 직통 CTA: /ai-check/ · /quiz/ -->
+    <!-- 셀프 진단 2종 (1곳 통합): /ai-check/ · /quiz/ · /check/ -->
     <section class="tools-cta" id="tools" aria-labelledby="tools-title">
       <div class="tools-copy">
-        <p class="tools-kicker">無料ウェブツール · NEW</p>
-        <h2 id="tools-title">登録なしで今すぐ使える無料診断ツール2種</h2>
-        <p class="tools-desc">30秒AI志望動機チェッカーと1分キャリア・退職タイプ診断——ボタン1つですぐ始められます。</p>
+        <p class="tools-kicker">セルフ診断 · NEW</p>
+        <h2 id="tools-title">登録なしで30秒〜1分、セルフ診断2種</h2>
+        <p class="tools-desc">30秒 AI 志望動機チェッカーと1分セルフチェック — ボタン1つですぐ始められます。</p>
       </div>
       <div class="tools-links">
         <a class="tool-link" href="../ai-check/?lang=ja">
-          <span class="tool-tag">30秒 · 無料</span>
-          <strong>30秒 AI 志望動機チェッカー&nbsp;→</strong>
+          <span class="tool-tag">30秒</span>
+          <strong>AI 志望動機チェッカー&nbsp;→</strong>
           <small>AIの痕跡・検証不足スコアをブラウザ内で即判定</small>
         </a>
-        <a class="tool-link" href="../quiz/">
-          <span class="tool-tag">1分 · 無料</span>
-          <strong>1分キャリア・退職タイプ診断&nbsp;→</strong>
-          <small>10問 · 0〜100点 · 4タイプ（韓国語のみ）</small>
+        <a class="tool-link" href="./check/">
+          <span class="tool-tag">1分</span>
+          <strong>1分セルフチェック&nbsp;→</strong>
+          <small>10問 · 100点 · 退職後1年目の準備度／AI応募書類のリスク</small>
         </a>
       </div>
     </section>
@@ -776,7 +798,7 @@
     <section class="sec" id="books" aria-labelledby="books-title">
       <div class="sec-head">
         <p class="kicker">01 — 書籍</p>
-        <h2 id="books-title">主要著書 2冊</h2>
+        <h2 id="books-title">主要書籍</h2>
         <p class="lead">20年以上の採用・退職の実務から生まれた実践ガイド。現在は韓国語版で刊行されており、下記に無料の英語版エッセンスも用意しています。</p>
       </div>
 
@@ -791,15 +813,15 @@
           <img class="book-cover" src="../assets/book-cover-job.jpg" alt="『就職！大したことない』の表紙" width="500" height="711" loading="lazy" />
           <div class="book-body">
             <p class="book-tag">キャリア編</p>
-            <h3>『就職！大したことない』<span class="ko-title" lang="ko">취업! 그까이꺼</span></h3>
+            <h3>『就職！大したことない』 <span class="ko-title" lang="ko">취업! 그까이꺼</span></h3>
             <p class="book-sub">AI時代の就職 完全攻略ガイド</p>
             <p class="book-meta">シンプレット（Simpleet）· 454ページ · 韓国語版 · 紙書籍 ₩20,000 / 電子書籍 ₩13,000</p>
             <p class="book-desc">資格や経歴を並べるのではなく、自分ならではの強みと仕事の価値を結びつける、履歴書・面接・転職の実践戦略ガイド。</p>
             <p class="book-ebook"><strong>海外の読者向け電子書籍 →</strong> RIDI または 教保 eBook でデジタル版を購入し、すぐに読み始められます。</p>
             <div class="stores">
-              <a class="store" href="https://product.kyobobook.co.kr/detail/S000216066241" target="_blank" rel="noopener">教保文庫<small>紙書籍</small></a>
-              <a class="store" href="https://m.yes24.com/goods/detail/142958641" target="_blank" rel="noopener">YES24<small>電子書籍</small></a>
-              <a class="store" href="https://ridibooks.com/books/4381000490" target="_blank" rel="noopener">RIDI<small>電子書籍</small></a>
+              <a class="store" href="https://product.kyobobook.co.kr/detail/S000216066241" target="_blank" rel="noopener">教保文庫 <small>紙書籍</small></a>
+              <a class="store" href="https://m.yes24.com/goods/detail/142958641" target="_blank" rel="noopener">YES24 <small>電子書籍</small></a>
+              <a class="store" href="https://ridibooks.com/books/4381000490" target="_blank" rel="noopener">RIDI <small>電子書籍</small></a>
             </div>
           </div>
         </article>
@@ -808,15 +830,15 @@
           <img class="book-cover" src="../assets/book-cover-retire.jpg" alt="『退職！大したことない』の表紙" width="640" height="909" loading="lazy" />
           <div class="book-body">
             <p class="book-tag">退職編</p>
-            <h3>『退職！大したことない』<span class="ko-title" lang="ko">은퇴! 그까이꺼</span></h3>
+            <h3>『退職！大したことない』 <span class="ko-title" lang="ko">은퇴! 그까이꺼</span></h3>
             <p class="book-sub">失敗しない退職戦略</p>
             <p class="book-meta">シンプレット（Simpleet）· 336ページ · 韓国語版 · 紙書籍 ₩17,000 / 電子書籍 ₩12,000</p>
             <p class="book-desc">50代のプレ退職者と30〜40代のFIRE志向に向けた、「退職後1年目の設計」と人間関係・ルーティン・セカンドキャリア収入のロードマップ。</p>
             <p class="book-ebook"><strong>海外の読者向け電子書籍 →</strong> RIDI または 教保 eBook でデジタル版を購入し、すぐに読み始められます。</p>
             <div class="stores">
-              <a class="store" href="https://product.kyobobook.co.kr/detail/S000216186377" target="_blank" rel="noopener">教保文庫<small>紙書籍</small></a>
-              <a class="store" href="https://m.yes24.com/goods/detail/144220812" target="_blank" rel="noopener">YES24<small>電子書籍</small></a>
-              <a class="store" href="https://ridibooks.com/books/4381000516" target="_blank" rel="noopener">RIDI<small>電子書籍</small></a>
+              <a class="store" href="https://product.kyobobook.co.kr/detail/S000216186377" target="_blank" rel="noopener">教保文庫 <small>紙書籍</small></a>
+              <a class="store" href="https://m.yes24.com/goods/detail/144220812" target="_blank" rel="noopener">YES24 <small>電子書籍</small></a>
+              <a class="store" href="https://ridibooks.com/books/4381000516" target="_blank" rel="noopener">RIDI <small>電子書籍</small></a>
             </div>
           </div>
         </article>
@@ -829,7 +851,7 @@
       <div class="sec-head lib-head">
         <p class="kicker">PRACTICAL LIBRARY</p>
         <h2 id="library-title">実務資料室</h2>
-        <p class="lead">現場でそのまま使える実務ツール集です。個人向けのキャリア・退職資料と、企業・人事担当者向けの採用検証ツールに分けてまとめました。</p>
+        <p class="lead">現場でそのまま使える実務ツール集です。個人向けのキャリア・退職資料と、企業・人事担当者向けの採用検証ツールに分けてまとめました。まずチェックリストで自分の状態を確認し、実際の応募書類・面接・採用判断を変えるときは下記の実務パックと検証キットをご利用ください。</p>
       </div>
       <div class="lib-grid">
         <article class="lib-card lib-card-personal" id="b2c-packs" aria-labelledby="b2c-title">
@@ -845,6 +867,7 @@
               <li><span class="lib-toc-n">03</span><span class="lib-toc-t">AI志望動機書「合格文」リライト・ワークブック</span><span class="lib-toc-f">4点</span></li>
             </ol>
           </div>
+          <p class="lib-value"><strong>$24 が判断できること：</strong>面接の回答・給与交渉・退職のタイミングが「自分の状況に合うか」— 実務ファイル13点。</p>
           <div class="lib-buy">
             <span class="lib-pricebox">
               <strong class="lib-price">$24</strong>
@@ -859,52 +882,56 @@
               <span class="lib-item-tag">1号 · 面接・給与交渉</span>
               <span class="lib-item-title">ミッドキャリア面接・給与交渉ディフェンスパック</span>
               <span class="lib-item-desc">合格回答30例 · 給与交渉スクリプト12場面 · 自動計算Excel — 5点。</span>
+              <span class="lib-item-value">面接の回答と給与条件が合格ラインにあるかを15分で判断する基準。</span>
               <span class="lib-item-foot"><span class="lib-item-price">$15</span><span class="lib-item-go">内容を見る →</span></span>
             </a>
             <a class="lib-item" href="https://kimyeon6.gumroad.com/l/90-day-retirement-year-one-planner" target="_blank" rel="noopener">
               <span class="lib-item-tag">2号 · 退職準備</span>
               <span class="lib-item-title">退職前90日・最初の1年 サバイバルプランナー</span>
               <span class="lib-item-desc">D-90〜D+365 チェックリスト · 週間プランナー · 固定費の持ち月数計算 — 4点。</span>
+              <span class="lib-item-value">固定費で何か月持ちこたえられるかを数字で判断する計算表。</span>
               <span class="lib-item-foot"><span class="lib-item-price">$12</span><span class="lib-item-go">内容を見る →</span></span>
             </a>
             <a class="lib-item" href="https://kimyeon6.gumroad.com/l/ai-cover-letter-rewriting-workbook" target="_blank" rel="noopener">
               <span class="lib-item-tag">3号 · AI 志望動機書</span>
               <span class="lib-item-title">AI志望動機書「合格文」リライト・ワークブック</span>
               <span class="lib-item-desc">Before/After 25パターン · AI検証プロンプト15本 · 志望動機1ページ設計 — 4点。</span>
+              <span class="lib-item-value">その志望動機の一文がAIっぽいか、面接官がうなずく一文かを分ける25パターン。</span>
               <span class="lib-item-foot"><span class="lib-item-price">$9</span><span class="lib-item-go">内容を見る →</span></span>
             </a>
             </div>
           </details>
         </article>
         <article class="lib-card lib-card-hr" id="kit" aria-labelledby="kit-title">
-          <p class="lib-label">企業・人事担当者向け</p>
+          <p class="lib-label">採用検証 · 企業・人事担当者向け</p>
           <h3 id="kit-title">AI時代 採用検証キット</h3>
           <p class="lib-desc">30項目スコアカード · 検証面接質問60選 · テンプレート8種</p>
           <p class="lib-desc"><strong>AI判定ツールではありません。</strong>AIで整えられた応募書類を、検証可能な採用判断に変える実務キットです。</p>
-          <div class="lib-tabs" role="tablist" aria-label="ライセンスを選択">
-            <button type="button" class="lib-tab" role="tab" id="kit-tab-personal" aria-selected="true" aria-controls="kit-panel-personal" data-kit-tab="personal" tabindex="0">個人版</button>
-            <button type="button" class="lib-tab" role="tab" id="kit-tab-team" aria-selected="false" aria-controls="kit-panel-team" data-kit-tab="team" tabindex="-1">チーム版（最大10名）</button>
-          </div>
-          <div class="lib-panel" id="kit-panel-personal" role="tabpanel" aria-labelledby="kit-tab-personal">
-            <div class="lib-license">
-              <strong class="lib-price">$29</strong>
-              <span class="lib-license-sub">1名まで</span>
+          <p class="lib-kit-line">個人版 $29 · チーム版 $99（最大10名）</p>
+          <div class="lib-offers">
+            <div class="lib-offer">
+              <div class="lib-license">
+                <strong class="lib-price">$29</strong>
+                <span class="lib-license-sub">個人版 · お1人（社内利用）</span>
+              </div>
+              <p class="lib-value">応募書類1件を15分で「検証スコア」として判断できる30項目スコアカード。</p>
+              <a class="lib-btn" href="https://kimyeon6.gumroad.com/l/ai-hiring-verification-kit?option=BKEnDgxWZ9Jza1sd1zq1kg%3D%3D" target="_blank" rel="noopener">個人版のご案内 →</a>
             </div>
-            <a class="lib-btn" href="https://kimyeon6.gumroad.com/l/ai-hiring-verification-kit?option=BKEnDgxWZ9Jza1sd1zq1kg%3D%3D" target="_blank" rel="noopener">個人版のご案内 →</a>
-          </div>
-          <div class="lib-panel" id="kit-panel-team" role="tabpanel" aria-labelledby="kit-tab-team" hidden>
-            <div class="lib-license">
-              <strong class="lib-price">$99</strong>
-              <span class="lib-license-sub">最大10名</span>
+            <div class="lib-offer">
+              <div class="lib-license">
+                <strong class="lib-price">$99</strong>
+                <span class="lib-license-sub">チーム版 · 最大10名</span>
+              </div>
+              <p class="lib-value">チームが同じ基準で「この応募者を採るか」を判断できる10名ライセンス。</p>
+              <a class="lib-btn" href="https://kimyeon6.gumroad.com/l/ai-hiring-verification-kit?option=IhcOUtFEmirL6vowbXHLsg%3D%3D" target="_blank" rel="noopener">チーム版のご案内 →</a>
             </div>
-            <a class="lib-btn" href="https://kimyeon6.gumroad.com/l/ai-hiring-verification-kit?option=IhcOUtFEmirL6vowbXHLsg%3D%3D" target="_blank" rel="noopener">チーム版のご案内 →</a>
           </div>
           <p class="lib-edition-note">English Edition · 購入ページとツールは英語版です</p>
-          <a class="lib-btn lib-btn-ghost" href="../downloads/ai-hiring-scorecard-1p-ja.pdf" target="_blank" rel="noopener">無料 1ページ スコアカードPDF</a>
+          <a class="lib-btn lib-btn-ghost" href="../downloads/ai-hiring-scorecard-1p-ja.pdf" target="_blank" rel="noopener">1ページ スコアカードPDF</a>
           <p class="lib-trust">採用実務20年以上 · 雇用労働部長官表彰の著者</p>
         </article>
       </div>
-      <p class="lib-note">研究ノート — 20年以上の採用・労務の現場経験を実務ツールにまとめました。すべての資料はZIPで即時ダウンロードできます。</p>
+      <p class="lib-note">現場実務の参考資料 — 20年以上の採用・労務の現場経験を実務ツールにまとめました。すべての資料はZIPで即時ダウンロードできます。</p>
       <noscript><style>.lib-panel[hidden]{display:block !important}.lib-tabs{display:none !important}</style></noscript>
     </section>
 
@@ -913,20 +940,20 @@
       <div class="pdf-panel">
         <div class="sec-head">
           <p class="kicker">02 — 無料PDF</p>
-          <h2 id="free-pdf-title">無料 1ページ PDFチェックリスト（英語版）</h2>
+          <h2 id="free-pdf-title">（英語版）無料 1ページ PDFチェックリスト</h2>
           <p class="lead">印刷して机に貼り、すぐに確認できるA4 1ページのチェックリストです。登録不要・無料でご利用いただけます。</p>
         </div>
         <div class="pdf-grid">
           <div class="pdf-card">
             <span class="pdf-num">01 · キャリア</span>
-            <h3>『就職！大したことない』無料チェックリスト（英語版）</h3>
+            <h3>（英語版）『就職！大したことない』無料チェックリスト</h3>
             <p>AI時代の履歴書にある10の落とし穴と、面接の追加質問に備える防御シート。</p>
             <a class="btn btn-navy" href="../assets/en-ai-resume-checklist.pdf" target="_blank" rel="noopener">PDFをダウンロード →</a>
             <span class="pdf-meta">1ページ · A4 · PDF（英語）</span>
           </div>
           <div class="pdf-card">
             <span class="pdf-num">02 · 退職</span>
-            <h3>『退職！大したことない』無料チェックリスト（英語版）</h3>
+            <h3>（英語版）『退職！大したことない』無料チェックリスト</h3>
             <p>退職後1年目に確認したい、お金・仕事・毎日の生活のチェックリスト。</p>
             <a class="btn btn-navy" href="../assets/en-retirement-first-year-checklist.pdf" target="_blank" rel="noopener">PDFをダウンロード →</a>
             <span class="pdf-meta">1ページ · A4 · PDF（英語）</span>
@@ -939,17 +966,6 @@
             <p>Substack『Hiring &amp; Life After 50』を登録すると、ウェルカムメールで2冊分の12ページ英語要約PDFをお届けします。</p>
           </div>
           <a class="btn btn-gold" href="https://yeonkukim.substack.com/" target="_blank" rel="noopener">Substackで登録 →</a>
-        </div>
-        <div class="diag-cta">
-          <div>
-            <p class="diag-kicker">1分セルフチェック · NEW</p>
-            <h3>10問でわかる<br />1分セルフチェック 2種</h3>
-            <p class="diag-desc">点数・等級と今すぐのアドバイス3つがすぐに表示され、結果はワンクリックでコピーできます。</p>
-          </div>
-          <div class="diag-links">
-            <a class="diag-link" href="./check/#retire">退職後1年目の準備度チェック →<small>『退職！大したことない』・ 10問 · 100点</small></a>
-            <a class="diag-link" href="./check/#job">AI応募書類・落ちるリスク診断 →<small>『就職！大したことない』・ 10問 · 100点</small></a>
-          </div>
         </div>
       </div>
     </section>
@@ -1044,18 +1060,28 @@
         <p class="kicker">04 — メディア</p>
         <div class="sec-title-row">
           <h2 id="press-title">メディア掲載・寄稿</h2>
-          <span class="disc-count" id="press-count">全<b>4</b>件のうち最新<b>3</b>件</span>
+          <span class="disc-count" id="press-count">全<b>5</b>件のうち最新<b>3</b>件</span>
         </div>
         <p class="lead">韓国メディアに掲載された記事と寄稿の一部です。</p>
       </div>
       <div class="press-tabs" role="tablist" aria-label="メディア掲載の分類">
-        <button type="button" class="ptab" role="tab" id="press-tab-all" aria-selected="true" aria-controls="press-panel-domestic" data-press-tab="all" tabindex="0" data-count-html="全&lt;b&gt;4&lt;/b&gt;件のうち最新&lt;b&gt;3&lt;/b&gt;件">すべて <span class="n">4</span></button>
-        <button type="button" class="ptab" role="tab" id="press-tab-kr" aria-selected="false" aria-controls="press-panel-domestic" data-press-tab="kr" tabindex="-1" data-count-html="韓国メディア &lt;b&gt;4&lt;/b&gt;件のうち最新&lt;b&gt;3&lt;/b&gt;件">韓国メディア <span class="n">4</span></button>
-        <button type="button" class="ptab" role="tab" id="press-tab-global" aria-selected="false" aria-controls="press-panel-global" data-press-tab="global" tabindex="-1" data-count-html="海外掲載 &lt;b&gt;0&lt;/b&gt;件 · 進行中">海外・グローバル <span class="n">進行中</span></button>
+        <button type="button" class="ptab" role="tab" id="press-tab-all" aria-selected="true" aria-controls="press-panel-domestic" data-press-tab="all" tabindex="0" data-count-html="全&lt;b&gt;5&lt;/b&gt;件のうち最新&lt;b&gt;3&lt;/b&gt;件">すべて <span class="n">5</span></button>
+        <button type="button" class="ptab" role="tab" id="press-tab-kr" aria-selected="false" aria-controls="press-panel-domestic" data-press-tab="kr" tabindex="-1" data-count-html="韓国メディア &lt;b&gt;5&lt;/b&gt;件のうち最新&lt;b&gt;3&lt;/b&gt;件">韓国メディア <span class="n">5</span></button>
+        <button type="button" class="ptab" role="tab" id="press-tab-global" aria-selected="false" aria-controls="press-panel-global" data-press-tab="global" tabindex="-1" data-count-html="海外公式連載チャンネル &lt;b&gt;4&lt;/b&gt;件">海外・グローバル <span class="n">4</span></button>
       </div>
       <div class="press-panel press-panel-domestic" id="press-panel-domestic" role="tabpanel" aria-labelledby="press-tab-all">
         <div class="disc-wrap" data-disc="press" data-state="closed" data-peek="96">
           <div class="disc-body press-grid" id="press-list">
+            <a class="card press-card" data-keep href="https://newsedition.kr/news/view.php?no=1151" target="_blank" rel="noopener">
+              <span class="press-top">
+                <span class="badge badge-gold">NewsEdition</span>
+                <span class="badge">寄稿</span>
+                <span class="press-date">2027-01-02 · キム・ヨンク 寄稿</span>
+              </span>
+              <h3>一日寝かせて初めて見える『自分の文章の根拠』</h3>
+              <p class="press-desc">AIが文章をすみやかに整える時代、20年以上採用書類を読んできた著者が「下書きを一日寝かせること」を読み、三つの問いを投げかけます — この言葉を使える場面があったか、この数字は桁まで説明できるか、詰まったことと変えた手順も書けるか — 自分の文章の根拠を立てる方法をまとめました。</p>
+              <p class="press-more">記事を読む →</p>
+            </a>
             <a class="card press-card" data-keep href="https://yehavha.com/column/kim-yeonku-verifiable-career-record-ai-cover-letter" target="_blank" rel="noopener">
               <span class="press-top">
                 <span class="badge badge-gold">YEHAVHA NEWS</span>
@@ -1075,7 +1101,7 @@
               <p class="press-desc">企業が求める力は「AIを使えるか」から「AIの答えを検証できるか」へ移っています — 基準を立てる力、「何を直したか」を問う面接、求職者と大学が備えるべき基礎力まで解説しました。</p>
               <p class="press-more">コラムを読む →</p>
             </a>
-            <a class="card press-card" data-keep href="https://senioredupro.com/%ED%87%B4%EC%A7%81-%ED%9B%84-%EC%B2%AB-1%EB%85%84-3%EA%B0%80%EC%A7%80-%EC%9D%80%ED%87%B4%EC%A0%84%EB%9E%B5/" target="_blank" rel="noopener">
+            <a class="card press-card disc-extra-item" href="https://senioredupro.com/%ED%87%B4%EC%A7%81-%ED%9B%84-%EC%B2%AB-1%EB%85%84-3%EA%B0%80%EC%A7%80-%EC%9D%80%ED%87%B4%EC%A0%84%EB%9E%B5/" target="_blank" rel="noopener">
               <span class="press-top">
                 <span class="badge badge-gold">Senior Edu Pro</span>
                 <span class="press-date">2026-12-28 · コラム寄稿</span>
@@ -1097,16 +1123,11 @@
           <div class="disc-fade" aria-hidden="true"></div>
         </div>
         <div class="disc-actions" hidden>
-          <button type="button" class="disc-btn" data-disc-btn="press" aria-expanded="false" aria-controls="press-list" data-more="全4件を見る" data-extra="(+1件)" data-less="閉じる">全4件を見る <span class="disc-extra">(+1件)</span> <span class="disc-arrow" aria-hidden="true">&#9662;</span></button>
+          <button type="button" class="disc-btn" data-disc-btn="press" aria-expanded="false" aria-controls="press-list" data-more="全5件を見る" data-extra="(+2件)" data-less="閉じる">全5件を見る <span class="disc-extra">(+2件)</span> <span class="disc-arrow" aria-hidden="true">&#9662;</span></button>
         </div>
       </div>
       <div class="press-panel press-panel-global" id="press-panel-global" role="tabpanel" aria-labelledby="press-tab-global" hidden>
-        <article class="gpress-now">
-          <p class="gpress-top"><span class="gpress-chip">進行中</span><span class="gpress-date">2027-01-01 受諾</span></p>
-          <h3>HRTech Edition — 無料の書面インタビュー（5問）</h3>
-          <p class="gpress-desc">海外のHR・採用メディア <strong>HRTech Edition</strong> のゲストコラムの提案を受け、無料の書面インタビューをお受けしました。5つの質問を待っており、回答を送付すると記事が掲載されます。</p>
-          <p class="gpress-truth"><strong>海外の第三者メディアに正式掲載された記事はまだ0件です。</strong>掲載が確認でき次第、ここに正確に更新します。</p>
-        </article>
+        <p class="gpress-lead">海外メディアへの掲載・インタビューを進行中です。確定次第、こちらに更新します。</p>
         <div class="gpress-channels">
           <p class="gpress-label">海外の公式連載チャンネル</p>
           <div class="gpress-grid">
@@ -1143,6 +1164,7 @@
           <p class="kicker">05 — お問い合わせ</p>
           <h2 id="contact-title">取材・出版権・読者のお問い合わせ</h2>
           <p class="contact-intl"><strong>海外の出版社・メディア・教育機関の皆さまへ</strong> — <strong>翻訳権</strong>（出版社との協議による）、<strong>メディア取材・インタビュー</strong>、書評、図書館の選書・購入、海外での出版・流通に関するお問い合わせを歓迎しています。メールにてご返信いたします。</p>
+          <p class="pending-note">進行中 — HRTech Edition 書面インタビュー（5問）。掲載が確定した時点でメディア掲載に反映します。</p>
         </div>
         <p class="contact-desc">メール： <a href="mailto:ejlove09@naver.com">ejlove09@naver.com</a></p>
       </div>
@@ -1166,14 +1188,14 @@
         · <a href="#top">ページ上部へ ↑</a>
       </p>
       <p class="footer-langs" aria-label="Language">
-        <a href="/" hreflang="ko" lang="ko"><span class="flag" aria-hidden="true">🇰🇷</span> 한국어</a>
-        · <a href="/en/" hreflang="en" lang="en"><span class="flag" aria-hidden="true">🇺🇸</span> EN</a>
-        · <a href="/ja/" hreflang="ja" lang="ja" aria-current="true"><span class="flag" aria-hidden="true">🇯🇵</span> 日本語</a>
-        · <a href="/zh/" hreflang="zh-Hant" lang="zh-Hant"><span class="flag" aria-hidden="true">🇹🇼</span> 繁體中文</a>
-        · <a href="/es/" hreflang="es" lang="es"><span class="flag" aria-hidden="true">🇪🇸</span> ES</a>
-        · <a href="/vi/" hreflang="vi" lang="vi"><span class="flag" aria-hidden="true">🇻🇳</span> Tiếng Việt</a>
-        · <a href="/fr/" hreflang="fr" lang="fr"><span class="flag" aria-hidden="true">🇫🇷</span> FR</a>
-        · <a href="/de/" hreflang="de" lang="de"><span class="flag" aria-hidden="true">🇩🇪</span> DE</a>
+        <a href="/" hreflang="ko" lang="ko">한국어</a>
+        · <a href="/en/" hreflang="en" lang="en">EN</a>
+        · <a href="/ja/" hreflang="ja" lang="ja" aria-current="true">日本語</a>
+        · <a href="/zh/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+        · <a href="/es/" hreflang="es" lang="es">ES</a>
+        · <a href="/vi/" hreflang="vi" lang="vi">Tiếng Việt</a>
+        · <a href="/fr/" hreflang="fr" lang="fr">FR</a>
+        · <a href="/de/" hreflang="de" lang="de">DE</a>
       </p>
       <p class="footer-copy">© 2026 キム・ヨンク · 大したことないシリーズ 公式サイト</p>
     </div>
